@@ -1,4 +1,4 @@
-<h1 style="color:rgb(73, 39, 106)">Frequently Asked Questions (FAQ)</h1>
+# Frequently Asked Questions (FAQ)
 
 ## What is T3?
 
