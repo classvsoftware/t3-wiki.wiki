@@ -1,0 +1,11 @@
+<h1 style="color:rgb(73, 39, 106)">Frequently Asked Questions (FAQ)</h1>
+
+## What is T3?
+
+## Who is T3 for?
+
+## Who operates T3?
+
+## What is T3+?
+
+[T3+](https://dash.trackandtrace.tools) is the paid subscription that unlocks premium features for the T3 platform.

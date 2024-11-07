@@ -1,4 +1,6 @@
-# Introduction
+<h1 style="color:rgb(73, 39, 106)">Introduction</h1>
+
+### T3 is a platform that makes Metrc useful instead of painful.
 
 The primary components of the T3 platform are as follows:
 
