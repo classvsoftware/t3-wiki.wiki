@@ -1,4 +1,4 @@
-<img src="./images/logo_rev01_1280x800.png" alt="Track & Trace Tools" width="480" style="padding-bottom:2rem">
+<img src="./images/logo_rev01_1280x800.png" alt="Track & Trace Tools" width="480">
 
 - [What is T3?](#what-is-t3)
 - [What are the different T3 tools?](#what-are-the-different-t3-tools)

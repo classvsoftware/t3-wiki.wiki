@@ -1,6 +1,5 @@
 # Sidebar
 
 
-* [Home](Home)
-* [Introduction](Introduction)
 * [Sandbox](Sandbox)
+* [T3 Wiki Home](T3 Wiki Home)
