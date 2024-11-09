@@ -19,9 +19,12 @@ for file in "$WIKI_DIR"/*.md; do
     filename=$(basename "$file" .md)
     
     # Skip _Sidebar.md and _Footer.md
-    if [[ "$filename" != "_Sidebar" && "$filename" != "_Footer" ]]; then
+    if [[ "$filename" != "_Sidebar" && "$filename" != "_Footer"  && "$filename" != "_Sandbox" ]]; then
+        # Replace hyphens with spaces in the visible text
+        page_title="${filename//-/ }"
+        
         # Format: * [Page Title](Page-Title)
-        page_link="* [$filename]($filename)"
+        page_link="* [$page_title]($filename)"
         echo "$page_link" >> "$SIDEBAR_FILE"
     fi
 done
