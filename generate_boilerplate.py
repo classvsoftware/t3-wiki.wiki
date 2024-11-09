@@ -1,0 +1,82 @@
+import datetime
+import os
+import re
+
+# Directory where the GitHub Wiki pages are located
+WIKI_DIR = "."
+
+# Paths to sidebar and footer files
+SIDEBAR_FILE = os.path.join(WIKI_DIR, "_Sidebar.md")
+FOOTER_FILE = os.path.join(WIKI_DIR, "_Footer.md")
+
+# Base URL for the GitHub Wiki
+BASE_URL = "https://github.com/classvsoftware/t3-wiki/wiki"
+
+# Content for the footer
+FOOTER_CONTENT = (
+    "<!-- Footer -->\n\n"
+    "Created by Matt Frisbie\n\n"
+    "Contact: [matt@trackandtracetools](mailto:matt@trackandtracetools)\n\n"
+    f"Copyright © {datetime.datetime.now().year} "
+    "[Track & Trace Tools](https://trackandtrace.tools). All rights reserved."
+)
+
+# Desired order for top-level pages
+top_level_order = ["Home", "Getting-Started"]
+
+# Header regex patterns to match headings in markdown files
+header_patterns = {
+    1: re.compile(r"^# (.+)"),
+    2: re.compile(r"^## (.+)"),
+    3: re.compile(r"^### (.+)"),
+}
+
+# Collect all .md files in the directory, excluding certain files
+all_files = [
+    f[:-3]
+    for f in os.listdir(WIKI_DIR)
+    if f.endswith(".md") and f not in {"_Sidebar.md", "_Footer.md", "_Sandbox.md"}
+]
+
+# Order files by top_level_order; append remaining files not in top_level_order
+ordered_files = [file for file in top_level_order if file in all_files] + [
+    file for file in all_files if file not in top_level_order
+]
+
+# Clear existing sidebar content
+with open(SIDEBAR_FILE, "w") as sidebar:
+    sidebar.write("# Sidebar\n\n")
+
+print("Generating sidebar links...")
+
+for page_name in ordered_files:
+    page_title = page_name.replace("-", " ")  # Replace hyphens with spaces
+    page_link = f"* [{page_title}]({BASE_URL}/{page_name})\n"
+
+    # Append the page link to the sidebar
+    with open(SIDEBAR_FILE, "a") as sidebar:
+        sidebar.write(page_link)
+
+    # Parse headers within the file and create sub-links in the sidebar
+    with open(os.path.join(WIKI_DIR, f"{page_name}.md"), "r") as file:
+        for line in file:
+            for level, pattern in header_patterns.items():
+                match = pattern.match(line)
+                if match:
+                    header_text = match.group(1)
+                    header_link = (
+                        f"{BASE_URL}/{page_name}#{header_text.replace(' ', '-')}"
+                    )
+                    indent = "  " * level  # Indentation based on header level
+                    header_entry = f"{indent}* [{header_text}]({header_link})\n"
+
+                    # Append the header entry to the sidebar
+                    with open(SIDEBAR_FILE, "a") as sidebar:
+                        sidebar.write(header_entry)
+                    break
+
+# Write footer content to _Footer.md
+with open(FOOTER_FILE, "w") as footer:
+    footer.write(FOOTER_CONTENT)
+
+print(f"Sidebar and footer generated and updated in {WIKI_DIR}.")
