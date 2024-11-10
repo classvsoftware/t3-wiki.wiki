@@ -1,7 +1,6 @@
 - [Overview](#overview)
 - [Metrc Key Components](#metrc-key-components)
 - [State-Specific Metrc Implementations](#state-specific-metrc-implementations)
-  - [Examples of State-Specific Variations](#examples-of-state-specific-variations)
 - [Metrc API](#metrc-api)
 - [Metrc RFID Tags](#metrc-rfid-tags)
   - [What is RFID?](#what-is-rfid)
@@ -31,16 +30,6 @@ Metrc’s compliance ecosystem comprises several key components, each of which h
 ## State-Specific Metrc Implementations
 
 Each state implements Metrc differently, based on specific regulations and requirements mandated by its regulatory bodies. This means Metrc operates as a slightly different system in each state, adding another layer of complexity for operators who must adapt to the unique requirements where they operate. For multi-state operators, these differences create significant operational challenges, as compliance processes may vary dramatically across state lines.
-
-### Examples of State-Specific Variations
-
-1. **California**: California does not use the "vegetative" plant stage in its implementation of Metrc. Instead, the state uses plant tags to track plant batches rather than individual plants. California’s system tracks the collective progress of a batch rather than monitoring individual plants until they are moved into a flowering stage. This structure, while simpler in some ways, limits the precision of tracking and can cause discrepancies when cross-referencing with other states that monitor at an individual plant level.
-
-2. **Colorado**: Colorado's Metrc system requires tracking at both the individual plant and batch level, with distinct tagging for vegetative and flowering stages. Colorado’s approach emphasizes individual plant tracking early in the growth process, which allows for a more granular approach to inventory management. However, it also increases operational overhead for businesses that need to individually tag, scan, and report each plant.
-
-3. **Oregon**: Oregon’s implementation of Metrc requires detailed tracking of not only plants but also intermediate and final products through each stage of production, including extraction and processing. Oregon’s requirements are particularly strict about reporting product weights and any adjustments, and frequent audits are conducted. This makes compliance particularly cumbersome for operators who are required to record even minor changes.
-
-4. **Michigan**: Michigan’s Metrc setup includes additional testing requirements not seen in other states, particularly for processed products. Licensees in Michigan must submit detailed testing results, with each test corresponding to a specific batch, to ensure compliance. This creates additional reporting burdens for operators who must align both production and testing timelines.
 
 These state-by-state differences often mean that cannabis businesses must hire dedicated compliance personnel or use third-party software to manage the different requirements of each Metrc instance. For operators expanding to multiple states, these variations add significant costs and administrative burden, as they must adapt to each state’s unique regulatory environment and deal with the lack of standardization in Metrc’s system.
 
