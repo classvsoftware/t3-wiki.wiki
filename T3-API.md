@@ -1,10 +1,10 @@
-## Overview
+## Introduction
 
 The T3 API allows you to talk to metrc.com with HTTP requests. Using just a metrc.com login, you can load all your Metrc data or perform compliance tasks like creating harvests, transfers, or packages.
 
 The T3 API is completely separate from the Metrc API.
 
-## Motivation
+### Motivation
 
 **Empower Metrc users.** Metrc users should be able to easily load all their Metrc data and automate compliance tasks that otherwise would require a lot of clicking and typing.
 
@@ -16,7 +16,7 @@ The T3 API is completely separate from the Metrc API.
 
 **Offer beginners an on-ramp.** The T3 API has a [rich collection of examples](https://github.com/classvsoftware/t3-api) showing how to use the API.
 
-## Metrc API vs T3 API
+### Metrc API vs T3 API
 
 To use the Metrc API, you need the following:
 - A metrc.com login
@@ -32,3 +32,6 @@ To use the T3 API, you need the following:
 
 The T3 API can perform any task that is available to you on the metrc.com web interface
 
+## Getting Started
+
+The T3 API offers free endpoints, but most will require a T3+ subscription.
