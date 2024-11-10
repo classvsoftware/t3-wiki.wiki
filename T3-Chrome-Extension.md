@@ -1,3 +1,7 @@
+- [Introduction](#introduction)
+  - [Browser Support](#browser-support)
+- [Getting Started](#getting-started)
+
 ## Introduction
 
 The [T3 Chrome Extension](https://trackandtrace.tools/extension) integrates directly with [metrc.com](https://metrc.com). When you're logged into Metrc, T3 will add tools directly into the page.
