@@ -43,7 +43,7 @@ Metrc "tags" are a cornerstone of Metrc’s compliance system, enabling a standa
 
 Each tag is a 4"x1.5" rectangular piece of printed plastic uniquely tied to a UID in Metrc's database. The **UID** is a 24 character identifier that uniquely a plant batch, plant, or cannabis package. `1A440000C030000000001234` is an example of a UID.
 
-![Metrc Tag](/images/metrctag.png)
+![Metrc Tag](./images/metrctag.png)
 
 A Metrc tag identifies the corresponding UID in one of three ways:
 - The UID is printed on the tag
