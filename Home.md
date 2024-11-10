@@ -1,14 +1,26 @@
 <img src="./images/logo_rev01_1280x800.png" alt="Track & Trace Tools" width="480">
 
 - [What is T3?](#what-is-t3)
+- [Who is T3 for?](#who-is-t3-for)
 - [What are the different T3 tools?](#what-are-the-different-t3-tools)
 - [What is T3+?](#what-is-t3-1)
-- [Who is T3 for?](#who-is-t3-for)
 - [Why should I use T3?](#why-should-i-use-t3)
 - [Who operates T3?](#who-operates-t3)
 
 ## What is T3?
 T3 is a group of software tools for cannabis operators who use [Metrc](https://metrc.com). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 
+
+T3 is not affiliated with Metrc.
+
+## Who is T3 for?
+T3 has solutions for every step of the cannabis supply chain:
+- Cultivation
+- Distribution
+- Manufacturing
+- Testing Laboratories
+- Retail
+
+T3 supports all US states that uses Metrc.
 
 ## What are the different T3 tools?
 The primary components of the T3 platform are as follows:
@@ -21,14 +33,6 @@ Each of these components can be used for free, but [subscribing to T3+](https://
 
 ## What is T3+?
 [T3+](https://dash.trackandtrace.tools) is the paid subscription that unlocks the full T3 platform. T3 has some basic features that are free to use, but [T3+](https://dash.trackandtrace.tools) unlocks a much larger and more powerful set of tools.
-
-## Who is T3 for?
-T3 has solutions for every step of the cannabis supply chain:
-- Cultivation
-- Distribution
-- Manufacturing
-- Testing Laboratories
-- Retail
 
 ## Why should I use T3?
 **The T3 platform makes Metrc useful instead of painful**

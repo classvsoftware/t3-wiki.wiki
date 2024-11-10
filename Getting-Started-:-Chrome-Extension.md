@@ -1,1 +1,0 @@
-## Getting Started - T3 Chrome Extension
