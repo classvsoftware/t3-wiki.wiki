@@ -1,19 +1,18 @@
 - [Overview](#overview)
 - [Metrc Key Components](#metrc-key-components)
 - [State-Specific Metrc Implementations](#state-specific-metrc-implementations)
-- [Metrc API](#metrc-api)
-- [Metrc RFID Tags](#metrc-rfid-tags)
-  - [What is RFID?](#what-is-rfid)
-    - [How RFID Works in Metrc](#how-rfid-works-in-metrc)
-    - [RFID Frequencies and Tag Technology](#rfid-frequencies-and-tag-technology)
-    - [How RFID Readers (Scan Guns) Work in Metrc](#how-rfid-readers-scan-guns-work-in-metrc)
-    - [Common Problems with RFID in Metrc](#common-problems-with-rfid-in-metrc)
-    - [The Reality of RFID in Metrc Compliance](#the-reality-of-rfid-in-metrc-compliance)
-  - [Types of RFID Tags](#types-of-rfid-tags)
-  - [How RFID Tags Work in Metrc](#how-rfid-tags-work-in-metrc)
 - [State Compliance and Reporting](#state-compliance-and-reporting)
   - [Reporting Requirements](#reporting-requirements)
   - [Compliance Violations](#compliance-violations)
+- [Metrc API](#metrc-api)
+- [Metrc RFID Tags](#metrc-rfid-tags)
+  - [Types of Metrc Tags](#types-of-metrc-tags)
+  - [How RFID Works in Metrc](#how-rfid-works-in-metrc)
+  - [The Reality of RFID in Metrc Compliance](#the-reality-of-rfid-in-metrc-compliance)
+- [What is RFID?](#what-is-rfid)
+    - [RFID Frequencies and Tag Technology](#rfid-frequencies-and-tag-technology)
+    - [How RFID Readers (Scan Guns) Work in Metrc](#how-rfid-readers-scan-guns-work-in-metrc)
+    - [Common Problems with RFID in Metrc](#common-problems-with-rfid-in-metrc)
 
 ## Overview
 
@@ -32,6 +31,20 @@ Metrc’s compliance ecosystem comprises several key components, each of which h
 Each state implements Metrc differently, based on specific regulations and requirements mandated by its regulatory bodies. This means Metrc operates as a slightly different system in each state, adding another layer of complexity for operators who must adapt to the unique requirements where they operate. For multi-state operators, these differences create significant operational challenges, as compliance processes may vary dramatically across state lines.
 
 These state-by-state differences often mean that cannabis businesses must hire dedicated compliance personnel or use third-party software to manage the different requirements of each Metrc instance. For operators expanding to multiple states, these variations add significant costs and administrative burden, as they must adapt to each state’s unique regulatory environment and deal with the lack of standardization in Metrc’s system.
+
+## State Compliance and Reporting
+
+Compliance with Metrc’s tracking requirements is mandatory in many states where Metrc is the official system. However, the system’s limitations make it difficult for operators to maintain compliance, leading to operational inefficiencies and potential fines for minor issues that are often outside the operators’ control. 
+
+### Reporting Requirements
+
+- **Daily Reporting**: Many states require daily reporting of all activities, which is challenging for operators due to Metrc’s outdated design and lack of automation options. This leads to additional labor costs as employees spend more time than necessary on reporting.
+- **Inventory Audits**: Regular audits are required to ensure compliance, yet Metrc’s rigid and convoluted reporting process often complicates audits rather than aiding them.
+- **Sales Tracking**: Tracking sales within Metrc is a frequent pain point, as operators report that the system’s design does not align well with the realities of retail operations. This misalignment leads to constant errors and discrepancies.
+
+### Compliance Violations
+
+The lack of flexibility and intuitive design in Metrc’s system means that compliance violations are often the result of system errors or limitations rather than genuine operator mistakes. Common issues include missing or unreadable tags, system outages, and data entry problems, which are difficult for operators to manage and can result in fines or license suspensions.
 
 ## Metrc API
 
@@ -52,13 +65,25 @@ A Metrc tag identifies the corresponding UID in one of three ways:
 
 Each UID can only be owned by one cannabis license at any given time. These UIDs are passed between Metrc licenses via *transfers*.
 
-### What is RFID?
+### Types of Metrc Tags
 
-RFID (Radio Frequency Identification) is a technology that uses radio waves to transfer data between an RFID tag and a reader, allowing for automated tracking and identification of items without requiring line-of-sight scanning. In theory, RFID streamlines the tracking of cannabis plants and products in the Metrc system, enabling regulatory oversight and compliance through automated data collection. However, RFID implementation in Metrc often suffers from reliability and accuracy issues, adding complexity and frustration to daily operations.
+1. **Plant Tags**: These tags are applied to individual plants, but many operators report that the tagging system is both expensive and susceptible to human error. Missing or unreadable tags frequently lead to compliance issues, even if operators have followed all other guidelines.
+2. **Package Tags**: Package tags are applied post-harvest, though operators report frequent problems with these tags becoming detached or damaged. These issues often force businesses to repackage or retag products, adding unnecessary costs and complications.
 
-#### How RFID Works in Metrc
+### How RFID Works in Metrc
 
 Each RFID tag in the Metrc system is embedded with a unique identifier that corresponds to detailed records in the system, such as plant strain, growth stage, weight, and batch information. The RFID readers, or "scan guns," communicate with these tags by emitting radio waves, which activate the tags and trigger them to send back their data. This information is captured by the reader and recorded in the system, theoretically allowing operators to track and manage their inventory with minimal manual intervention.
+
+### The Reality of RFID in Metrc Compliance
+
+In practice, Metrc’s RFID system has proven to be a double-edged sword for cannabis operators. While RFID was intended to streamline inventory management and compliance tracking, the technology’s inconsistent performance and limitations often complicate rather than simplify these processes. Many operators report that they rely on manual data entry to supplement RFID tracking due to frequent read failures and interference. This hybrid approach not only negates the potential benefits of RFID but also places additional burdens on staff, who must constantly double-check automated readings against manual counts.
+
+For a technology intended to ensure accurate, automated compliance, RFID in Metrc has become an ongoing pain point for cannabis operators, creating more challenges than solutions. Operators are left with the task of working around a system that, rather than simplifying compliance, requires constant vigilance and manual intervention to maintain accurate records.
+
+
+## What is RFID?
+
+RFID (Radio Frequency Identification) is a technology that uses radio waves to transfer data between an RFID tag and a reader, allowing for automated tracking and identification of items without requiring line-of-sight scanning. In theory, RFID streamlines the tracking of cannabis plants and products in the Metrc system, enabling regulatory oversight and compliance through automated data collection. However, RFID implementation in Metrc often suffers from reliability and accuracy issues, adding complexity and frustration to daily operations.
 
 #### RFID Frequencies and Tag Technology
 
@@ -95,33 +120,3 @@ The challenges of using RFID in Metrc stem not only from the technology itself b
 - **Manual Data Entry for Failed Reads**: When RFID tags fail to scan, operators are often required to enter the data manually. Not only does this increase workload, but it also introduces the risk of human error, which could lead to compliance violations.
 
 - **High Cost of Equipment and Tags**: RFID readers and tags are costly, and the additional expense can be significant for operators already working within tight margins. The need to replace lost or damaged tags adds to these ongoing costs, further impacting the feasibility of RFID as a compliance tool.
-
-#### The Reality of RFID in Metrc Compliance
-
-In practice, Metrc’s RFID system has proven to be a double-edged sword for cannabis operators. While RFID was intended to streamline inventory management and compliance tracking, the technology’s inconsistent performance and limitations often complicate rather than simplify these processes. Many operators report that they rely on manual data entry to supplement RFID tracking due to frequent read failures and interference. This hybrid approach not only negates the potential benefits of RFID but also places additional burdens on staff, who must constantly double-check automated readings against manual counts.
-
-For a technology intended to ensure accurate, automated compliance, RFID in Metrc has become an ongoing pain point for cannabis operators, creating more challenges than solutions. Operators are left with the task of working around a system that, rather than simplifying compliance, requires constant vigilance and manual intervention to maintain accurate records.
-
-
-### Types of RFID Tags
-
-1. **Plant Tags**: These tags are applied to individual plants, but many operators report that the tagging system is both expensive and susceptible to human error. Missing or unreadable tags frequently lead to compliance issues, even if operators have followed all other guidelines.
-2. **Package Tags**: Package tags are applied post-harvest, though operators report frequent problems with these tags becoming detached or damaged. These issues often force businesses to repackage or retag products, adding unnecessary costs and complications.
-
-### How RFID Tags Work in Metrc
-
-RFID tags are intended to provide a non-intrusive tracking solution, but in practice, they often complicate operations rather than streamline them. Each RFID tag corresponds to a unique identifier, but users frequently report issues with readers not registering tags correctly or having to manually enter data when tags fail, increasing the risk of errors and compliance violations.
-
-## State Compliance and Reporting
-
-Compliance with Metrc’s tracking requirements is mandatory in many states where Metrc is the official system. However, the system’s limitations make it difficult for operators to maintain compliance, leading to operational inefficiencies and potential fines for minor issues that are often outside the operators’ control. 
-
-### Reporting Requirements
-
-- **Daily Reporting**: Many states require daily reporting of all activities, which is challenging for operators due to Metrc’s outdated design and lack of automation options. This leads to additional labor costs as employees spend more time than necessary on reporting.
-- **Inventory Audits**: Regular audits are required to ensure compliance, yet Metrc’s rigid and convoluted reporting process often complicates audits rather than aiding them.
-- **Sales Tracking**: Tracking sales within Metrc is a frequent pain point, as operators report that the system’s design does not align well with the realities of retail operations. This misalignment leads to constant errors and discrepancies.
-
-### Compliance Violations
-
-The lack of flexibility and intuitive design in Metrc’s system means that compliance violations are often the result of system errors or limitations rather than genuine operator mistakes. Common issues include missing or unreadable tags, system outages, and data entry problems, which are difficult for operators to manage and can result in fines or license suspensions.
