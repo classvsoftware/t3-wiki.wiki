@@ -2,6 +2,8 @@
   - [Motivation](#motivation)
   - [Metrc API vs T3 API](#metrc-api-vs-t3-api)
 - [Getting Started](#getting-started)
+- [Basic Endpoints](#basic-endpoints)
+- [T3+ Endpoints](#t3-endpoints)
 
 ## Introduction
 
@@ -40,3 +42,8 @@ The T3 API can perform any task that is available to you on the metrc.com web in
 ## Getting Started
 
 The T3 API offers free endpoints, but most will require a T3+ subscription.
+
+## Basic Endpoints
+
+## T3+ Endpoints
+

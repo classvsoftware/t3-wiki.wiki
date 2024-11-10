@@ -1,6 +1,8 @@
 - [Introduction](#introduction)
   - [Browser Support](#browser-support)
 - [Getting Started](#getting-started)
+- [Features](#features)
+- [T3+ Features](#t3-features)
 
 ## Introduction
 
@@ -20,4 +22,8 @@ T3 is not supported on Firefox of Safari
 
 You can install the [T3 Chrome Extension](https://trackandtrace.tools/extension) from the Chrome Web Store. 
 
-Once you've installed the extension, you will see the T3 interface added to Metrc the next time you log in.
+Once you've installed the extension, you will see the T3 interface added to Metrc the next time you log in. If you've subscribed to [T3+](https://trackandtrace.tools/plus), you will need to register your Metrc username to access T3+ features. 
+
+## Features
+
+## T3+ Features
