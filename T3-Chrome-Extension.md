@@ -23,7 +23,7 @@
   - [Metrc Snowflakes](#metrc-snowflakes)
   - [Bulk Finish Sales](#bulk-finish-sales)
   - [Bulk Void Tags](#bulk-void-tags)
-    - [Quick Scripts](#quick-scripts)
+  - [Quick Scripts](#quick-scripts)
 - [T3+ Features](#t3-features)
   - [Unrestricted Tools](#unrestricted-tools)
   - [Report Generation](#report-generation)
@@ -135,7 +135,7 @@ Metrc no longer adds the CPU-sucking snowflakes during the winter holidays anymo
 
 ### Bulk Void Tags
 
-#### Quick Scripts
+### Quick Scripts
 
 T3 "quick scripts" are one-click tools that can save you a lot of clicking or tabbing:
 - Automatically expand a tag range in the Change Growth Phase window to account for the Metrc tag range bug
