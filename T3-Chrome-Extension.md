@@ -53,7 +53,7 @@ T3 is fully supported on Google Chrome. The following browsers also allow you to
 - Brave
 - Opera
 
-T3 is not supported on Firefox of Safari
+T3 is not supported on Firefox or Safari
 
 ## Getting Started
 
@@ -67,13 +67,51 @@ Once you've installed the extension, you will see the T3 interface added to Metr
 
 T3 features an advanced in-page search engine that allows you to quickly locate anything in a license with simple text search.
 
+![T3 Search Bar](./images/t3-chrome-extension/t3-search-bar.png)
+*The in-page T3 search bar*
+
+The search engine can locate anything in Metrc, and you can specify filters to drill down to find exactly what you need.
+
+![Expanded T3 Search Bar](./images/t3-chrome-extension/t3-search-bar-expanded.png)
+*The expanded T3 search engine*
+
+Results show important at-a-glance details useful for quick lookups
+
+![T3 search results](./images/t3-chrome-extension/t3-search-results.png)
+*T3 search results*
+
+When using T3, everything in Metrc has its own link. Apply filters to any Metrc table, then use the current URL to re-apply all existing filters.
+
+![T3 unique link](./images/t3-chrome-extension/t3-search-link.png)
+*Unique link automatically assigns Metrc table filters*
+
 ### License Dashboard
 
 The T3 interface shows a dashboard summary of all license activity in the last 24 hours.
 
+![T3 dashboard](./images/t3-chrome-extension/t3-dashboard.png)
+*T3 dashboard displaying 24-hour activity in the current license*
+
 ### CSV Form Fill
 
 T3 allows you to automatically fill out *any* Metrc form using just a CSV.
+
+[![Metrc CSV Autofill](https://img.youtube.com/vi/PyM30jB-G8I/0.jpg)](https://www.youtube.com/watch?v=PyM30jB-G8I)
+
+*Demo of Metrc CSV Autofill*
+
+T3 CSV autofill reads out values from a `.t3csv` template file and writes these values into any Metrc form. The following fields all can be autofilled:
+
+- Text fields
+- Dropdown fields
+- Slider fields
+- Checkboxes
+- Autocomplete fields (Packages, Locations, Strains, Items, etc)
+- Photos
+
+[![Formatting Different Inputs for Metrc CSV Autofill](https://img.youtube.com/vi/kCKC4SFMJH4/0.jpg)](https://www.youtube.com/watch?v=kCKC4SFMJH4)
+
+*Demo of different form field types in T3 csv autofill*
 
 T3 free version limits the number of rows. T3+ has unlimited form fills.
 
@@ -86,6 +124,12 @@ T3 free version limits the number of tags. T3+ has unlimited label printing.
 ### PDF Viewing and Printing
 
 T3 allows you to quickly and easily view and print PDFs from Metrc, including manifest PDFs and lab result COA PDFs.
+
+![T3 package context menu](./images/t3-chrome-extension/t3-package-context-menu.png)
+*T3 package context menu*
+
+![T3 COA preview](./images/t3-chrome-extension/t3-coa-preview.png)
+*T3 COA preview*
 
 ### Quick Select
 

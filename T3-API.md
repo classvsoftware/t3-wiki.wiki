@@ -12,6 +12,7 @@
   - [Download the check script](#download-the-check-script)
   - [Learning to run Python scripts](#learning-to-run-python-scripts)
   - [Running the check script](#running-the-check-script)
+- [Google Sheet Sync](#google-sheet-sync)
 - [Next steps](#next-steps)
 
 ## Introduction
@@ -175,6 +176,10 @@ All the scripts in the [examples repository](https://github.com/classvsoftware/t
 Run the check script you downloaded to test if your credentials can access the API.
 
 If everything is normal, you will see `API access is configured correctly.`.
+
+## Google Sheet Sync
+
+TODO
 
 ## Next steps
 
