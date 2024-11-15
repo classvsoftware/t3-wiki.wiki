@@ -1,11 +1,16 @@
 <img src="./images/logo_rev01_1280x800.png" alt="Track & Trace Tools" width="480">
 
+- [What is this Wiki?](#what-is-this-wiki)
 - [What is T3?](#what-is-t3)
 - [Who is T3 for?](#who-is-t3-for)
 - [What are the different T3 tools?](#what-are-the-different-t3-tools)
 - [What is T3+?](#what-is-t3-1)
 - [Why should I use T3?](#why-should-i-use-t3)
 - [Who operates T3?](#who-operates-t3)
+
+
+## What is this Wiki?
+This T3 Wiki is the combined documentation for the T3 platform. 
 
 ## What is T3?
 T3 is a group of software tools for cannabis operators who use [Metrc](https://metrc.com). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 

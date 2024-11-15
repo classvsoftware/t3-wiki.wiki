@@ -1,10 +1,12 @@
 - [Overview](#overview)
+- [Which states use METRC?](#which-states-use-metrc)
 - [Metrc Key Components](#metrc-key-components)
+  - [**Web UI**](#web-ui)
+  - [**Metrc API**](#metrc-api)
+  - [**RFID Tags**](#rfid-tags)
+  - [**State Agency Interface**](#state-agency-interface)
+- [Criticisms of the Metrc API](#criticisms-of-the-metrc-api)
 - [State-Specific Metrc Implementations](#state-specific-metrc-implementations)
-- [State Compliance and Reporting](#state-compliance-and-reporting)
-  - [Reporting Requirements](#reporting-requirements)
-  - [Compliance Violations](#compliance-violations)
-- [Metrc API](#metrc-api)
 - [Metrc RFID Tags](#metrc-rfid-tags)
   - [Types of Metrc Tags](#types-of-metrc-tags)
   - [How RFID Works in Metrc](#how-rfid-works-in-metrc)
@@ -16,43 +18,189 @@
 
 ## Overview
 
-Metrc (Marijuana Enforcement Tracking Reporting Compliance) is a state-mandated cannabis compliance system, required in various U.S. states to track cannabis cultivation, production, testing, and sales. Developed by Franwell, Metrc operates as a cloud-based platform intended to monitor cannabis products throughout the supply chain. However, despite its intent to enforce regulatory compliance, Metrc has faced widespread criticism from cannabis operators for being outdated, cumbersome, and overly complex.
+Metrc (Marijuana Enforcement Tracking Reporting Compliance) is a state-mandated cannabis compliance system, required in various U.S. states to track cannabis cultivation, production, testing, and sales. Developed by Franwell, Metrc operates as a cloud-based platform intended to monitor cannabis products throughout the supply chain. 
+
+## Which states use METRC?
+
+- Alabama
+  - [Partner Page](https://www.metrc.com/partner/alabama/)
+  - [Login](https://al.metrc.com/log-in/)
+- Alaska
+  - [Partner Page](https://www.metrc.com/partner/alaska/)
+  - [Login](https://ak.metrc.com/log-in/)
+  - [API Documentation](https://api-ak.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/alaska-integration-and-api/)
+- California
+  - [Partner Page](https://www.metrc.com/partner/california/)
+  - [Login](https://ca.metrc.com/log-in/)
+  - [API Documentation](https://api-ca.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/california-integration-and-api/)
+- Colorado
+  - [Partner Page](https://www.metrc.com/partner/colorado/)
+  - [Login](https://co.metrc.com/log-in/)
+  - [API Documentation](https://api-co.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/colorado-integration-and-api/)
+- Colorado Industrial Hemp
+  - [Partner Page](https://www.metrc.com/partner/colorado-industrial-hemp/)
+- District of Columbia
+  - [Partner Page](https://www.metrc.com/partner/district-of-columbia/)
+  - [Login](https://dc.metrc.com/log-in/)
+  - [API Documentation](https://api-dc.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/district-of-columbia-integration-and-api/)
+- Guam
+  - [Partner Page](https://www.metrc.com/partner/guam/)
+- Louisiana
+  - [Partner Page](https://www.metrc.com/partner/louisiana/)
+- Maine
+  - [Partner Page](https://www.metrc.com/partner/maine/)
+  - [Login](https://me.metrc.com/log-in/)
+  - [API Documentation](https://api-me.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/maine-integration-and-api/)
+- Maryland
+  - [Partner Page](https://www.metrc.com/partner/maryland/)
+  - [Login](https://md.metrc.com/log-in/)
+  - [API Documentation](https://api-md.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/maryland-integration-and-api/)
+- Massachusetts
+  - [Partner Page](https://www.metrc.com/partner/massachusetts/)
+  - [Login](https://ma.metrc.com/log-in/)
+  - [API Documentation](https://api-ma.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/Massachusetts-integration-and-api/)
+- Michigan
+  - [Partner Page](https://www.metrc.com/partner/michigan/)
+  - [Login](https://mi.metrc.com/log-in/)
+  - [API Documentation](https://api-mi.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/michigan-integration-and-api/)
+- Minnesota
+  - [Partner Page](https://www.metrc.com/partner/minnesota/)
+  - [Login](https://mn.metrc.com/log-in/)
+  - [API Documentation](https://api-mn.metrc.com/Documentation/)
+- Mississippi
+  - [Partner Page](https://www.metrc.com/partner/mississippi/)
+  - [Login](https://ms.metrc.com/log-in/)
+  - [API Documentation](https://api-ms.metrc.com/Documentation/)
+- Missouri
+  - [Partner Page](https://www.metrc.com/partner/missouri/)
+  - [Login](https://mo.metrc.com/log-in/)
+  - [API Documentation](https://api-mo.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/mississippi-integration-and-api/)
+- Montana
+  - [Partner Page](https://www.metrc.com/partner/montana/)
+  - [Login](https://mt.metrc.com/log-in/)
+  - [API Documentation](https://api-mt.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/montana-integration-and-api/)
+- Nevada
+  - [Partner Page](https://www.metrc.com/partner/nevada/)
+  - [Login](https://nv.metrc.com/log-in/)
+  - [API Documentation](https://api-nv.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/nevada-integration-and-api/)
+- New Jersey
+  - [Partner Page](https://www.metrc.com/partner/new-jersey/)
+  - [Login](https://nj.metrc.com/log-in/)
+  - [API Documentation](https://api-nj.metrc.com/Documentation/)
+- Ohio
+  - [Partner Page](https://www.metrc.com/partner/ohio/)
+  - [Login](https://oh.metrc.com/log-in/)
+  - [API Documentation](https://api-oh.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/ohio-integration-and-api/)
+- Oklahoma
+  - [Partner Page](https://www.metrc.com/partner/oklahoma/)
+  - [Login](https://ok.metrc.com/log-in/)
+  - [API Documentation](https://api-ok.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/oklahoma-integration-and-api/)
+- Oregon
+  - [Partner Page](https://www.metrc.com/partner/oregon/)
+  - [Login](https://or.metrc.com/log-in/)
+  - [API Documentation](https://api-or.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/oregon-integration-and-api/)
+- Rhode Island
+  - [Partner Page](https://www.metrc.com/partner/rhode-island/)
+  - [Login](https://sd.metrc.com/log-in/)
+  - [API Documentation](https://api-sd.metrc.com/Documentation/)
+- South Dakota
+  - [Partner Page](https://www.metrc.com/partner/south-dakota/)
+  - [Login](https://sd.metrc.com/log-in/)
+  - [API Documentation](https://api-sd.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/south-dakota-integration-and-api/)
+- West Virginia
+  - [Partner Page](https://www.metrc.com/partner/west-virginia/)
+  - [Login](https://wv.metrc.com/log-in/)
+  - [API Documentation](https://api-wv.metrc.com/Documentation/)
+  - [API Onboarding](https://www.metrc.com/integration-and-api/west-virginia-integration-and-api/)
 
 ## Metrc Key Components
 
-Metrc’s compliance ecosystem comprises several key components, each of which has its own usability challenges:
+Metrc’s compliance ecosystem is built around several key components, each serving a unique role in ensuring cannabis industry compliance with state regulations:
 
-- **User Interface**: The Metrc web-based interface is widely criticized for its dated design, complex navigation, and lack of intuitive features. Users often report difficulty in finding and inputting information, which leads to wasted time and increased risk of error.
-- **Metrc API**: The application programming interface (API) allows integrators and operators to automate tracking and compliance. However, the API is notorious for being under-documented and challenging to work with, especially for smaller businesses without dedicated tech resources.
-- **RFID Tags**: These are required for tracking each plant and product in the system, yet they are expensive, prone to issues, with tags often getting damaged or becoming unreadable, leading to additional costs and compliance complications.
+### **Web UI**
+The Metrc platform's primary tool is its web-based user interface (Web UI). In states that have adopted Metrc as their compliance tracking system, all licensed cannabis businesses are required to use this interface to report essential compliance data. Key reportable events include:
+
+- **Cultivation Activities**: Planting, harvesting, and waste disposal.
+- **Manufacturing**: Processing raw cannabis into consumable products.
+- **Transportation**: Tracking the movement of products between licensed facilities.
+- **Testing**: Documenting results from state-mandated lab testing.
+- **Sales**: Recording transactions at dispensaries.
+
+Despite the availability of an API, many compliance actions must still be completed through the Web UI due to gaps in API coverage.
+
+### **Metrc API**
+Metrc provides an API designed to enable licensed operators and third-party integrators to programmatically interact with its system. 
+
+There are two versions of the API:
+
+- **v1 (Free)**: Available at no cost, this version provides basic functionality for interacting with Metrc’s compliance system.
+- **v2 ("Metrc Connect", Paid)**: A premium version with some additional features, requiring payment for access.
+
+### **RFID Tags**
+Radio-frequency identification (RFID) tags are mandatory for tracking every plant and product within the Metrc system. These tags play a critical role in enabling accurate seed-to-sale tracking. States differ in how these tags are funded:
+
+- In some states, the government covers the cost of RFID tags.
+- In others, the expense is borne by the businesses themselves.
+
+### **State Agency Interface**
+Metrc also provides tools for state agencies to monitor and audit cannabis license holders. This lesser-known component of Metrc's platform grants state regulators full visibility into the activity of licensed businesses, enabling enforcement of compliance standards. Features available to state agencies include:
+
+- **Audit Tools**: For detailed reviews of licensee data and activity.
+- **System-Wide Monitoring**: Allowing oversight of all cannabis operations within the state.
+
+These tools form an integral part of Metrc's value proposition to state governments, enhancing transparency and accountability across the regulated market.
+
+## Criticisms of the Metrc API
+
+The Metrc API is often criticized for its limitations and challenges.
+
+1. **Dual API Key Requirement**  
+   The Metrc API operates in an unusual manner by requiring *two* API keys to function:
+   - One API key is issued to the cannabis business itself.
+   - The other API key is issued to an approved Metrc integrator.  
+     
+   Becoming an approved integrator involves navigating a state-specific approval process, as each U.S. state mandates its own procedures. This effectively means:
+   - Cannabis businesses cannot directly access their own data through the API unless they work with a state-approved integrator.
+   - The added dependency on integrators creates barriers for businesses seeking full control of their data.
+
+2. **Incomplete Compliance Support**  
+   Neither version of the Metrc API fully supports all required compliance actions. As a result:
+   - Cannabis businesses must frequently rely on Metrc’s web-based user interface (Web UI) alongside the API.
+   - This dual dependency increases operational inefficiencies and complexity.
+
+3. **Cost of Access**  
+   - Access to the Metrc API v2 is not free. Businesses are charged for using it, effectively imposing a fee for accessing their own compliance data.
+   - This pricing structure adds to the financial burden of regulatory compliance.
+
+4. **Performance Issues**  
+   The Metrc API suffers from significant technical shortcomings:
+   - **Slow Response Times**: The API often performs poorly under load, leading to delays.
+   - **Lack of Usability**: Developers frequently report the API as difficult to use due to its unintuitive design.
+   - **Poor Documentation**: Incomplete or unclear documentation makes implementation and troubleshooting unnecessarily challenging.
+   - **Unhelpful Error Handling**: The API returns generic or unclear error codes, complicating error resolution for developers and users.
 
 ## State-Specific Metrc Implementations
 
 Each state implements Metrc differently, based on specific regulations and requirements mandated by its regulatory bodies. This means Metrc operates as a slightly different system in each state, adding another layer of complexity for operators who must adapt to the unique requirements where they operate. For multi-state operators, these differences create significant operational challenges, as compliance processes may vary dramatically across state lines.
 
-These state-by-state differences often mean that cannabis businesses must hire dedicated compliance personnel or use third-party software to manage the different requirements of each Metrc instance. For operators expanding to multiple states, these variations add significant costs and administrative burden, as they must adapt to each state’s unique regulatory environment and deal with the lack of standardization in Metrc’s system.
-
-## State Compliance and Reporting
-
-Compliance with Metrc’s tracking requirements is mandatory in many states where Metrc is the official system. However, the system’s limitations make it difficult for operators to maintain compliance, leading to operational inefficiencies and potential fines for minor issues that are often outside the operators’ control. 
-
-### Reporting Requirements
-
-- **Daily Reporting**: Many states require daily reporting of all activities, which is challenging for operators due to Metrc’s outdated design and lack of automation options. This leads to additional labor costs as employees spend more time than necessary on reporting.
-- **Inventory Audits**: Regular audits are required to ensure compliance, yet Metrc’s rigid and convoluted reporting process often complicates audits rather than aiding them.
-- **Sales Tracking**: Tracking sales within Metrc is a frequent pain point, as operators report that the system’s design does not align well with the realities of retail operations. This misalignment leads to constant errors and discrepancies.
-
-### Compliance Violations
-
-The lack of flexibility and intuitive design in Metrc’s system means that compliance violations are often the result of system errors or limitations rather than genuine operator mistakes. Common issues include missing or unreadable tags, system outages, and data entry problems, which are difficult for operators to manage and can result in fines or license suspensions.
-
-## Metrc API
-
-The Metrc API is designed to allow licensed operators and integrators to programmatically interact with the compliance system. While this could theoretically streamline reporting and compliance, in practice, the API’s limitations and lack of robust error handling make it a frequent source of frustration. Common complaints include a lack of consistent documentation, unclear error codes, and frequent rate limits that disrupt business operations.
-
 ## Metrc RFID Tags
 
-Metrc "tags" are a cornerstone of Metrc’s compliance system, enabling a standardized way to track cannabis plants and products from growth to sale. Each legal cannabis plant or product is assigned a unique tag, issued by Metrc, to ensure that items can be identified and monitored across the supply chain. 
+Metrc "tags" are a cornerstone of Metrc’s compliance system, enabling a standardized way to track cannabis plants and products from growth to sale. Each legal cannabis plant or product is assigned a unique identifer, or UID, issued by Metrc, to ensure that items can be identified and monitored across the supply chain. 
 
 Each tag is a 4"x1.5" rectangular piece of printed plastic uniquely tied to a UID in Metrc's database. The **UID** is a 24 character identifier that uniquely a plant batch, plant, or cannabis package. `1A440000C030000000001234` is an example of a UID.
 
@@ -67,8 +215,8 @@ Each UID can only be owned by one cannabis license at any given time. These UIDs
 
 ### Types of Metrc Tags
 
-1. **Plant Tags**: These tags are applied to individual plants, but many operators report that the tagging system is both expensive and susceptible to human error. Missing or unreadable tags frequently lead to compliance issues, even if operators have followed all other guidelines.
-2. **Package Tags**: Package tags are applied post-harvest, though operators report frequent problems with these tags becoming detached or damaged. These issues often force businesses to repackage or retag products, adding unnecessary costs and complications.
+1. **Plant Tags**: Plant tags are applied to individual mature plants, and in some states, plant batches.
+2. **Package Tags**: Package tags are applied post-harvest to any quantity of cannabis in any form that is not waste.
 
 ### How RFID Works in Metrc
 
@@ -80,26 +228,27 @@ In practice, Metrc’s RFID system has proven to be a double-edged sword for can
 
 For a technology intended to ensure accurate, automated compliance, RFID in Metrc has become an ongoing pain point for cannabis operators, creating more challenges than solutions. Operators are left with the task of working around a system that, rather than simplifying compliance, requires constant vigilance and manual intervention to maintain accurate records.
 
+Metrc's RFID tags are expensive and single-use. The reality of this is that cannabis businesses across the US pay thousands of dollars annually to purchase tags, only to throw them away at the end of the year. Since these tags contain RFID chips, the effect of this process generates a tremendous quantity of e-waste.
 
 ## What is RFID?
 
-RFID (Radio Frequency Identification) is a technology that uses radio waves to transfer data between an RFID tag and a reader, allowing for automated tracking and identification of items without requiring line-of-sight scanning. In theory, RFID streamlines the tracking of cannabis plants and products in the Metrc system, enabling regulatory oversight and compliance through automated data collection. However, RFID implementation in Metrc often suffers from reliability and accuracy issues, adding complexity and frustration to daily operations.
+RFID (Radio Frequency Identification) is a technology that uses radio waves to transfer data between an RFID tag and a reader, allowing for automated tracking and identification of items without requiring line-of-sight scanning. In theory, RFID streamlines the tracking of cannabis plants and products in the Metrc system, enabling regulatory oversight and compliance through automated data collection. RFID implementation in Metrc often suffers from reliability and accuracy issues, adding complexity and frustration to daily operations.
 
 #### RFID Frequencies and Tag Technology
 
 RFID operates at different frequencies, which affect its range, speed, and ability to pass through materials:
 
-1. **Low-Frequency (LF)** (125-134 kHz): Offers a short read range (typically inches to a foot) and can penetrate materials like liquids and metals more effectively, but it transmits data slowly. This frequency is rarely used in inventory systems like Metrc, as its range limitations make it impractical for large-scale applications.
+1. **Low-Frequency (LF)** (125-134 kHz): Offers a short read range (typically inches to a foot) and can penetrate materials like liquids and metals more effectively, but it transmits data slowly. Examples include pet microchips and keycard fobs.
 
-2. **High-Frequency (HF)** (13.56 MHz): This frequency offers a slightly longer range (up to 3 feet) and faster data transfer than LF. HF RFID tags are typically used for tasks requiring close-range scans, but the technology still lacks the range and speed necessary for large-scale automated tracking in the Metrc system.
+2. **High-Frequency (HF)** (13.56 MHz): This frequency offers a slightly longer range (up to 3 feet) and faster data transfer than LF. Examples include contactless payment cards and Near Field Communication (NFC) scanning.
 
-3. **Ultra-High-Frequency (UHF)** (860-960 MHz): UHF RFID is the standard used in most industrial and inventory applications, including Metrc. UHF tags offer a long read range (up to 20-30 feet in optimal conditions), making them suitable for scanning large quantities of items at once. However, UHF tags are highly susceptible to interference from metal, liquids, and other environmental factors, which can cause read failures and reduce accuracy.
-
-The Metrc system relies on UHF RFID for its longer read range and ability to scan multiple tags simultaneously. However, the environmental sensitivities of UHF technology often result in inconsistent readings, requiring operators to manually correct errors or re-scan items.
+3. **Ultra-High-Frequency (UHF)** (860-960 MHz): UHF RFID is the standard used in most industrial and inventory applications, including Metrc. UHF tags offer a long read range (up to 20-30 feet in optimal conditions), making them suitable for scanning large quantities of items at once. UHF tags are highly susceptible to interference from metal, liquids, and other environmental factors, which can cause read failures and reduce accuracy.
 
 #### How RFID Readers (Scan Guns) Work in Metrc
 
-RFID readers, commonly called "scan guns," are handheld devices or fixed scanners that emit radio waves to locate and read RFID tags within their range. These readers are equipped with antennas that can detect tags in the surrounding area, gathering data from multiple tags in a single scan. In theory, scan guns should simplify the process of counting, organizing, and tracking inventory. However, the Metrc system’s reliance on scan guns has introduced several significant issues:
+RFID readers, commonly called "scan guns," are handheld devices or fixed scanners that emit radio waves to locate and read RFID tags within their range. These readers are equipped with antennas that can detect tags in the surrounding area, gathering data from multiple tags in a single scan. In theory, scan guns should simplify the process of counting, organizing, and tracking inventory. 
+
+The Metrc system’s reliance on scan guns has introduced several significant issues:
 
 1. **Interference and Environmental Factors**: UHF RFID readers are sensitive to interference from metal surfaces, water, and even other electronic devices, which are common in grow facilities. For example, the humidity in cultivation areas and the use of metal shelving can interfere with signal transmission, making it difficult to read tags reliably.
 
@@ -107,16 +256,14 @@ RFID readers, commonly called "scan guns," are handheld devices or fixed scanner
 
 3. **Read Directionality**: UHF readers typically have a directional antenna, meaning they are more effective when pointed directly at a tag. In busy environments where tags may be stacked or positioned at awkward angles, directional limitations result in missed scans and force operators to re-scan items manually.
 
-4. **Batch Scanning Issues**: Metrc promotes RFID as a tool for batch scanning, which should theoretically allow operators to capture data from multiple tags in one go. However, the system’s inconsistent performance often results in partial reads, where only some of the tags are successfully captured. This leads to gaps in data, requiring operators to manually verify inventory counts, a time-consuming and error-prone process.
+4. **Batch Scanning Issues**: Metrc promotes RFID as a tool for batch scanning, which should theoretically allow operators to capture data from multiple tags in one go. The system’s inconsistent performance often results in partial reads, where only some of the tags are successfully captured. 
 
 #### Common Problems with RFID in Metrc
 
 The challenges of using RFID in Metrc stem not only from the technology itself but also from its implementation within a demanding compliance framework. Operators frequently report these issues:
 
-- **Missed Scans**: Due to environmental interference and tag placement, scans often miss certain tags, especially those blocked by metal objects or other tags. This necessitates repeated scans, costing operators valuable time.
+- **Missed Scans**: Due to environmental interference and tag placement, scans often miss certain tags, especially those blocked by metal objects or other tags. 
   
-- **Unreliable Data Capture**: Inconsistent RFID performance in Metrc often results in unreliable data, forcing operators to perform manual checks. This undermines the benefit of using RFID as an automated tracking tool.
+- **Unreliable Data Capture**: Inconsistent RFID performance in Metrc often results in unreliable data, forcing operators to perform manual checks. 
 
-- **Manual Data Entry for Failed Reads**: When RFID tags fail to scan, operators are often required to enter the data manually. Not only does this increase workload, but it also introduces the risk of human error, which could lead to compliance violations.
-
-- **High Cost of Equipment and Tags**: RFID readers and tags are costly, and the additional expense can be significant for operators already working within tight margins. The need to replace lost or damaged tags adds to these ongoing costs, further impacting the feasibility of RFID as a compliance tool.
+- **High Cost of Equipment and Tags**: RFID readers and tags are costly, and the additional expense can be significant for operators already working within tight margins. 
