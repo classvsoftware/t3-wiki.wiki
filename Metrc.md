@@ -1,10 +1,10 @@
 - [Overview](#overview)
 - [Which states use METRC?](#which-states-use-metrc)
 - [Metrc Key Components](#metrc-key-components)
-  - [**Web UI**](#web-ui)
-  - [**Metrc API**](#metrc-api)
-  - [**RFID Tags**](#rfid-tags)
-  - [**State Agency Interface**](#state-agency-interface)
+  - [Web UI](#web-ui)
+  - [Metrc API](#metrc-api)
+  - [RFID Tags](#rfid-tags)
+  - [State Agency Interface](#state-agency-interface)
 - [Criticisms of the Metrc API](#criticisms-of-the-metrc-api)
 - [State-Specific Metrc Implementations](#state-specific-metrc-implementations)
 - [Metrc RFID Tags](#metrc-rfid-tags)
@@ -132,7 +132,7 @@ Metrc (Marijuana Enforcement Tracking Reporting Compliance) is a state-mandated 
 
 Metrc’s compliance ecosystem is built around several key components, each serving a unique role in ensuring cannabis industry compliance with state regulations:
 
-### **Web UI**
+### Web UI
 The Metrc platform's primary tool is its web-based user interface (Web UI). In states that have adopted Metrc as their compliance tracking system, all licensed cannabis businesses are required to use this interface to report essential compliance data. Key reportable events include:
 
 - **Cultivation Activities**: Planting, harvesting, and waste disposal.
@@ -143,7 +143,7 @@ The Metrc platform's primary tool is its web-based user interface (Web UI). In s
 
 Despite the availability of an API, many compliance actions must still be completed through the Web UI due to gaps in API coverage.
 
-### **Metrc API**
+### Metrc API
 Metrc provides an API designed to enable licensed operators and third-party integrators to programmatically interact with its system. 
 
 There are two versions of the API:
@@ -151,13 +151,13 @@ There are two versions of the API:
 - **v1 (Free)**: Available at no cost, this version provides basic functionality for interacting with Metrc’s compliance system.
 - **v2 ("Metrc Connect", Paid)**: A premium version with some additional features, requiring payment for access.
 
-### **RFID Tags**
+### RFID Tags
 Radio-frequency identification (RFID) tags are mandatory for tracking every plant and product within the Metrc system. These tags play a critical role in enabling accurate seed-to-sale tracking. States differ in how these tags are funded:
 
 - In some states, the government covers the cost of RFID tags.
 - In others, the expense is borne by the businesses themselves.
 
-### **State Agency Interface**
+### State Agency Interface
 Metrc also provides tools for state agencies to monitor and audit cannabis license holders. This lesser-known component of Metrc's platform grants state regulators full visibility into the activity of licensed businesses, enabling enforcement of compliance standards. Features available to state agencies include:
 
 - **Audit Tools**: For detailed reviews of licensee data and activity.
