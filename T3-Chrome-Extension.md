@@ -20,12 +20,12 @@ T3 is not supported on Firefox or Safari
 
 ## Getting Started
 
-[Getting Started with the T3 Chrome Extension](/T3-Chrome-Extension/Getting-Started.md)
+[Getting Started with the T3 Chrome Extension](./T3-Chrome-Extension/Getting-Started.md)
 
 ## Primary Features
 
-[T3 Chrome Extension Primary Features](/T3-Chrome-Extension/Primary-Features.md)
+[T3 Chrome Extension Primary Features](./T3-Chrome-Extension/Primary-Features.md)
 
 ## T3+ Features
 
-[T3 Chrome Extension T3+ Features](/T3-Chrome-Extension/T3+-Features.md)
+[T3 Chrome Extension T3+ Features](./T3-Chrome-Extension/T3+-Features.md)

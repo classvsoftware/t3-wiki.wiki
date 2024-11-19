@@ -41,7 +41,7 @@ The T3 API can perform any task that is available to you on the metrc.com web in
 
 ## Getting Started
 
-[Getting started with the T3 API](/T3-API/Getting-Started.md)
+[Getting started with the T3 API](./T3-API/Getting-Started.md)
 
 ## Google Sheet Sync
 
