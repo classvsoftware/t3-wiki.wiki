@@ -29,29 +29,29 @@
 
 T3 features an advanced in-page search engine that allows you to quickly locate anything in a license with simple text search.
 
-![T3 Search Bar](../images/t3-chrome-extension/t3-search-bar.png)
+![T3 Search Bar](./images/t3-chrome-extension/t3-search-bar.png)
 *The in-page T3 search bar*
 
 The search engine can locate anything in Metrc, and you can specify filters to drill down to find exactly what you need.
 
-![Expanded T3 Search Bar](../images/t3-chrome-extension/t3-search-bar-expanded.png)
+![Expanded T3 Search Bar](./images/t3-chrome-extension/t3-search-bar-expanded.png)
 *The expanded T3 search engine*
 
 Results show important at-a-glance details useful for quick lookups
 
-![T3 search results](../images/t3-chrome-extension/t3-search-results.png)
+![T3 search results](./images/t3-chrome-extension/t3-search-results.png)
 *T3 search results*
 
 When using T3, everything in Metrc has its own link. Apply filters to any Metrc table, then use the current URL to re-apply all existing filters.
 
-![T3 unique link](../images/t3-chrome-extension/t3-search-link.png)
+![T3 unique link](./images/t3-chrome-extension/t3-search-link.png)
 *Unique link automatically assigns Metrc table filters*
 
 ### License Dashboard
 
 The T3 interface shows a dashboard summary of all license activity in the last 24 hours.
 
-![T3 dashboard](../images/t3-chrome-extension/t3-dashboard.png)
+![T3 dashboard](./images/t3-chrome-extension/t3-dashboard.png)
 *T3 dashboard displaying 24-hour activity in the current license*
 
 ### CSV Form Fill
@@ -87,10 +87,10 @@ T3 free version limits the number of tags. T3+ has unlimited label printing.
 
 T3 allows you to quickly and easily view and print PDFs from Metrc, including manifest PDFs and lab result COA PDFs.
 
-![T3 package context menu](../images/t3-chrome-extension/t3-package-context-menu.png)
+![T3 package context menu](./images/t3-chrome-extension/t3-package-context-menu.png)
 *T3 package context menu*
 
-![T3 COA preview](../images/t3-chrome-extension/t3-coa-preview.png)
+![T3 COA preview](./images/t3-chrome-extension/t3-coa-preview.png)
 *T3 COA preview*
 
 ### Quick Select
