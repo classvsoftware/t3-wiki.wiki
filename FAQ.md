@@ -15,7 +15,7 @@
 - [How to sign up for T3+?](#how-to-sign-up-for-t3)
 
 ## What is T3?
-T3 is a group of software tools for cannabis operators who use [Metrc](https://metrc.com). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 
+T3 is a group of software tools for cannabis operators who use [Metrc](/Metrc). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 
 
 T3 is not affiliated with Metrc.
 
