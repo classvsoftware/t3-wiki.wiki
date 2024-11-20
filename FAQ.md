@@ -15,7 +15,7 @@
 - [How to sign up for T3+?](#how-to-sign-up-for-t3)
 
 ## What is T3?
-T3 is a group of software tools for cannabis operators who use [Metrc](/Metrc). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 
+T3 is a group of software tools for cannabis operators who use [Metrc](./Metrc). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 
 
 T3 is not affiliated with Metrc.
 
@@ -48,8 +48,8 @@ Each of these components can be used for free, but [subscribing to T3+](https://
 - **Privacy and security are priorities.** T3 never syncs, sells, or shares your Metrc data or activity.
 - **A vast community behind T3.** Thousands of businesses across the U.S. rely on T3 daily.
 - **Try T3 for free.** All T3 products offer free basic tiers.
-- **Simple, affordable pricing.** [T3+](/T3+) offers a 30-day free trial with flexible, budget-friendly plans, and each tier grants full access to premium features.
-- **Effortless to use.** T3 connects directly to [Metrc](/Metrc), eliminating syncing, API keys, and hassle.
+- **Simple, affordable pricing.** [T3+](./T3+) offers a 30-day free trial with flexible, budget-friendly plans, and each tier grants full access to premium features.
+- **Effortless to use.** T3 connects directly to [Metrc](./Metrc), eliminating syncing, API keys, and hassle.
 - **Seamless integration.** Keep using your current software. T3 fits in when you need it and stays out of the way when you don’t.
 
 ## Who operates T3?
@@ -57,7 +57,7 @@ T3 is operated by [Matt Frisbie](https://mattfriz.com)
 
 ## Is T3 free?
 
-All T3 products offer a free basic version that does not require signup. You can [subscribe to T3+](/T3+) to gain access to additional tools and features.
+All T3 products offer a free basic version that does not require signup. You can [subscribe to T3+](./T3+) to gain access to additional tools and features.
 
 ## How much does T3+ cost?
 
@@ -72,11 +72,11 @@ The T3+ Basic subscription includes one seat for $19/month.
 
 ## What is included with T3+?
 
-Head over to [T3+ Features](/T3+.md) to learn more about what is included with a T3+ subscription.
+Head over to [T3+ Features](./T3+) to learn more about what is included with a T3+ subscription.
 
 ## How to get updates for the T3 Chrome Extension?
 
-The [T3 Chrome Extension](/T3-Chrome-Extension) will update automatically. Once an update is pushed to the [Chrome Web Store](https://trackandtrace.tools/extension), most users will receive it within 24 hours, and usually faster than that.
+The [T3 Chrome Extension](./T3-Chrome-Extension) will update automatically. Once an update is pushed to the [Chrome Web Store](https://trackandtrace.tools/extension), most users will receive it within 24 hours, and usually faster than that.
 
 If for some reason you need to force your installed version to update immediately, the fastest and easiest method is to uninstall T3, and then immediately re-install from the Chrome Web Store.
 
@@ -87,7 +87,8 @@ You can find the version of the currently installed T3 Chrome Extension in the e
 1) Click the T3 icon at the top of the browser, to the right of the URL
 2) The T3 popup will open. Look to the bottom of the popup to find your version number.
 
-![Finding your installed T3 Chrome Extension version](./images/t3-chrome-extension/version.png)
+
+<img alt="Finding your installed T3 Chrome Extension version" src="./images/t3-chrome-extension/version.png"  style="max-width: 400px; width: 100%;">
 *Finding your installed T3 Chrome Extension version*
 
 ## How to report problems with T3?
@@ -102,7 +103,7 @@ If you find an issue with any T3 product, there are three ways to get in touch s
 
 The T3 Chrome Extension includes a link to the [problem report form](https://docs.google.com/forms/d/e/1FAIpQLSd2hQFwtXyv1Bco9nHN9d4tEqkgbhe3w-WdbZAemBCTD_19VQ/viewform) in the toolbar menu:
 
-![Bug report button](./images/t3-chrome-extension/report-bug-button.png)
+<img alt="Bug report button" src="./images/t3-chrome-extension/report-bug-button.png"  style="max-width: 400px; width: 100%;">
 
 ## Does T3 collect analytics or save my Metrc data?
 
@@ -114,4 +115,4 @@ Reach out to [matt@trackandtrace.tools](mailto:matt@trackandtrace.tools) with qu
 
 ## How to sign up for T3+?
 
-Head over to the [T3+ Wiki Page](/T3+) to learn more, or head over to [https://dash.trackandtrace.tools](https://dash.trackandtrace.tools) to start your free trial.
+Head over to the [T3+ Wiki Page](./T3+) to learn more, or head over to [https://dash.trackandtrace.tools](https://dash.trackandtrace.tools) to start your free trial.

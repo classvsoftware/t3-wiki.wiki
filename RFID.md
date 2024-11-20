@@ -26,19 +26,19 @@ RFID operates at different frequencies, which affect its range, speed, and abili
 
 1. **Low-Frequency (LF)** (125-134 kHz): Offers a short read range (typically inches to a foot) and can penetrate materials like liquids and metals more effectively, but it transmits data slowly. Examples include pet microchips and keycard fobs.
 
-   ![Low-Frequency RFID keyfob](./images/rfid/low-frequency-rfid-keyfob.jpg)
+   <img src="./images/rfid/low-frequency-rfid-keyfob.jpg" alt="Low-Frequency RFID keyfob" style="max-width: 400px; width: 100%;">
    *Low-Frequency RFID keyfob*
 
 2. **High-Frequency (HF)** (13.56 MHz): This frequency offers a slightly longer range (up to 3 feet) and faster data transfer than LF. Examples include contactless payment cards and Near Field Communication (NFC) scanning.
 
-   ![High-Frequency RFID NFC](./images/rfid/high-frequency-rfid-credit-card-nfc.jpeg)
+   <img src="./images/rfid/high-frequency-rfid-credit-card-nfc.jpeg" alt="High-Frequency RFID NFC" style="max-width: 400px; width: 100%;">
    *High-Frequency RFID NFC chip read*
 
 3. **Ultra-High-Frequency (UHF)** (860-960 MHz): UHF RFID is the standard used in most industrial and inventory applications, including Metrc. UHF tags offer a long read range (up to 20-30 feet in optimal conditions), making them suitable for scanning large quantities of items at once. UHF tags are highly susceptible to interference from metal, liquids, and other environmental factors, which can cause read failures and reduce accuracy.
 
    Scanning a UHF RFID tag requires a high-power scanner. These scanners can be very expensive, often costing thousands of dollars.
 
-   ![Ultra-High Frequency RFID chip](./images/rfid/uhf-rfid-chip.jpg)
+   <img src="./images/rfid/uhf-rfid-chip.jpg" alt="Ultra-High Frequency RFID chip" style="max-width: 400px; width: 100%;">
    *Ultra-High Frequency RFID chip*
 
 ## RFID Scanners
@@ -47,13 +47,14 @@ RFID scanners, also known as RFID readers, are crucial components of an RFID sys
 
 1. **Handheld RFID Scanners**: These scanners are portable and are typically used in warehouses, retail stores, and other locations where mobility is important. They can scan tags at different frequencies, depending on the type of tag being used.
 
-   ![Handheld RFID Scanner](./images/rfid/c72.webp)
+   <img src="./images/rfid/c72.webp" alt="Handheld RFID Scanner" style="max-width: 400px; width: 100%;">
    *Handheld RFID Scanner*
 
 2. **Fixed RFID Readers**: Fixed readers are installed in a specific location, such as entry points in warehouses or production lines. They provide continuous scanning of tags that pass through their read range, making them ideal for automated tracking.
 
-   ![Fixed RFID Reader](./images/rfid/fixed-rfid-reader.jpg)
+   <img src="./images/rfid/fixed-rfid-reader.jpg" alt="Fixed RFID Reader" style="max-width: 400px; width: 100%;">
    *Fixed RFID Reader*
+
 
 3. **Integrated RFID Readers**: These readers combine the reader and antenna in a single device, making them easy to install and use in various environments. They are commonly used in applications where space is limited or where a compact solution is needed.
 
@@ -61,4 +62,4 @@ RFID scanners can be equipped with different types of antennas to suit the speci
 
 ## Next Steps
 
-Read about [how RFID works in Metrc](/Metrc#how-rfid-works-in-metrc)
+Read about [how RFID works in Metrc](./Metrc#how-rfid-works-in-metrc)
