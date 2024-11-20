@@ -59,8 +59,7 @@ The T3 interface shows a dashboard summary of all license activity in the last 2
 T3 allows you to automatically fill out *any* Metrc form using just a CSV.
 
 [![Metrc CSV Autofill](https://img.youtube.com/vi/PyM30jB-G8I/0.jpg)](https://www.youtube.com/watch?v=PyM30jB-G8I)
-
-*Demo of Metrc CSV Autofill*
+[*Demo of Metrc CSV Autofill*](https://www.youtube.com/watch?v=PyM30jB-G8I)
 
 T3 CSV autofill reads out values from a `.t3csv` template file and writes these values into any Metrc form. The following fields all can be autofilled:
 
@@ -72,8 +71,7 @@ T3 CSV autofill reads out values from a `.t3csv` template file and writes these 
 - Photos
 
 [![Formatting Different Inputs for Metrc CSV Autofill](https://img.youtube.com/vi/kCKC4SFMJH4/0.jpg)](https://www.youtube.com/watch?v=kCKC4SFMJH4)
-
-*Demo of different form field types in T3 csv autofill*
+[*Demo of different form field types in T3 csv autofill*](https://www.youtube.com/watch?v=kCKC4SFMJH4)
 
 T3 free version limits the number of rows. T3+ has unlimited form fills.
 
@@ -96,6 +94,8 @@ T3 allows you to quickly and easily view and print PDFs from Metrc, including ma
 ### Quick Select
 
 All T3 Cultivation and Package tools use a quick select interface, allowing you to instantly select any number of Metrc tags for the task at hand.
+
+
 
 ### Batch Submit
 

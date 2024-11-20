@@ -14,4 +14,4 @@ T3 is a group of software tools for cannabis operators who use [Metrc](https://m
 T3 is not affiliated with Metrc.
 
 ## Next Steps
-To learn more about T3, head over to the [FAQ](./FAQ) or click a link in the sidebar.
+To learn more about T3, head over to the [FAQ](./FAQ) or choose a topic in the sidebar.

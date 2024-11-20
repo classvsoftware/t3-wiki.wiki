@@ -9,12 +9,10 @@
 - [State-Specific Metrc Implementations](#state-specific-metrc-implementations)
 - [Metrc RFID Tags](#metrc-rfid-tags)
   - [Types of Metrc Tags](#types-of-metrc-tags)
-  - [How RFID Works in Metrc](#how-rfid-works-in-metrc)
-  - [The Reality of RFID in Metrc Compliance](#the-reality-of-rfid-in-metrc-compliance)
-- [What is RFID?](#what-is-rfid)
-    - [RFID Frequencies and Tag Technology](#rfid-frequencies-and-tag-technology)
-    - [How RFID Readers (Scan Guns) Work in Metrc](#how-rfid-readers-scan-guns-work-in-metrc)
-    - [Common Problems with RFID in Metrc](#common-problems-with-rfid-in-metrc)
+- [How RFID Readers (Scan Guns) Work in Metrc](#how-rfid-readers-scan-guns-work-in-metrc)
+  - [Criticisms of RFID in Metrc](#criticisms-of-rfid-in-metrc)
+  - [Cost and Environmental Impact](#cost-and-environmental-impact)
+  - [Practical Use of RFID in Metrc Compliance](#practical-use-of-rfid-in-metrc-compliance)
 
 ## Overview
 
@@ -200,70 +198,54 @@ Each state implements Metrc differently, based on specific regulations and requi
 
 ## Metrc RFID Tags
 
-Metrc "tags" are a cornerstone of Metrc’s compliance system, enabling a standardized way to track cannabis plants and products from growth to sale. Each legal cannabis plant or product is assigned a unique identifer, or UID, issued by Metrc, to ensure that items can be identified and monitored across the supply chain. 
+Metrc "tags" are a cornerstone of Metrc's compliance system, enabling standardized tracking of cannabis plants and products from growth to sale. Each cannabis plant or product is assigned a unique identifier (UID) issued by Metrc, which allows items to be identified and monitored throughout the supply chain.
 
-Each tag is a 4"x1.5" rectangular piece of printed plastic uniquely tied to a UID in Metrc's database. The **UID** is a 24 character identifier that uniquely a plant batch, plant, or cannabis package. `1A440000C030000000001234` is an example of a UID.
+Each tag is a 4"x1.5" rectangular piece of printed plastic linked to a UID in Metrc's database. The **UID** is a 24-character identifier that uniquely represents a plant batch, individual plant, or cannabis package. For example, `1A440000C030000000001234` is a UID.
 
-![Metrc Tag](./images/metrc-tag.png)
+![Metrc Tag](./images/metrc/metrc-tag.png)
 
-A Metrc tag identifies the corresponding UID in one of three ways:
-- The UID is printed on the tag
-- A Code128 barcode that can be scanned with an optical barcode scanner
-- An embedded UHF RFID chip that returns the UID when scanned with a RFID reader
+A Metrc tag identifies the corresponding UID in three ways:
+- **Printed UID**: The UID is printed on the tag.
+- **Barcode**: A [Code 128](https://en.wikipedia.org/wiki/Code_128) barcode is included, which can be scanned with an optical barcode scanner.
+- **RFID Chip**: An embedded [UHF RFID chip](/RFID) returns the UID when scanned with an RFID reader.
 
-Each UID can only be owned by one cannabis license at any given time. These UIDs are passed between Metrc licenses via *transfers*.
+Each UID can only be owned by one cannabis license at a time, and these UIDs are transferred between licenses using *transfers*.
 
 ### Types of Metrc Tags
 
-1. **Plant Tags**: Plant tags are applied to individual mature plants, and in some states, plant batches.
-2. **Package Tags**: Package tags are applied post-harvest to any quantity of cannabis in any form that is not waste.
+1. **Plant Tags**: Applied to individual mature plants, and in some states, plant batches.
+2. **Package Tags**: Applied post-harvest to any quantity of cannabis in any form that is not waste.
 
-### How RFID Works in Metrc
+## How RFID Readers (Scan Guns) Work in Metrc
 
-Each RFID tag in the Metrc system is embedded with a unique identifier that corresponds to detailed records in the system, such as plant strain, growth stage, weight, and batch information. The RFID readers, or "scan guns," communicate with these tags by emitting radio waves, which activate the tags and trigger them to send back their data. This information is captured by the reader and recorded in the system, theoretically allowing operators to track and manage their inventory with minimal manual intervention.
+RFID readers, commonly called "scan guns," are handheld or fixed devices that emit radio waves to locate and read RFID tags within range. These readers use antennas to detect tags in the surrounding area, enabling data gathering from multiple tags simultaneously. Scan guns are intended to simplify the process of counting, organizing, and tracking inventory.
 
-### The Reality of RFID in Metrc Compliance
+![RFID Reader](./images/rfid/c72.webp)
+*RFID Reader*
 
-In practice, Metrc’s RFID system has proven to be a double-edged sword for cannabis operators. While RFID was intended to streamline inventory management and compliance tracking, the technology’s inconsistent performance and limitations often complicate rather than simplify these processes. Many operators report that they rely on manual data entry to supplement RFID tracking due to frequent read failures and interference. This hybrid approach not only negates the potential benefits of RFID but also places additional burdens on staff, who must constantly double-check automated readings against manual counts.
+### Criticisms of RFID in Metrc
 
-For a technology intended to ensure accurate, automated compliance, RFID in Metrc has become an ongoing pain point for cannabis operators, creating more challenges than solutions. Operators are left with the task of working around a system that, rather than simplifying compliance, requires constant vigilance and manual intervention to maintain accurate records.
+The use of RFID technology in Metrc presents several challenges:
 
-Metrc's RFID tags are expensive and single-use. The reality of this is that cannabis businesses across the US pay thousands of dollars annually to purchase tags, only to throw them away at the end of the year. Since these tags contain RFID chips, the effect of this process generates a tremendous quantity of e-waste.
+1. **Interference and Environmental Factors**: UHF RFID readers are sensitive to interference from metal surfaces, water, and electronic devices, which are common in grow facilities. For example, humidity and metal shelving can interfere with signal transmission, making it difficult to read tags reliably.
 
-## What is RFID?
+2. **Read Range Variability**: While UHF RFID tags are theoretically scannable from distances up to 20-30 feet, real-world conditions often reduce this range. Operators frequently need to move closer to tags or perform multiple scans to capture all required data, undermining the intended efficiency of RFID tracking.
 
-RFID (Radio Frequency Identification) is a technology that uses radio waves to transfer data between an RFID tag and a reader, allowing for automated tracking and identification of items without requiring line-of-sight scanning. In theory, RFID streamlines the tracking of cannabis plants and products in the Metrc system, enabling regulatory oversight and compliance through automated data collection. RFID implementation in Metrc often suffers from reliability and accuracy issues, adding complexity and frustration to daily operations.
+3. **Read Directionality**: UHF readers typically have directional antennas, making them more effective when pointed directly at a tag. In busy environments where tags may be stacked or positioned at awkward angles, directional limitations result in missed scans, requiring manual rescanning.
 
-#### RFID Frequencies and Tag Technology
+4. **Batch Scanning Issues**: Metrc promotes RFID for batch scanning, which should theoretically capture data from multiple tags simultaneously. However, inconsistent performance often results in partial reads, where only some tags are successfully captured.
 
-RFID operates at different frequencies, which affect its range, speed, and ability to pass through materials:
+5. **Missed Scans and Unreliable Data**: Due to interference, tag placement, and system limitations, missed scans and unreliable data capture are common. This often forces operators to conduct manual checks, which negates the intended benefits of RFID automation.
 
-1. **Low-Frequency (LF)** (125-134 kHz): Offers a short read range (typically inches to a foot) and can penetrate materials like liquids and metals more effectively, but it transmits data slowly. Examples include pet microchips and keycard fobs.
+### Cost and Environmental Impact
 
-2. **High-Frequency (HF)** (13.56 MHz): This frequency offers a slightly longer range (up to 3 feet) and faster data transfer than LF. Examples include contactless payment cards and Near Field Communication (NFC) scanning.
+Metrc's RFID tags are costly and single-use, contributing significantly to operational expenses for cannabis businesses. Additionally, the disposal of RFID tags, which contain electronic components, generates considerable e-waste. Operators across the U.S. must purchase thousands of tags annually, only to dispose of them at the end of the year, which raises both financial and environmental concerns.
 
-3. **Ultra-High-Frequency (UHF)** (860-960 MHz): UHF RFID is the standard used in most industrial and inventory applications, including Metrc. UHF tags offer a long read range (up to 20-30 feet in optimal conditions), making them suitable for scanning large quantities of items at once. UHF tags are highly susceptible to interference from metal, liquids, and other environmental factors, which can cause read failures and reduce accuracy.
+### Practical Use of RFID in Metrc Compliance
 
-#### How RFID Readers (Scan Guns) Work in Metrc
+Each RFID tag in the Metrc system contains a unique identifier that links to detailed records, including plant strain, growth stage, weight, and batch information. RFID readers communicate with these tags by emitting radio waves, which activate the tags and prompt them to send back data. This information is then captured by the reader and recorded in the system, ideally allowing for seamless inventory management.
 
-RFID readers, commonly called "scan guns," are handheld devices or fixed scanners that emit radio waves to locate and read RFID tags within their range. These readers are equipped with antennas that can detect tags in the surrounding area, gathering data from multiple tags in a single scan. In theory, scan guns should simplify the process of counting, organizing, and tracking inventory. 
+However, in practice, the technology's inconsistent performance complicates inventory tracking and compliance processes. Many operators rely on manual data entry to supplement RFID tracking due to frequent read failures and interference. This hybrid approach increases the workload and diminishes the potential efficiency gains RFID was intended to provide.
 
-The Metrc system’s reliance on scan guns has introduced several significant issues:
+RFID in Metrc has become a double-edged sword for cannabis operators. While it was designed to streamline compliance, the technology often requires constant vigilance and manual intervention, leading to increased burdens on staff and less reliability in maintaining accurate records.
 
-1. **Interference and Environmental Factors**: UHF RFID readers are sensitive to interference from metal surfaces, water, and even other electronic devices, which are common in grow facilities. For example, the humidity in cultivation areas and the use of metal shelving can interfere with signal transmission, making it difficult to read tags reliably.
-
-2. **Read Range Variability**: While UHF RFID tags are theoretically scannable from distances of up to 20-30 feet, real-world conditions often reduce this range. Operators often have to move closer to tags or perform multiple scans to capture all required data, defeating the purpose of using RFID for rapid, hands-free tracking.
-
-3. **Read Directionality**: UHF readers typically have a directional antenna, meaning they are more effective when pointed directly at a tag. In busy environments where tags may be stacked or positioned at awkward angles, directional limitations result in missed scans and force operators to re-scan items manually.
-
-4. **Batch Scanning Issues**: Metrc promotes RFID as a tool for batch scanning, which should theoretically allow operators to capture data from multiple tags in one go. The system’s inconsistent performance often results in partial reads, where only some of the tags are successfully captured. 
-
-#### Common Problems with RFID in Metrc
-
-The challenges of using RFID in Metrc stem not only from the technology itself but also from its implementation within a demanding compliance framework. Operators frequently report these issues:
-
-- **Missed Scans**: Due to environmental interference and tag placement, scans often miss certain tags, especially those blocked by metal objects or other tags. 
-  
-- **Unreliable Data Capture**: Inconsistent RFID performance in Metrc often results in unreliable data, forcing operators to perform manual checks. 
-
-- **High Cost of Equipment and Tags**: RFID readers and tags are costly, and the additional expense can be significant for operators already working within tight margins. 
