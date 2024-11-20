@@ -1,4 +1,4 @@
-<img src="./images/logo_rev01_1280x800.png" alt="Track & Trace Tools" width="480">
+<img src="./images/logo/logo_rev01_1280x800.png" alt="Track & Trace Tools" width="480">
 
 - [What is this Wiki?](#what-is-this-wiki)
 - [What is T3?](#what-is-t3)
