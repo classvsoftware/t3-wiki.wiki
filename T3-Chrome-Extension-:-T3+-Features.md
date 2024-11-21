@@ -71,6 +71,11 @@ The following reports are supported:
     - Location
     - Planted Date
 - **Catalog reports** allow you to fully dump entire sets of data, including only the fields you actually need. All catalog reports allow you to load data from *multiple licenses*, all into the same report.
+
+  <img alt="T3 catalog report" src="./images/t3-chrome-extension/catalog-report.png" width="600px">
+
+  *T3 catalog report of harvests*
+
   - **Packages**, with the following filters:
     - Active/inactive/intransit
     - Packaged date
@@ -95,7 +100,29 @@ The following reports are supported:
   - **Harvests**
     - Active/inactive
     - Harvest date
-  - 
+- **Advanced Reports** are sophisticated reports that extract important compliance information and business activity at a glance.
+  
+  <img alt="T3 incoming manifest report" src="./images/t3-chrome-extension/manifest-report.png" width="600px">
+
+  *T3 incoming manifest report*
+  
+  - **Point-in-time inventory** displays all active packages on a certain date, to account for Metrc's broken PIT report. 
+  - **Incoming Transfer Manifests** displays full transfer and package data for all incoming transfers. Filters include:
+    - Active/inactive
+    - Is wholesale?
+    - ETA
+  - **Outgoing Transfer Manifests** displays full transfer and package data for all outgoing transfers. Filters include:
+    - Active/inactive/rejected
+    - Is wholesale?
+    - ETD
+  - **Straggler Inventory** finds old and empty inventory. Filters include:
+    - Quantity limits
+    - Last modified date
+    - Packaged date
+  - **Employee Activity** combs through all employee activity in Metrc. Filters include:
+    - Employee name or ID matching
+    - Package/transfer activity
+    - Activity date filtering
 
 ### Scan Sheets
 
