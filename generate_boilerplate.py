@@ -22,7 +22,7 @@ FOOTER_CONTENT = (
 )
 
 # Desired order for top-level pages
-top_level_order = ["Home", "Getting-Started"]
+top_level_order = ["Home", "FAQ", "Metrc", "T3-Chrome-Extension", "T3-API", "OpenTag"]
 
 # Header regex patterns to match headings in markdown files
 header_patterns = {
@@ -35,7 +35,7 @@ header_patterns = {
 all_files = [
     f[:-3]
     for f in os.listdir(WIKI_DIR)
-    if f.endswith(".md") and f not in {"_Sidebar.md", "_Footer.md", "_Sandbox.md"}
+    if f.endswith(".md") and not f.startswith('_')
 ]
 
 # Order files by top_level_order; append remaining files not in top_level_order
