@@ -8,20 +8,13 @@
   - [Quick Select](#quick-select)
   - [Batch Submit](#batch-submit)
   - [Cultivation Tools](#cultivation-tools)
-    - [Bulk Mother Clones/Seeds](#bulk-mother-clonesseeds)
-    - [Bulk Promote Plant Batches](#bulk-promote-plant-batches)
-    - [Bulk Create Plant Batch Packages](#bulk-create-plant-batch-packages)
-    - [Bulk Retag Plants](#bulk-retag-plants)
   - [Package Tools](#package-tools)
-    - [Merge Packages](#merge-packages)
-    - [Bulk Move Packages](#bulk-move-packages)
-    - [Bulk Finish Packages](#bulk-finish-packages)
+  - [Miscellaneous Tools](#miscellaneous-tools)
   - [Transfer Tools](#transfer-tools)
   - [User Interface Enhancements](#user-interface-enhancements)
   - [Metrc Snowflakes](#metrc-snowflakes)
-  - [Bulk Finish Sales](#bulk-finish-sales)
-  - [Bulk Void Tags](#bulk-void-tags)
   - [Quick Scripts](#quick-scripts)
+- [Next Steps](#next-steps)
 
 ## T3 Chrome Extension Primary Features
 
@@ -125,15 +118,26 @@ Bulk paste lists of tags to instantly select hundreds at a time.
 All T3 Cultivation and Package tools submit to Metrc in batches, ensuring the data is submitted correctly. T3 will automatically re-attempt submits when Metrc intermittently fails.
 
 ### Cultivation Tools
-#### Bulk Mother Clones/Seeds
-#### Bulk Promote Plant Batches
-#### Bulk Create Plant Batch Packages
-#### Bulk Retag Plants
+
+T3 offers a suite of tools for rapidly performing large-scale cultivation compliance tasks. Tools intelligently allocate tags and correctly size plant batches.
+
+- **Bulk Mother Clones/Seeds**: Select a mother plant or plant batch, and T3 can generate large numbers of clones and seeds in the correct quantities per plant batch.
+- **Bulk Promote Plant Batches**: Select a group of plant batches, earmark a list of tags, and T3 will automatically generate plants using the correct number from each source plant batch.
+- **Bulk Create Plant Batch Packages**
+- **Bulk Retag Plants**
 
 ### Package Tools
-#### Merge Packages
-#### Bulk Move Packages
-#### Bulk Finish Packages
+
+T3 offers a suite of tools for rapidly performing large-scale package compliance tasks. Tools intelligently allocate tags and correctly manage strains and items.
+
+- **Bulk Merge Packages**: Select an item, and T3 can automatically merge all similar packages into one single new package with just a few clicks.
+- **Bulk Move Packages**
+- **Bulk Finish Packages**
+
+### Miscellaneous Tools
+
+- **Bulk Finish Sales**: Select a date, and T3 will automatically finish all sales prior to that date in the background.
+- **Bulk Void Tags**: Select any number of tags and T3 can void them in a single click
 
 ### Transfer Tools
 
@@ -141,10 +145,14 @@ The Metrc Transfer Create/Edit form has additional tools:
 - Autofill directions
 - Autofill same-site transfer
 - Autofill package weights
-- Toggle form buttons for quicker tabbing
+- Toggle Metrc form buttons for quicker tabbing
 - Autofill recent destinations (T3+)
 - Autofill recent transporters (T3+)
 - Autofill package weight/unit/price
+
+<img alt="T3 transfer toolbar" src="./images/t3-chrome-extension/t3-transfer-tools.png" width="400px">
+
+*The T3 transfer toolbar*
 
 ### User Interface Enhancements
 
@@ -158,11 +166,11 @@ The Metrc Transfer Create/Edit form has additional tools:
 
 ### Metrc Snowflakes
 
-Metrc no longer adds the CPU-sucking snowflakes during the winter holidays anymore, but T3+ lets you add them again! Customize snowflakes to 
+Metrc no longer adds the CPU-sucking snowflakes during the winter holidays anymore, but T3+ lets you add them again! Customize snowflakes to use emojis, text, or images.
 
-### Bulk Finish Sales
+<img alt="T3 snowflakes" src="./images/t3-chrome-extension/snowflakes.png" width="400px">
 
-### Bulk Void Tags
+*Custom T3 snowflakes*
 
 ### Quick Scripts
 
@@ -173,3 +181,7 @@ T3 "quick scripts" are one-click tools that can save you a lot of clicking or ta
 - Automatically check all the plant checkboxes in the Restore Harvested Plants window
 - Bulk add package content fields in the New Package window
 - Toggle visibilty of Metrc table columns
+
+## Next Steps
+
+Learn more about [T3+ features](./T3-Chrome-Extension-:-T3+-Features) for the T3 Chrome Extension
