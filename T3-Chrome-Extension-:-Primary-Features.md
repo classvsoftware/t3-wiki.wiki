@@ -52,6 +52,7 @@ When using T3, everything in Metrc has its own link. Apply filters to any Metrc 
 The T3 interface shows a dashboard summary of all license activity in the last 24 hours.
 
 <img alt="T3 dashboard" src="./images/t3-chrome-extension/t3-dashboard.png" style="max-width:400px; width:100%">
+
 *T3 dashboard displaying 24-hour activity in the current license*
 
 ### CSV Form Fill
@@ -59,6 +60,7 @@ The T3 interface shows a dashboard summary of all license activity in the last 2
 T3 allows you to automatically fill out *any* Metrc form using just a CSV.
 
 [<img alt="Metrc CSV Autofill" src="https://img.youtube.com/vi/PyM30jB-G8I/0.jpg" style="width:100%; max-width:400px;">](https://www.youtube.com/watch?v=PyM30jB-G8I)
+
 [*Demo of Metrc CSV Autofill*](https://www.youtube.com/watch?v=PyM30jB-G8I)
 
 T3 CSV autofill reads out values from a `.t3csv` template file and writes these values into any Metrc form. The following fields all can be autofilled:
@@ -71,6 +73,7 @@ T3 CSV autofill reads out values from a `.t3csv` template file and writes these 
 - Photos
 
 [<img alt="Formatting Different Inputs for Metrc CSV Autofill" src="https://img.youtube.com/vi/kCKC4SFMJH4/0.jpg" style="width:100% max-width:400px;">](https://www.youtube.com/watch?v=kCKC4SFMJH4)
+
 [*Demo of different form field types in T3 csv autofill*](https://www.youtube.com/watch?v=kCKC4SFMJH4)
 
 T3 free version limits the number of rows. T3+ has unlimited form fills.
@@ -86,26 +89,31 @@ T3 free version limits the number of tags. T3+ has unlimited label printing.
 T3 allows you to quickly and easily view and print PDFs from Metrc, including manifest PDFs and lab result COA PDFs.
 
 <img alt="T3 package context menu" src="./images/t3-chrome-extension/t3-package-context-menu.png" style="max-width:400px; width:100%">
+
 *T3 package context menu*
 
 <img alt="T3 COA preview" src="./images/t3-chrome-extension/t3-coa-preview.png" style="max-width:400px; width:100%">
+
 *T3 COA preview*
 
 ### Quick Select
 
 All T3 Cultivation and Package tools use a quick select interface, allowing you to instantly select any number of Metrc tags for the task at hand.
 
-![Quick select interface](./images/t3-chrome-extension/quick-select-overview.png)
+<img alt="Quick select interface" src="./images/t3-chrome-extension/quick-select-overview.png" style="max-width:400px; width:100%">
+
 *Quick select interface*
 
 Rapidly filter plants and packages by common values like strain, location, and item.
 
-![Quick select autocomplete filter](./images/t3-chrome-extension/quick-select-autocomplete.png)
+<img alt="Quick select autocomplete filter" src="./images/t3-chrome-extension/quick-select-autocomplete.png" style="max-width:400px; width:100%">
+
 *Quick select autocomplete filter*
 
 Bulk paste lists of tags to instantly select hundreds at a time.
 
-![Quick select paste tags](./images/t3-chrome-extension/quick-select-paste-tags.png)
+<img alt="Quick select paste tags" src="./images/t3-chrome-extension/quick-select-paste-tags.png" style="max-width:400px; width:100%">
+
 *Quick select paste tags*
 
 ### Batch Submit
