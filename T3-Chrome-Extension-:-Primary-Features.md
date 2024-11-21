@@ -6,6 +6,7 @@
   - [Label Printing](#label-printing)
   - [PDF Viewing and Printing](#pdf-viewing-and-printing)
   - [Quick Select](#quick-select)
+  - [Auto-generate CSV](#auto-generate-csv)
   - [Batch Submit](#batch-submit)
   - [Cultivation Tools](#cultivation-tools)
   - [Package Tools](#package-tools)
@@ -113,6 +114,10 @@ Bulk paste lists of tags to instantly select hundreds at a time.
 
 *Quick select paste tags*
 
+### Auto-generate CSV
+
+If you don't want to submit through T3, T3 tools allow you to download a CSV that you can upload to Metrc instead.
+
 ### Batch Submit
 
 All T3 Cultivation and Package tools submit to Metrc in batches, ensuring the data is submitted correctly. T3 will automatically re-attempt submits when Metrc intermittently fails.
@@ -126,6 +131,10 @@ T3 offers a suite of tools for rapidly performing large-scale cultivation compli
 - **Bulk Create Plant Batch Packages**
 - **Bulk Retag Plants**
 
+<img alt="Create plant batches from mothers tool" src="./images/t3-chrome-extension/mother-clones.png" width="600px">
+
+*Create plant batches from mothers tool*
+
 ### Package Tools
 
 T3 offers a suite of tools for rapidly performing large-scale package compliance tasks. Tools intelligently allocate tags and correctly manage strains and items.
@@ -134,10 +143,18 @@ T3 offers a suite of tools for rapidly performing large-scale package compliance
 - **Bulk Move Packages**
 - **Bulk Finish Packages**
 
+<img alt="Merge packages tool" src="./images/t3-chrome-extension/merge-packages.png" width="600px">
+
+*Merge packages tool*
+
 ### Miscellaneous Tools
 
 - **Bulk Finish Sales**: Select a date, and T3 will automatically finish all sales prior to that date in the background.
 - **Bulk Void Tags**: Select any number of tags and T3 can void them in a single click
+
+<img alt="Void tags tool" src="./images/t3-chrome-extension/void-tags.png" width="600px">
+
+*Void tags tool*
 
 ### Transfer Tools
 
