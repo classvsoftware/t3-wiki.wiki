@@ -66,9 +66,8 @@ A T3+ is intended to be uncomplicated and affordable.
 - T3+ can be a monthly or annual subscription. Annual subscriptions get extra savings.
 - With T3+, you only pay for the seats you need.
 
-The T3+ Basic subscription includes one seat for $19/month.
 
-[Find a T3+ plan](https://dash.trackandtrace.tools/plans)
+[Find a T3+ plan for your business](https://dash.trackandtrace.tools/plans)
 
 ## What is included with T3+?
 
