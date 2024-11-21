@@ -30,21 +30,25 @@
 T3 features an advanced in-page search engine that allows you to quickly locate anything in a license with simple text search.
 
 <img alt="T3 Search Bar" src="./images/t3-chrome-extension/t3-search-bar.png" width="400px">
+
 *The in-page T3 search bar*
 
 The search engine can locate anything in Metrc, and you can specify filters to drill down to find exactly what you need.
 
 <img alt="Expanded T3 Search Bar" src="./images/t3-chrome-extension/t3-search-bar-expanded.png" width="400px">
+
 *The expanded T3 search engine*
 
 Results show important at-a-glance details useful for quick lookups
 
 <img alt="T3 search results" src="./images/t3-chrome-extension/t3-search-results.png" width="400px">
+
 *T3 search results*
 
 When using T3, everything in Metrc has its own link. Apply filters to any Metrc table, then use the current URL to re-apply all existing filters.
 
 <img alt="T3 unique link" src="./images/t3-chrome-extension/t3-search-link.png" width="400px">
+
 *Unique link automatically assigns Metrc table filters*
 
 ### License Dashboard
