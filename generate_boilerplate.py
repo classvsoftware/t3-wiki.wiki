@@ -64,8 +64,10 @@ for page_name in ordered_files:
                 match = pattern.match(line)
                 if match:
                     header_text = match.group(1)
+                    # Convert header text to lowercase, replace spaces with hyphens, and remove question marks
                     header_link = (
-                        f"{BASE_URL}/{page_name}#{header_text.replace(' ', '-')}"
+                        f"{BASE_URL}/{page_name}#"
+                        f"{header_text.lower().replace(' ', '-').replace('?', '')}"
                     )
                     indent = "  " * level  # Indentation based on header level
                     header_entry = f"{indent}* [{header_text}]({header_link})\n"
