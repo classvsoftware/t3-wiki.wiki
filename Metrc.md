@@ -202,7 +202,7 @@ Metrc "tags" are a cornerstone of Metrc's compliance system, enabling standardiz
 
 Each tag is a 4"x1.5" rectangular piece of printed plastic linked to a UID in Metrc's database. The **UID** is a 24-character identifier that uniquely represents a plant batch, individual plant, or cannabis package. For example, `1A440000C030000000001234` is a UID.
 
-<img alt="Metrc Tag" src="./images/metrc/metrc-tag.png" width="400px">
+<img alt="Metrc Tag" src="./images/metrc/metrc-tag.png" width="600px">
 
 *Front and back of Metrc tag*
 
@@ -222,7 +222,7 @@ Each UID can only be owned by one cannabis license at a time, and these UIDs are
 
 RFID readers, commonly called "scan guns," are handheld or fixed devices that emit radio waves to locate and read RFID tags within range. These readers use antennas to detect tags in the surrounding area, enabling data gathering from multiple tags simultaneously. Scan guns are intended to simplify the process of counting, organizing, and tracking inventory.
 
-<img alt="RFID Reader" src="./images/rfid/c72.webp"  width="400px">
+<img alt="RFID Reader" src="./images/rfid/c72.webp"  width="600px">
 
 *RFID Reader*
 

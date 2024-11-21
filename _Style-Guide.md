@@ -10,13 +10,13 @@
 
 ## Image
 
-<img alt="T3 search results" src="./images/t3-chrome-extension/t3-search-results.png" width="400px">
+<img alt="T3 search results" src="./images/t3-chrome-extension/t3-search-results.png" width="600px">
 
 *T3 search results*
 
 ## YouTube
 
-[<img alt="Metrc CSV Autofill" src="https://img.youtube.com/vi/PyM30jB-G8I/0.jpg" width="400px">](https://www.youtube.com/watch?v=PyM30jB-G8I)
+[<img alt="Metrc CSV Autofill" src="https://img.youtube.com/vi/PyM30jB-G8I/0.jpg" width="600px">](https://www.youtube.com/watch?v=PyM30jB-G8I)
 
 [*Demo of Metrc CSV Autofill*](https://www.youtube.com/watch?v=PyM30jB-G8I)
 
