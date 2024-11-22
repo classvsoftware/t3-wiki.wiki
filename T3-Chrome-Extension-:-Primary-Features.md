@@ -201,4 +201,6 @@ T3 "quick scripts" are one-click tools that can save you a lot of clicking or ta
 
 ## Next Steps
 
-Learn more about [T3+ features](./T3-Chrome-Extension-:-T3+-Features) for the T3 Chrome Extension
+- Install the [T3 Chrome Extension](https://trackandtrace.tools/extension)
+- Learn more about [T3+ features](./T3-Chrome-Extension-:-T3+-Features) for the T3 Chrome Extension
+  

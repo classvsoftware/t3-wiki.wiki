@@ -2,27 +2,20 @@
   - [Unrestricted Tools](#unrestricted-tools)
   - [Report Generation](#report-generation)
   - [Scan Sheets](#scan-sheets)
-  - [History Tools](#history-tools)
-    - [T3 Explorer](#t3-explorer)
-    - [T3 Graph](#t3-graph)
+  - [Metrc History Explorer](#metrc-history-explorer)
+  - [Package Graph](#package-graph)
   - [Cultivation Tools](#cultivation-tools)
-    - [Bulk Harvest](#bulk-harvest)
-    - [Bulk Manicure](#bulk-manicure)
-    - [Bulk Destroy](#bulk-destroy)
-    - [Bulk Move](#bulk-move)
   - [Package Tools](#package-tools)
-    - [CSV Package Creator](#csv-package-creator)
-    - [Split Packages](#split-packages)
-    - [CSV Bulk Add COAs](#csv-bulk-add-coas)
+- [Next Steps](#next-steps)
 
 ## T3 Chrome Extension T3+ Features 
 
 ### Unrestricted Tools
 
 The following primary tools have their limits removed with T3+:
-- CSV Form Fill
-- Label Printing
-- Transfer Tools
+- [CSV Form Fill](./T3-Chrome-Extension-:-Primary-Features#csv-form-fill)
+- [Label Printing](./T3-Chrome-Extension-:-Primary-Features#label-printing)
+- [Transfer Tools](./T3-Chrome-Extension-:-Primary-Features#transfer-tools)
 
 ### Report Generation
 
@@ -126,23 +119,55 @@ The following reports are supported:
 
 ### Scan Sheets
 
+T3 can generate a Google Sheet populated with all packages from any transfer. Using a bluetooth scanner, scan in the packages in the transfer in any order and get visual feedback on the scanned tag.
+
+- **Green**: tag matched exactly once
+- **Yellow**: tag was scanned twice
+- **Orange**: tag is not present in the order
+- **Red**: tag is missing
+
+[<img alt="T3 Scan Sheet" src="https://img.youtube.com/vi/wUo7-ok5ZLA/0.jpg" width="600px">](https://www.youtube.com/watch?v=wUo7-ok5ZLA)
+
+[*Demo of T3 Scan Sheet*](https://www.youtube.com/watch?v=wUo7-ok5ZLA)
+
+### Metrc History Explorer
+
+Metrc users frequently need to follow the history of a package or plant backwards, often through multiple licenses. This is a *highly* tedious process in vanilla Metrc.
+
+The T3 explorer allows you to traverse an object's history quickly and easily, without needing to perform license changes or repetitive searches.
+
+<img alt="T3 history explorer" src="./images/t3-chrome-extension/metrc-explorer.png" width="600px">
+
+*Metrc history explorer tool*
 
 
-### History Tools
+### Package Graph
 
-Metrc users frequently need to use Metrc history for a variety of reasons
+This tool maps all of a license's packages onto a graph. Easily follow source packages back in time across an entire license.
 
-#### T3 Explorer
-#### T3 Graph
+<img alt="T3 package graph" src="./images/t3-chrome-extension/package-graph.png" width="600px">
+
+*Metrc history explorer tool*
 
 ### Cultivation Tools
-#### Bulk Harvest
-#### Bulk Manicure
-#### Bulk Destroy
-#### Bulk Move
+
+- **Bulk Harvest/Manicure**: This tool is T3's most popular feature, and has been used to harvest billions of dollars of flower. 
+- **Bulk Destroy**: Rapidly destroy entire sets of plants or plant batches with a single click.
+- **Bulk Move Plants/Plant Batches**
 
 ### Package Tools
-#### CSV Package Creator
-#### Split Packages
-#### CSV Bulk Add COAs
+- **CSV Package Creator**: Enables creation of large quantities of packages with a simple CSV upload. The tool intelligently infers sensible default values for new packages, allowing you to input as little data as possible.
+  [<img alt="T3 CSV Package Creator" src="https://img.youtube.com/vi/2jeUYYuqz5Y/0.jpg" width="600px">](https://www.youtube.com/watch?v=2jeUYYuqz5Y)
 
+  [*Demo of T3 CSV Package Creator*](https://www.youtube.com/watch?v=2jeUYYuqz5Y)
+
+- **Split Packages Tool**: From a single source package, rapidly generate large sets of child packages. This tool is heavily used by manufacturing licenses.
+- **Bulk Attach Package COAs**: Add large numbers of COAs to packages with a simple CSV format.
+
+  <img alt="T3 bulk add COAs" src="./images/t3-chrome-extension/bulk-add-coas.png" width="600px">
+
+  *Bulk add COAs tool*
+
+## Next Steps
+
+[Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
