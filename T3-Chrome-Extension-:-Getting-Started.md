@@ -1,13 +1,12 @@
 
 - [Getting Started with the T3 Chrome Extension](#getting-started-with-the-t3-chrome-extension)
 - [T3 Chrome Extension Components](#t3-chrome-extension-components)
-  - [Toolbox Button](#toolbox-button)
-  - [Search bar](#search-bar)
-  - [Facility picker](#facility-picker)
-  - [Context buttons](#context-buttons)
-- [Configuring T3 Settings](#configuring-t3-settings)
+- [T3 Settings](#t3-settings)
+  - [Registering a License Key](#registering-a-license-key)
+  - [Checking Permissions](#checking-permissions)
 - [Connecting your Google Account](#connecting-your-google-account)
-- [Using your T3+ Subscription](#using-your-t3-subscription)
+- [Enabling T3+](#enabling-t3)
+- [Next Steps](#next-steps)
 
 ## Getting Started with the T3 Chrome Extension
 
@@ -17,23 +16,67 @@ Once you've installed the extension, you will see the T3 interface added to Metr
 
 ## T3 Chrome Extension Components 
 
-### Toolbox Button
+- The **Toolbox Button** is located in the bottom right of your screen, and is used to access nearly every T3 Chrome Extension feature. Hovering over it reveals additional buttons:
+  - [Label Printing](./T3-Chrome-Extension-:-Primary-Features#label-printing)
+  - Notifications
+  - [Quick Scripts](./T3-Chrome-Extension-:-Primary-Features#quick-scripts)
+  - [Search](./T3-Chrome-Extension-:-Primary-Features#metrc-search-engine)
+  - [Report a problem](./FAQ#how-to-report-problems-with-t3)
+  - Autoscroll back to top of page
 
-The T3 extension 
 
-Extra buttons
+  <img alt="T3 toolbox button" src="./images/t3-chrome-extension/toolbox-button.png" width="600px">
+  
+  *T3 toolbox button*
 
-### Search bar
+- The **Search bar** is the primary entrypoint to the [T3 search engine](./T3-Chrome-Extension-:-Primary-Features#metrc-search-engine).
 
-### Facility picker
+  <img alt="T3 search bar" src="./images/t3-chrome-extension/t3-search-bar.png" width="600px">
+  
+  *T3 search bar*
 
-### Context buttons
+- The **License picker** is an enhanced license select interface, allowing for autocomplete license search and pinning of a home license.
 
-## Configuring T3 Settings
+- T3 adds **Context buttons** into the packages and transfers table for quick access of relevant tools.
+
+  <img alt="T3 context menu" src="./images/t3-chrome-extension/t3-package-context-menu.png" width="600px">
+  
+  *T3 package context menu*
+
+## T3 Settings
+
+The T3 Chrome Extension is highly customizable. In the T3 Settings menu, you're able to enable and disable features, customize Metrc behavior, set table and page defaults, and [enable T3 snowflakes](./T3-Chrome-Extension-:-Primary-Features#metrc-snowflakes).
+
+<img alt="T3 settings" src="./images/t3-chrome-extension/settings.png" width="600px">
+
+*T3 settings*
+
+### Registering a License Key
+
+If you were provided a license key, you can enter it in T3 Settings in the license key input.
+
+**NOTE: most T3 users do not user license keys**
+
+### Checking Permissions
+
+If you need to find out what Metrc permissions the current account has, visit T3 settings and click *CHECK MY PERMISSIONS* to access the permissions check tool.
+
+<img alt="T3 permissions check tool" src="./images/t3-chrome-extension/permissions.png" width="600px">
+
+*T3 permissions check tool*
 
 ## Connecting your Google Account
 
-## Using your T3+ Subscription
+If you want to connect T3 to your Google account, click the T3 icon in the browser navbar (next to the URL bar) and click Sign In with Google.
 
-Refer to [Registering a Metrc username](./T3+#registering-a-metrc-username-in-t3) to learn how to register your username to enable T3+ features.
+<img alt="Google Sign In" src="./images/t3-chrome-extension/google-oauth.png" width="600px">
 
+*Google Sign In*
+
+## Enabling T3+
+
+Once you have a [T3+ subscription](./T3+), refer to [Registering a Metrc username](./T3+#registering-a-metrc-username-in-t3) to learn how to register your username to enable T3+ features.
+
+## Next Steps
+
+Head over to [T3 Chrome Extension Primary Features](./T3-Chrome-Extension-:-Primary-Features) to learn about what tools you have right out of the box.
