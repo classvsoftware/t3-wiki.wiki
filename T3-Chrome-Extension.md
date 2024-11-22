@@ -3,6 +3,7 @@
 - [Getting Started](#getting-started)
 - [Primary Features](#primary-features)
 - [T3+ Features](#t3-features)
+- [Next Steps](#next-steps)
 
 ## Introduction
 
@@ -24,8 +25,12 @@ T3 is not supported on Firefox or Safari
 
 ## Primary Features
 
-[T3 Chrome Extension Primary Features](./T3-Chrome-Extension-:-Primary-Features)
+Learn about the [T3 Chrome Extension Primary Features](./T3-Chrome-Extension-:-Primary-Features)
 
 ## T3+ Features
 
-[T3 Chrome Extension T3+ Features](./T3-Chrome-Extension-:-T3+-Features)
+Learn about the [T3 Chrome Extension T3+ Features](./T3-Chrome-Extension-:-T3+-Features)
+
+## Next Steps
+
+Get the T3 Chrome Extension [here](https://trackandtrace.tools/extension)

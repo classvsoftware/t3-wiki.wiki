@@ -3,7 +3,7 @@
   - [Metrc API vs T3 API](#metrc-api-vs-t3-api)
 - [Getting Started](#getting-started)
 - [Google Sheet Sync](#google-sheet-sync)
-- [Next steps](#next-steps)
+- [Next Steps](#next-steps)
 
 ## Introduction
 
@@ -57,7 +57,7 @@ Google Sheet Sync allows for advanced filtering options:
 
 [*Demo of Advanced Google Sheet Sync*](https://www.youtube.com/watch?v=alt5w72ZwKs)
 
-## Next steps
+## Next Steps
 
 You can find a list of the free endpoints [here](https://api.trackandtrace.tools/v2/docs/#/Free);
 
