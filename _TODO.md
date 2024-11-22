@@ -1,0 +1,2 @@
+- Add GIFs to T3 API page
+- Finish OpenTag page
