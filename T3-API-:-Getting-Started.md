@@ -94,14 +94,14 @@ For beginners, I recommend using [Python](https://www.python.org/) to interact w
 
 Before running any Python script, verify that Python is installed.
 
-- Type `python --version` or `python3 --version` and press Enter. You should see a version number like `Python 3.x.x`.
+- Type `python3 --version` and press Enter. You should see a version number like `Python 3.x.x`.
 - If you see an error, install Python from [python.org](https://www.python.org).
 
 #### Installing Python Libraries
 
 Once you have Python installed, you will also need the `requests` library to send requests to the API.
 
-Run `pip install requests` to install the library.
+Run `pip3 install requests` to install the library.
 
 ### Download the check script
 
@@ -111,11 +111,11 @@ You can [find the check script here](https://github.com/classvsoftware/t3-api-ex
 
 ### Learning to run Python scripts
 
-Running Python scripts will take the following form: `python [script filename] [extra stuff afterwards]`. For example, `python example_script.py --flag1=FLAG1VALUE --flag2=FLAG2value`
+Running Python scripts will take the following form: `python3 [script filename] [extra stuff afterwards]`. For example, `python3 example_script.py --flag1=FLAG1VALUE --flag2=FLAG2value`
 
 You're not expected to know this format, all the scripts in the example repository will tell you how to run them and provide detailed messages on how to fix problems.
 
-To ask a script how it should be run, use the `--help` flag. For example, `python api_check.py --help`.
+To ask a script how it should be run, use the `--help` flag. For example, `python3 api_check.py --help`.
 
 The response will be something like this:
 ```
@@ -129,7 +129,7 @@ options:
   --username USERNAME  Username for authentication with the Track and Trace Tools API. This should be a valid email or user identifier for the account. Example: --username=user@example.com
 ```
 
-So in this case, the correct format would be `python api_check.py --hostname=mo.metrc.com --username=user@example.com`
+So in this case, the correct format would be `python3 api_check.py --hostname=mo.metrc.com --username=user@example.com`
 
 All the scripts in the [examples repository](https://github.com/classvsoftware/t3-api) include help documentation that describing how the script should be run.
 
