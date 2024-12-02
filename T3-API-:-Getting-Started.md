@@ -104,15 +104,16 @@ Before running any Python script, verify that Python is installed.
 
 A Python virtual environment is just a container to install Python packages into. It's not strictly required, but it's recommended, and some operating systems like OS X require it.
 
-The following commands create a virtual environment next to your script file, and activates it.
+The following commands create a virtual environment next to your script file, and activates it. Run them in order.
 
-```
-# Create a virtual environment named "venv"
-python3 -m venv ./venv
 
-# Activate the virtual environment
-source ./venv/bin/activate
-```
+1) Create a virtual environment named "venv":
+
+    `python3 -m venv ./venv`
+
+2) Activate the virtual environment;
+
+    `source ./venv/bin/activate`
 
 <img alt="Activating virtual environment" src="./images/api/venv.gif"  width="600px">
 
