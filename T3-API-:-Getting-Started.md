@@ -5,6 +5,7 @@
     - [Common Issues](#common-issues)
   - [Setting up your environment](#setting-up-your-environment)
     - [Installing Python](#installing-python)
+    - [Virtual Environment (Recommended)](#virtual-environment-recommended)
     - [Installing Python Libraries](#installing-python-libraries)
   - [Download the check script](#download-the-check-script)
   - [Learning to run Python scripts](#learning-to-run-python-scripts)
@@ -97,11 +98,35 @@ Before running any Python script, verify that Python is installed.
 - Type `python3 --version` and press Enter. You should see a version number like `Python 3.x.x`.
 - If you see an error, install Python from [python.org](https://www.python.org).
 
+<img alt="Checking python version" src="./images/api/version.gif"  width="600px">
+
+#### Virtual Environment (Recommended)
+
+A Python virtual environment is just a container to install Python packages into. It's not strictly required, but it's recommended, and some operating systems like OS X require it.
+
+The following commands create a virtual environment next to your script file, and activates it.
+
+```
+# Create a virtual environment named "venv"
+python3 -m venv ./venv
+
+# Activate the virtual environment
+source ./venv/bin/activate
+```
+
+<img alt="Activating virtual environment" src="./images/api/venv.gif"  width="600px">
+
+**NOTE:** You will need to reactiveate the virtual environment with `source ./venv/bin/activate` every time you open up a terminal.
+
 #### Installing Python Libraries
 
 Once you have Python installed, you will also need the `requests` library to send requests to the API.
 
-Run `pip3 install requests` to install the library.
+Run `pip3 install requests` to install the library. If you are using a virtual environment, [ensure it is activated](#virtual-environment-recommended) before running this command.
+
+**Tip:## You might see `error: externally-managed-environment` on OSX. This just means you need to create a "virtual environment" for Python. 
+
+<img alt="Installing requests library" src="./images/api/install.gif"  width="600px">
 
 ### Download the check script
 
@@ -133,11 +158,15 @@ So in this case, the correct format would be `python3 api_check.py --hostname=mo
 
 All the scripts in the [examples repository](https://github.com/classvsoftware/t3-api) include help documentation that describing how the script should be run.
 
+<img alt="Using script help" src="./images/api/help.gif"  width="600px">
+
 ### Running the check script
 
 Run the check script you downloaded to test if your credentials can access the API.
 
-If everything is normal, you will see `API access is configured correctly.`.
+If everything is normal, you will see `You successfully authenticated with the T3 API`. The output will also indicate if your Metrc username is registered for T3+.
+
+<img alt="Successful check script" src="./images/api/success_check_script.gif"  width="600px">
 
 ## Next Steps
 
