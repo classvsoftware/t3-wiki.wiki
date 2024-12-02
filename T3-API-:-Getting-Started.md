@@ -8,6 +8,8 @@
     - [Virtual Environment (Recommended)](#virtual-environment-recommended)
     - [Installing Python Libraries](#installing-python-libraries)
   - [Download the check script](#download-the-check-script)
+    - [Option 1: Download the check script from the command line](#option-1-download-the-check-script-from-the-command-line)
+    - [Option 2: Download the check script manually](#option-2-download-the-check-script-manually)
   - [Learning to run Python scripts](#learning-to-run-python-scripts)
   - [Running the check script](#running-the-check-script)
 - [Next Steps](#next-steps)
@@ -132,6 +134,14 @@ Run `pip3 install requests` to install the library. If you are using a virtual e
 ### Download the check script
 
 Once you have Python installed and configured, let's test to see if you have everything working properly. The T3 Examples repository has a script that checks to see if you have everything set up properly.
+
+#### Option 1: Download the check script from the command line
+
+Using `curl`:
+
+`curl -L -o api_check.py https://raw.githubusercontent.com/classvsoftware/t3-api-examples/refs/heads/master/api_check.py`
+
+#### Option 2: Download the check script manually
 
 You can [find the check script here](https://github.com/classvsoftware/t3-api-examples/blob/master/api_check.py), and download it by clicking "download raw file".
 
