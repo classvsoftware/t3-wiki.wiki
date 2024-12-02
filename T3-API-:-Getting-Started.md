@@ -115,7 +115,7 @@ Running Python scripts will take the following form: `python [script filename] [
 
 You're not expected to know this format, all the scripts in the example repository will tell you how to run them and provide detailed messages on how to fix problems.
 
-To ask a script how it should be run, use the `--help` flag. For example, `python api_check --help`.
+To ask a script how it should be run, use the `--help` flag. For example, `python api_check.py --help`.
 
 The response will be something like this:
 ```
