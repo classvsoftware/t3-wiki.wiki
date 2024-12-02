@@ -124,7 +124,7 @@ Once you have Python installed, you will also need the `requests` library to sen
 
 Run `pip3 install requests` to install the library. If you are using a virtual environment, [ensure it is activated](#virtual-environment-recommended) before running this command.
 
-**Tip:## You might see `error: externally-managed-environment` on OSX. This just means you need to create a "virtual environment" for Python. 
+**Tip:** You might see `error: externally-managed-environment` on OSX. This just means you need to create a "virtual environment" for Python. 
 
 <img alt="Installing requests library" src="./images/api/install.gif"  width="600px">
 
