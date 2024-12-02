@@ -137,7 +137,7 @@ Once you have Python installed and configured, let's test to see if you have eve
 
 #### Option 1: Download the check script from the command line
 
-Using `curl`:
+Running this `curl` will download the file into the current terminal directory/folder:
 
 `curl -L -o api_check.py https://raw.githubusercontent.com/classvsoftware/t3-api-examples/refs/heads/master/api_check.py`
 
