@@ -5,11 +5,12 @@
     - [Common Issues](#common-issues)
   - [Setting up your environment](#setting-up-your-environment)
     - [Installing Python](#installing-python)
-    - [Virtual Environment (Recommended)](#virtual-environment-recommended)
-    - [Installing Python Libraries](#installing-python-libraries)
   - [Download the check script](#download-the-check-script)
     - [Option 1: Download the check script from the command line](#option-1-download-the-check-script-from-the-command-line)
     - [Option 2: Download the check script manually](#option-2-download-the-check-script-manually)
+  - [Set your terminal location](#set-your-terminal-location)
+    - [Virtual Environment (Recommended)](#virtual-environment-recommended)
+    - [Installing Python Libraries](#installing-python-libraries)
   - [Learning to run Python scripts](#learning-to-run-python-scripts)
   - [Running the check script](#running-the-check-script)
 - [Next Steps](#next-steps)
@@ -102,6 +103,24 @@ Before running any Python script, verify that Python is installed.
 
 <img alt="Checking python version" src="./images/api/version.gif"  width="600px">
 
+### Download the check script
+
+Once you have Python installed and configured, let's test to see if you have everything working properly. The T3 Examples repository has a script that checks to see if you have everything set up properly.
+
+#### Option 1: Download the check script from the command line
+
+Running this `curl` will download the file into the current terminal directory/folder:
+
+`curl -L -o api_check.py https://raw.githubusercontent.com/classvsoftware/t3-api-examples/refs/heads/master/api_check.py`
+
+#### Option 2: Download the check script manually
+
+You can [find the check script here](https://github.com/classvsoftware/t3-api-examples/blob/master/api_check.py), and download it by clicking "download raw file".
+
+### Set your terminal location
+
+Open a terminal in the same folder as your script file. Instructions for easily doing this [can be found here](#navigating-directories).
+
 #### Virtual Environment (Recommended)
 
 A Python virtual environment is just a container to install Python packages into. It's not strictly required, but it's recommended, and some operating systems like OS X require it.
@@ -130,20 +149,6 @@ Run `pip3 install requests` to install the library. If you are using a virtual e
 **Tip:** You might see `error: externally-managed-environment` on OSX. This just means you need to create a "virtual environment" for Python. 
 
 <img alt="Installing requests library" src="./images/api/install.gif"  width="600px">
-
-### Download the check script
-
-Once you have Python installed and configured, let's test to see if you have everything working properly. The T3 Examples repository has a script that checks to see if you have everything set up properly.
-
-#### Option 1: Download the check script from the command line
-
-Running this `curl` will download the file into the current terminal directory/folder:
-
-`curl -L -o api_check.py https://raw.githubusercontent.com/classvsoftware/t3-api-examples/refs/heads/master/api_check.py`
-
-#### Option 2: Download the check script manually
-
-You can [find the check script here](https://github.com/classvsoftware/t3-api-examples/blob/master/api_check.py), and download it by clicking "download raw file".
 
 ### Learning to run Python scripts
 
