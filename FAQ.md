@@ -1,25 +1,34 @@
-- [What is T3?](#what-is-t3)
-- [Who is T3 for?](#who-is-t3-for)
-- [What are the different T3 tools?](#what-are-the-different-t3-tools)
-- [What is T3+?](#what-is-t3-1)
-- [Why should I use T3?](#why-should-i-use-t3)
-- [Who operates T3?](#who-operates-t3)
-- [Is T3 free?](#is-t3-free)
-- [How much does T3+ cost?](#how-much-does-t3-cost)
-- [What is included with T3+?](#what-is-included-with-t3)
-- [How to get updates for the T3 Chrome Extension?](#how-to-get-updates-for-the-t3-chrome-extension)
-- [How do I find out my current T3 Chrome Extension version?](#how-do-i-find-out-my-current-t3-chrome-extension-version)
-- [How to report problems with T3?](#how-to-report-problems-with-t3)
-- [Does T3 collect analytics or save my Metrc data?](#does-t3-collect-analytics-or-save-my-metrc-data)
-- [How to contact support?](#how-to-contact-support)
-- [How to sign up for T3+?](#how-to-sign-up-for-t3)
+- [Track \& Trace Tools (T3)](#track--trace-tools-t3)
+  - [What is T3?](#what-is-t3)
+  - [Who is T3 for?](#who-is-t3-for)
+  - [What are the different T3 tools?](#what-are-the-different-t3-tools)
+  - [Who operates T3?](#who-operates-t3)
+- [T3+](#t3)
+  - [Is T3 free?](#is-t3-free)
+  - [What is T3+?](#what-is-t3-1)
+  - [Why should I use T3?](#why-should-i-use-t3)
+  - [How much does T3+ cost?](#how-much-does-t3-cost)
+  - [What is included with T3+?](#what-is-included-with-t3)
+  - [How to sign up for T3+?](#how-to-sign-up-for-t3)
+- [T3 Chrome Extension](#t3-chrome-extension)
+  - [What features does the T3 Chrome extension have?](#what-features-does-the-t3-chrome-extension-have)
+  - [How to get updates for the T3 Chrome Extension?](#how-to-get-updates-for-the-t3-chrome-extension)
+  - [How do I find out my current T3 Chrome Extension version?](#how-do-i-find-out-my-current-t3-chrome-extension-version)
+- [Privacy](#privacy)
+  - [What are T3's privacy and data policies?](#what-are-t3s-privacy-and-data-policies)
+  - [Does T3 collect analytics or save my Metrc data?](#does-t3-collect-analytics-or-save-my-metrc-data)
+- [Support](#support)
+  - [How to report problems with T3?](#how-to-report-problems-with-t3)
+  - [How to contact support?](#how-to-contact-support)
 
-## What is T3?
+## Track & Trace Tools (T3)
+
+### What is T3?
 T3 is a group of software tools for cannabis operators who use [Metrc](./Metrc). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 
 
 T3 is not affiliated with Metrc.
 
-## Who is T3 for?
+### Who is T3 for?
 T3 has solutions for every step of the cannabis supply chain:
 - Cultivation
 - Distribution
@@ -29,7 +38,7 @@ T3 has solutions for every step of the cannabis supply chain:
 
 T3 supports all US states that uses Metrc.
 
-## What are the different T3 tools?
+### What are the different T3 tools?
 The primary components of the T3 platform are as follows:
 
 - [Track & Trace Tools Chrome extension](https://chromewebstore.google.com/detail/track-trace-tools/dfljickgkbfaoiifheibjpejloipegcb)
@@ -38,10 +47,19 @@ The primary components of the T3 platform are as follows:
 
 Each of these components can be used for free, but [subscribing to T3+](https://dash.trackandtrace.tools) unlocks premium features for each.
 
-## What is T3+?
+### Who operates T3?
+T3 is operated by [Matt Frisbie](https://mattfriz.com)
+
+## T3+
+
+### Is T3 free?
+
+All T3 products offer a free basic version that does not require signup. You can [subscribe to T3+](./T3+) to gain access to additional tools and features.
+
+### What is T3+?
 [T3+](https://dash.trackandtrace.tools) is the paid subscription that unlocks the full T3 platform. T3 has some basic features that are free to use, but [T3+](https://dash.trackandtrace.tools) unlocks a much larger and more powerful set of tools.
 
-## Why should I use T3?
+### Why should I use T3?
 **The T3 platform makes Metrc useful instead of painful**
 
 - **Start using T3 instantly.** No signup flow—get started with T3 right away.
@@ -52,14 +70,7 @@ Each of these components can be used for free, but [subscribing to T3+](https://
 - **Effortless to use.** T3 connects directly to [Metrc](./Metrc), eliminating syncing, API keys, and hassle.
 - **Seamless integration.** Keep using your current software. T3 fits in when you need it and stays out of the way when you don’t.
 
-## Who operates T3?
-T3 is operated by [Matt Frisbie](https://mattfriz.com)
-
-## Is T3 free?
-
-All T3 products offer a free basic version that does not require signup. You can [subscribe to T3+](./T3+) to gain access to additional tools and features.
-
-## How much does T3+ cost?
+### How much does T3+ cost?
 
 A T3+ is intended to be uncomplicated and affordable.
 - T3+ is a fixed-price subscription, there are no hidden add-ons.
@@ -69,17 +80,27 @@ A T3+ is intended to be uncomplicated and affordable.
 
 [Find a T3+ plan for your business](https://dash.trackandtrace.tools/plans)
 
-## What is included with T3+?
+### What is included with T3+?
 
 Head over to [T3+ Features](./T3+) to learn more about what is included with a T3+ subscription.
 
-## How to get updates for the T3 Chrome Extension?
+### How to sign up for T3+?
+
+Head over to the [T3+ Wiki Page](./T3+) to learn more, or head over to [https://dash.trackandtrace.tools](https://dash.trackandtrace.tools) to start your free trial.
+## T3 Chrome Extension
+
+### What features does the T3 Chrome extension have?
+
+- [List of basic features](./T3-Chrome-Extension-:-Primary-Features.md)
+- [List of T3+ features](./T3-Chrome-Extension-:-T3+-Features.md)
+
+### How to get updates for the T3 Chrome Extension?
 
 The [T3 Chrome Extension](./T3-Chrome-Extension) will update automatically. Once an update is pushed to the [Chrome Web Store](https://trackandtrace.tools/extension), most users will receive it within 24 hours, and usually faster than that.
 
 If for some reason you need to force your installed version to update immediately, the fastest and easiest method is to uninstall T3, and then immediately re-install from the Chrome Web Store.
 
-## How do I find out my current T3 Chrome Extension version?
+### How do I find out my current T3 Chrome Extension version?
 
 You can find the version of the currently installed T3 Chrome Extension in the extension popup.
 
@@ -91,7 +112,21 @@ You can find the version of the currently installed T3 Chrome Extension in the e
 
 *Finding your installed T3 Chrome Extension version*
 
-## How to report problems with T3?
+## Privacy
+
+### What are T3's privacy and data policies?
+
+- [T3 privacy policy](https://trackandtrace.tools/privacy-policy)
+- [T3 terms of use](https://trackandtrace.tools/terms-of-use)
+- [T3 EULA](https://trackandtrace.tools/eula)
+
+### Does T3 collect analytics or save my Metrc data?
+
+T3 does not save any of your Metrc data. T3 does collect a modest quantity of usage analytics to detect bugs and other problems, but these are scrubbed of any Metrc data.
+
+## Support
+
+### How to report problems with T3?
 
 I do my best to keep T3 running smoothly, but problems are inevitable. Once I know about them, they can be fixed quickly. 
 
@@ -107,14 +142,6 @@ The T3 Chrome Extension includes a link to the [problem report form](https://doc
 
 *Bug report button*
 
-## Does T3 collect analytics or save my Metrc data?
-
-T3 does not save any of your Metrc data. T3 does collect a modest quantity of usage analytics to detect bugs and other problems, but these are scrubbed of any Metrc data.
-
-## How to contact support?
+### How to contact support?
 
 Reach out to [matt@trackandtrace.tools](mailto:matt@trackandtrace.tools) with questions or concerns.
-
-## How to sign up for T3+?
-
-Head over to the [T3+ Wiki Page](./T3+) to learn more, or head over to [https://dash.trackandtrace.tools](https://dash.trackandtrace.tools) to start your free trial.
