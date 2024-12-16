@@ -14,6 +14,7 @@
   - [What features does the T3 Chrome extension have?](#what-features-does-the-t3-chrome-extension-have)
   - [How to get updates for the T3 Chrome Extension?](#how-to-get-updates-for-the-t3-chrome-extension)
   - [How do I find out my current T3 Chrome Extension version?](#how-do-i-find-out-my-current-t3-chrome-extension-version)
+  - [I was provided a license key, how do I enter it?](#i-was-provided-a-license-key-how-do-i-enter-it)
 - [Privacy](#privacy)
   - [What are T3's privacy and data policies?](#what-are-t3s-privacy-and-data-policies)
   - [Does T3 collect analytics or save my Metrc data?](#does-t3-collect-analytics-or-save-my-metrc-data)
@@ -91,8 +92,8 @@ Head over to the [T3+ Wiki Page](./T3+) to learn more, or head over to [https://
 
 ### What features does the T3 Chrome extension have?
 
-- [List of basic features](./T3-Chrome-Extension-:-Primary-Features.md)
-- [List of T3+ features](./T3-Chrome-Extension-:-T3+-Features.md)
+- [List of basic features](./T3-Chrome-Extension-:-Primary-Features)
+- [List of T3+ features](./T3-Chrome-Extension-:-T3+-Features)
 
 ### How to get updates for the T3 Chrome Extension?
 
@@ -111,6 +112,10 @@ You can find the version of the currently installed T3 Chrome Extension in the e
 <img alt="Finding your installed T3 Chrome Extension version" src="./images/t3-chrome-extension/version.png"  width="600px">
 
 *Finding your installed T3 Chrome Extension version*
+
+### I was provided a license key, how do I enter it?
+
+Instructions for entering license keys can be found [here](./T3-Chrome-Extension-:-Getting-Started#registering-a-license-key).
 
 ## Privacy
 
