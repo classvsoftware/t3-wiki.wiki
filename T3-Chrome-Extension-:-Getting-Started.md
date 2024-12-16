@@ -64,7 +64,7 @@ If you were provided a license key, you can enter it in T3 Settings in the licen
 
 After entering your license key and clicking SAVE, T3 will check the key. If it is valid, you will see "Client: (your username/business name)" appear.
 
-**NOTE: most T3 users do not have a user license keys**
+**NOTE: most T3 users do not need a user license key**
 
 <img alt="T3 settings" src="./images/t3-chrome-extension/license-key-input.png" width="600px">
 
