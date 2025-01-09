@@ -17,3 +17,6 @@ T3 is not affiliated with Metrc.
 To learn more about T3, head over to the [FAQ](./FAQ) or choose a topic in the sidebar.
 
 <img src="https://api.trackandtrace.tools/log/ga" style="display:none;">
+
+
+<img src="https://api.trackandtrace.tools/log/ga?page_title=Home">

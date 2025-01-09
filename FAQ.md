@@ -157,3 +157,6 @@ Reach out to [matt@trackandtrace.tools](mailto:matt@trackandtrace.tools) with qu
 Head over to the [T3+ Wiki Page](./T3+) to learn more, or head over to [https://dash.trackandtrace.tools](https://dash.trackandtrace.tools) to start your free trial.
 
 <img src="https://api.trackandtrace.tools/log/ga" style="display:none;">
+
+
+<img src="https://api.trackandtrace.tools/log/ga?page_title=FAQ">

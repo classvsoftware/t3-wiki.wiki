@@ -311,3 +311,6 @@ T3 "quick scripts" are one-click tools that can save you a lot of clicking or ta
   
 
 <img src="https://api.trackandtrace.tools/log/ga" style="display:none;">
+
+
+<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Chrome Extension : Primary Features">
