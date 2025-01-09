@@ -3,6 +3,7 @@
 - [T3 Chrome Extension Components](#t3-chrome-extension-components)
 - [T3 Settings](#t3-settings)
   - [Registering a License Key](#registering-a-license-key)
+  - [Selecting a Report Email Address](#selecting-a-report-email-address)
   - [Checking Permissions](#checking-permissions)
 - [Connecting your Google Account](#connecting-your-google-account)
 - [Enabling T3+](#enabling-t3)
@@ -47,15 +48,39 @@ Once you've installed the extension, you will see the T3 interface added to Metr
 
 The T3 Chrome Extension is highly customizable. In the T3 Settings menu, you're able to enable and disable features, customize Metrc behavior, set table and page defaults, and [enable T3 snowflakes](./T3-Chrome-Extension-:-Primary-Features#metrc-snowflakes).
 
+To access the Settings page:
+- Click the purple toolbox button in the bottom right of the Metrc page
+- The T3 dashboard button will open by default. 
+  - If you do not see the T3 dashboard, click the Home icon in the top left of the window to return to the dashboard.
+- In the T3 dashboard menu on the left, click SETTINGS.
+
 <img alt="T3 settings" src="./images/t3-chrome-extension/settings.png" width="600px">
 
-*T3 settings*
+*The T3 settings screen*
 
 ### Registering a License Key
 
-If you were provided a license key, you can enter it in T3 Settings in the license key input.
+If you were provided a license key, you can enter it in T3 Settings in the license key input. 
 
-**NOTE: most T3 users do not user license keys**
+After entering your license key and clicking SAVE, T3 will check the key. If it is valid, you will see "Client: (your username/business name)" appear.
+
+**NOTE: most T3 users do not need a user license key**
+
+<img alt="T3 settings" src="./images/t3-chrome-extension/license-key-input.png" width="600px">
+
+*T3 license key input*
+
+<img alt="T3 settings" src="./images/t3-chrome-extension/license-key-success.png" width="600px">
+
+*Successfully registered license key*
+
+### Selecting a Report Email Address
+
+T3+ reports can be automatically emailed to you. Specify which email address should receive the reports in Settings.
+
+<img alt="T3 settings" src="./images/t3-chrome-extension/email-input.png" width="600px">
+
+*T3 settings*
 
 ### Checking Permissions
 
