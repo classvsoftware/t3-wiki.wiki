@@ -68,3 +68,5 @@ RFID scanners can be equipped with different types of antennas to suit the speci
 ## Next Steps
 
 Read about [how RFID works in Metrc](./Metrc#how-rfid-works-in-metrc)
+
+<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">

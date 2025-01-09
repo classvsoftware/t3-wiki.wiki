@@ -62,3 +62,5 @@ Google Sheet Sync allows for advanced filtering options:
 You can find a list of the free endpoints [here](https://api.trackandtrace.tools/v2/docs/#/Free);
 
 Refer to the [T3 API Documentation](https://trackandtrace.tools/api) and the [T3 API Examples]((https://github.com/classvsoftware/t3-api)) to explore what else is possible with the T3 API.
+
+<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">

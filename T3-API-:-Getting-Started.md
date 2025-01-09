@@ -188,3 +188,5 @@ If everything is normal, you will see `You successfully authenticated with the T
 
 - Refer to the [T3 API documentation](https://trackandtrace.tools/api) to explore all the available endpoints.
 - Most API endpoints require a [T3+ subscription](./T3+). If you don't have a T3+ subscription, you can [sign up here](https://dash.trackandtrace.tools).
+
+<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">

@@ -21,6 +21,9 @@ FOOTER_CONTENT = (
     "[Track & Trace Tools](https://trackandtrace.tools). All rights reserved."
 )
 
+# Tracking pixel URL
+TRACKING_PIXEL_URL = "https://api.trackandtrace.tools/log/ga"
+
 # Desired order for top-level pages
 top_level_order = ["Home", "FAQ", "Metrc", "T3-Chrome-Extension", "T3-API", "OpenTag"]
 
@@ -33,9 +36,7 @@ header_patterns = {
 
 # Collect all .md files in the directory, excluding certain files
 all_files = [
-    f[:-3]
-    for f in os.listdir(WIKI_DIR)
-    if f.endswith(".md") and not f.startswith('_')
+    f[:-3] for f in os.listdir(WIKI_DIR) if f.endswith(".md") and not f.startswith("_")
 ]
 
 # Order files by top_level_order; append remaining files not in top_level_order
@@ -81,4 +82,15 @@ for page_name in ordered_files:
 with open(FOOTER_FILE, "w") as footer:
     footer.write(FOOTER_CONTENT)
 
-print(f"Sidebar and footer generated and updated in {WIKI_DIR}.")
+# Add tracking pixel to each .md file
+for file_name in os.listdir(WIKI_DIR):
+    if file_name.endswith(".md") and not file_name.startswith("_"):
+        file_path = os.path.join(WIKI_DIR, file_name)
+        with open(file_path, "r+") as file:
+            content = file.read()
+            if TRACKING_PIXEL_URL not in content:
+                file.write(
+                    f'\n\n<img src="{TRACKING_PIXEL_URL}" style="display:none;">\n'
+                )
+
+print(f"Sidebar, footer, and tracking pixels updated in {WIKI_DIR}.")

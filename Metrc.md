@@ -252,3 +252,6 @@ However, in practice, the technology's inconsistent performance complicates inve
 
 RFID in Metrc has become a double-edged sword for cannabis operators. While it was designed to streamline compliance, the technology often requires constant vigilance and manual intervention, leading to increased burdens on staff and less reliability in maintaining accurate records.
 
+
+
+<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">

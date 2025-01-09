@@ -80,3 +80,5 @@ Once you have a [T3+ subscription](./T3+), refer to [Registering a Metrc usernam
 ## Next Steps
 
 Head over to [T3 Chrome Extension Primary Features](./T3-Chrome-Extension-:-Primary-Features) to learn about what tools you have right out of the box.
+
+<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">

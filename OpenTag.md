@@ -42,3 +42,5 @@ OpenTag also supports RFID scanning on the [Chainway C72 RFID scanner](https://w
 ### Manifest scanning
 
 ## RFID Scanning
+
+<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">

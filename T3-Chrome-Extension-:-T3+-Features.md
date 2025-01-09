@@ -171,3 +171,5 @@ This tool maps all of a license's packages onto a graph. Easily follow source pa
 ## Next Steps
 
 [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
+
+<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">

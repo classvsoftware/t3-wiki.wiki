@@ -116,6 +116,7 @@
       * [Learning to use the Command Line](https://github.com/classvsoftware/t3-wiki/wiki/T3-API-:-Getting-Started#learning-to-use-the-command-line)
       * [Setting up your environment](https://github.com/classvsoftware/t3-wiki/wiki/T3-API-:-Getting-Started#setting-up-your-environment)
       * [Download the check script](https://github.com/classvsoftware/t3-wiki/wiki/T3-API-:-Getting-Started#download-the-check-script)
+      * [Set your terminal location](https://github.com/classvsoftware/t3-wiki/wiki/T3-API-:-Getting-Started#set-your-terminal-location)
       * [Learning to run Python scripts](https://github.com/classvsoftware/t3-wiki/wiki/T3-API-:-Getting-Started#learning-to-run-python-scripts)
       * [Running the check script](https://github.com/classvsoftware/t3-wiki/wiki/T3-API-:-Getting-Started#running-the-check-script)
     * [Next Steps](https://github.com/classvsoftware/t3-wiki/wiki/T3-API-:-Getting-Started#next-steps)
