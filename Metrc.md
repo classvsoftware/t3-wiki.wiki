@@ -254,7 +254,6 @@ RFID in Metrc has become a double-edged sword for cannabis operators. While it w
 
 
 
-<img src="https://api.trackandtrace.tools/log/ga" style="display:none;">
 
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=Metrc">
