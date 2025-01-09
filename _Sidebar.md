@@ -28,6 +28,7 @@
     * [Support](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#support)
       * [How to report problems with T3?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#how-to-report-problems-with-t3)
       * [How to contact support?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#how-to-contact-support)
+    * [How to sign up for T3+?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#how-to-sign-up-for-t3)
 * [Metrc](https://github.com/classvsoftware/t3-wiki/wiki/Metrc)
     * [Overview](https://github.com/classvsoftware/t3-wiki/wiki/Metrc#overview)
     * [Which states use METRC?](https://github.com/classvsoftware/t3-wiki/wiki/Metrc#which-states-use-metrc)
