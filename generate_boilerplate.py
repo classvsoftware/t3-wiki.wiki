@@ -23,7 +23,7 @@ FOOTER_CONTENT = (
 
 # Desired order for top-level pages
 top_level_order = [
-    "Track-&-Trace-Tools-Wiki-:-Home",
+    "Home",
     "FAQ",
     "Metrc",
     "T3-Chrome-Extension",
