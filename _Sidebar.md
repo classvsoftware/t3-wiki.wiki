@@ -1,9 +1,9 @@
 # Sidebar
 
-* [Home](https://github.com/classvsoftware/t3-wiki/wiki/Home)
-    * [What is this Wiki?](https://github.com/classvsoftware/t3-wiki/wiki/Home#what-is-this-wiki)
-    * [What is T3?](https://github.com/classvsoftware/t3-wiki/wiki/Home#what-is-t3)
-    * [Next Steps](https://github.com/classvsoftware/t3-wiki/wiki/Home#next-steps)
+* [Track & Trace Tools Wiki : Home](https://github.com/classvsoftware/t3-wiki/wiki/Track-&-Trace-Tools-Wiki-:-Home)
+    * [What is this Wiki?](https://github.com/classvsoftware/t3-wiki/wiki/Track-&-Trace-Tools-Wiki-:-Home#what-is-this-wiki)
+    * [What is T3?](https://github.com/classvsoftware/t3-wiki/wiki/Track-&-Trace-Tools-Wiki-:-Home#what-is-t3)
+    * [Next Steps](https://github.com/classvsoftware/t3-wiki/wiki/Track-&-Trace-Tools-Wiki-:-Home#next-steps)
 * [FAQ](https://github.com/classvsoftware/t3-wiki/wiki/FAQ)
     * [Track & Trace Tools (T3)](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#track-&-trace-tools-(t3))
       * [What is T3?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#what-is-t3)

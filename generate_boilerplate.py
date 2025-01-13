@@ -22,7 +22,14 @@ FOOTER_CONTENT = (
 )
 
 # Desired order for top-level pages
-top_level_order = ["Home", "FAQ", "Metrc", "T3-Chrome-Extension", "T3-API", "OpenTag"]
+top_level_order = [
+    "Track-&-Trace-Tools-Wiki-:-Home",
+    "FAQ",
+    "Metrc",
+    "T3-Chrome-Extension",
+    "T3-API",
+    "OpenTag",
+]
 
 # Header regex patterns to match headings in markdown files
 header_patterns = {
@@ -79,7 +86,9 @@ for page_name in ordered_files:
 with open(FOOTER_FILE, "w") as footer:
     footer.write(FOOTER_CONTENT)
 
-TRACKING_PIXEL_URL_BASE = "https://api.trackandtrace.tools/log/ga?page_title="  # Base URL for tracking pixel
+TRACKING_PIXEL_URL_BASE = (
+    "https://api.trackandtrace.tools/log/ga?page_title="  # Base URL for tracking pixel
+)
 
 # Add tracking pixel to each .md file
 for file_name in os.listdir(WIKI_DIR):
@@ -92,9 +101,7 @@ for file_name in os.listdir(WIKI_DIR):
         with open(file_path, "r+") as file:
             content = file.read()
             if TRACKING_PIXEL_URL_BASE not in content:
-                file.write(
-                    f'\n\n<img src="{tracking_pixel_url}">\n'
-                )
+                file.write(f'\n\n<img src="{tracking_pixel_url}">\n')
 
 
 print(f"Sidebar, footer, and tracking pixels updated in {WIKI_DIR}.")
