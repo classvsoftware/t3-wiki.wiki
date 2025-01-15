@@ -3,6 +3,7 @@
   - [Metrc Search Engine](#metrc-search-engine)
   - [License Dashboard](#license-dashboard)
   - [CSV Form Fill](#csv-form-fill)
+    - [T3 uses lots of CSV files, where can I get CSV editing software?](#t3-uses-lots-of-csv-files-where-can-i-get-csv-editing-software)
     - [Overview](#overview)
     - [Understanding the T3 CSV Form Fill tool](#understanding-the-t3-csv-form-fill-tool)
     - [Supported field types](#supported-field-types)
@@ -66,6 +67,10 @@ T3 allows you to automatically fill out *any* Metrc form using just a CSV. It is
 [<img alt="Metrc CSV Autofill" src="https://img.youtube.com/vi/PyM30jB-G8I/0.jpg" width="600px">](https://www.youtube.com/watch?v=PyM30jB-G8I)
 
 [*Demo of Metrc CSV Autofill*](https://www.youtube.com/watch?v=PyM30jB-G8I)
+
+#### T3 uses lots of CSV files, where can I get CSV editing software?
+
+[Modern CSV](https://www.moderncsv.com/) is the recommended software for editing CSVs. The basic version is free to use.
 
 #### Overview
 
