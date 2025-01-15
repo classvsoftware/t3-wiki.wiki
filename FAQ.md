@@ -3,6 +3,7 @@
   - [Who is T3 for?](#who-is-t3-for)
   - [What are the different T3 tools?](#what-are-the-different-t3-tools)
   - [Who operates T3?](#who-operates-t3)
+  - [T3 uses lots of CSV files, where can I get CSV editing software?](#t3-uses-lots-of-csv-files-where-can-i-get-csv-editing-software)
 - [T3+](#t3)
   - [Is T3 free?](#is-t3-free)
   - [What is T3+?](#what-is-t3-1)
@@ -51,6 +52,10 @@ Each of these components can be used for free, but [subscribing to T3+](https://
 
 ### Who operates T3?
 T3 is operated by [Matt Frisbie](https://mattfriz.com)
+
+### T3 uses lots of CSV files, where can I get CSV editing software?
+
+[Modern CSV](https://www.moderncsv.com/) is the recommended software for editing CSVs. The basic version is free to use.
 
 ## T3+
 

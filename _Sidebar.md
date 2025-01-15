@@ -10,6 +10,7 @@
       * [Who is T3 for?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#who-is-t3-for)
       * [What are the different T3 tools?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#what-are-the-different-t3-tools)
       * [Who operates T3?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#who-operates-t3)
+      * [T3 uses lots of CSV files, where can I get CSV editing software?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#t3-uses-lots-of-csv-files,-where-can-i-get-csv-editing-software)
     * [T3+](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#t3)
       * [Is T3 free?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#is-t3-free)
       * [What is T3+?](https://github.com/classvsoftware/t3-wiki/wiki/FAQ#what-is-t3)
