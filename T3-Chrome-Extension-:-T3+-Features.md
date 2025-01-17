@@ -121,7 +121,7 @@ The following reports are supported:
 
 Generate scannable, color-coded spreadsheets to rapidly check transfer manifest packages.
 
-[Full documentation for T3 Scan Sheets](./T3-Chrome-Extension-:-Scan-Sheets.md)
+[Full documentation for T3 Scan Sheets](./T3-Chrome-Extension-:-Scan-Sheets)
 
 ### Metrc History Explorer
 

@@ -57,7 +57,7 @@ The T3 interface shows a dashboard summary of all license activity in the last 2
 
 T3 allows you to automatically fill out *any* Metrc form using just a CSV. It is one of the most powerful T3 tools available.
 
-[Full documentation for CSV Form Fill](./T3-Chrome-Extension-:-CSV-Form-Fill.md)
+[Full documentation for CSV Form Fill](./T3-Chrome-Extension-:-CSV-Form-Fill)
 
 ### Label Printing
 

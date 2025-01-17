@@ -47,7 +47,7 @@ The T3 API can perform any task that is available to you on the metrc.com web in
 
 T3 can sync an entire Metrc dataset to a Google Sheet with a simple URL. 
 
-[Full documentation for Google Sheet Sync](./T3-API-:-Google-Sheet-Sync.md)
+[Full documentation for Google Sheet Sync](./T3-API-:-Google-Sheet-Sync)
 
 ## Next Steps
 
