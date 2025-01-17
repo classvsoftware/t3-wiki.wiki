@@ -113,3 +113,5 @@ When you connect the HID scanner to your computer or phone, it will register as 
 ## Next Steps
 
 Learn more about [T3+ Chrome Extension features](./T3-Chrome-Extension-:-T3+-Features.md)
+
+<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Chrome Extension : Scan Sheets">
