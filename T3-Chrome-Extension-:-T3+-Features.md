@@ -119,16 +119,9 @@ The following reports are supported:
 
 ### Scan Sheets
 
-T3 can generate a Google Sheet populated with all packages from any transfer. Using a bluetooth scanner, scan in the packages in the transfer in any order and get visual feedback on the scanned tag.
+Generate scannable, color-coded spreadsheets to rapidly check transfer manifest packages.
 
-- **Green**: tag matched exactly once
-- **Yellow**: tag was scanned twice
-- **Orange**: tag is not present in the order
-- **Red**: tag is missing
-
-[<img alt="T3 Scan Sheet" src="https://img.youtube.com/vi/wUo7-ok5ZLA/0.jpg" width="600px">](https://www.youtube.com/watch?v=wUo7-ok5ZLA)
-
-[*Demo of T3 Scan Sheet*](https://www.youtube.com/watch?v=wUo7-ok5ZLA)
+[Full documentation for T3 Scan Sheets](./T3-Chrome-Extension-:-Scan-Sheets.md)
 
 ### Metrc History Explorer
 
