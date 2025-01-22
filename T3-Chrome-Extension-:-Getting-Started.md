@@ -104,6 +104,10 @@ Once you have a [T3+ subscription](./T3+), refer to [Registering a Metrc usernam
 
 ## Next Steps
 
-Head over to [T3 Chrome Extension Primary Features](./T3-Chrome-Extension-:-Primary-Features) to learn about what tools you have right out of the box.
+- Head over to [T3 Chrome Extension Primary Features](./T3-Chrome-Extension-:-Primary-Features) to learn about what tools you have right out of the box.
+- Learn more about [T3+ Chrome Extension features](./T3-Chrome-Extension-:-T3+-Features)
+- Install the [T3 Chrome Extension](https://trackandtrace.tools/extension)
+- [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
+
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Chrome Extension : Getting Started">

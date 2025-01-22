@@ -135,6 +135,7 @@ Watch a demo [here](https://www.youtube.com/watch?v=kCKC4SFMJH4)
 
 ## Next Steps
 
+- Learn about other [T3+ features](./T3-Chrome-Extension-:-T3+-Features.md)
 - Install the [T3 Chrome Extension](https://trackandtrace.tools/extension)
 - [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
 

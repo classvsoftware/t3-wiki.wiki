@@ -33,6 +33,7 @@ Learn about the [T3 Chrome Extension T3+ Features](./T3-Chrome-Extension-:-T3+-F
 
 ## Next Steps
 
-Get the T3 Chrome Extension [here](https://trackandtrace.tools/extension)
+- Install the [T3 Chrome Extension](https://trackandtrace.tools/extension)
+- [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Chrome Extension">
