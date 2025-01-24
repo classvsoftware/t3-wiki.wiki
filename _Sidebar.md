@@ -58,6 +58,7 @@
       * [Motivation](https://github.com/classvsoftware/t3-wiki/wiki/T3-API#motivation)
       * [Metrc API vs T3 API](https://github.com/classvsoftware/t3-wiki/wiki/T3-API#metrc-api-vs-t3-api)
     * [Getting Started](https://github.com/classvsoftware/t3-wiki/wiki/T3-API#getting-started)
+    * [T3 API Reports](https://github.com/classvsoftware/t3-wiki/wiki/T3-API#t3-api-reports)
     * [Google Sheet Sync](https://github.com/classvsoftware/t3-wiki/wiki/T3-API#google-sheet-sync)
     * [Next Steps](https://github.com/classvsoftware/t3-wiki/wiki/T3-API#next-steps)
 * [OpenTag](https://github.com/classvsoftware/t3-wiki/wiki/OpenTag)
