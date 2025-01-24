@@ -119,7 +119,7 @@ Advanced reports are sophisticated reports that extract important compliance inf
 
 ## Next Steps
 
-- Learn about other [T3+ features](./T3-Chrome-Extension-:-T3+-Features.md)
+- Learn about other [T3+ features](./T3-Chrome-Extension-:-T3+-Features)
 - Install the [T3 Chrome Extension](https://trackandtrace.tools/extension)
 - [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
 
