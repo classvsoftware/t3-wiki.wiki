@@ -18,8 +18,8 @@
 **T3 API Reports** allow you to export entire Metrc datasets in a single request. Report endpoints can be filtered and sorted just like collection endpoints.
 
 An example:
-- The `/v2/packages/active` collection endpoint returns **one page of active packages**. To export all your active packages, you would need to request multiple pages to load all your active packages.
-- The `/v2/packages/active/report` report endpoint returns **all your active packages**. This returns the entire dataset in one request, so the response can be very large.
+- The `/v2/packages/active` collection [endpoint](https://api.trackandtrace.tools/v2/docs/#/Packages/get_v2_packages_active) returns **one page of active packages**. To export all your active packages, you would need to request multiple pages to load all your active packages.
+- The `/v2/packages/active/report` report [endpoint](https://api.trackandtrace.tools/v2/docs/#/Reports/get_v2_packages_active_report) returns **all your active packages**. This returns the entire dataset in one request, so the response can be very large.
 
 ### How to get started with T3 API Reports?
 
