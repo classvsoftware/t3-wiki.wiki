@@ -61,9 +61,7 @@ T3 allows you to automatically fill out *any* Metrc form using just a CSV. It is
 
 ### Label Printing
 
-T3 can easily generate printable label PDFs prefilled with data taken from Metrc.
-
-T3 free version limits the number of tags. T3+ has unlimited label printing.
+T3 can easily generate printable label PDFs prefilled with data taken from Metrc. It supports common label sizes for thermal printers and laser/inkjet printers.
 
 ### PDF Viewing and Printing
 
