@@ -23,6 +23,8 @@ The T3 Chrome Extension offers a smooth interface to quickly generate and downlo
 
 <img src="./images/labels/label-generation-extension-interface.png" alt="T3 Chrome Extension label generation interface" width="600px">
 
+*T3 Chrome Extension label generation interface*
+
 To generate a label PDF, you'll select the following values:
 - What label format you are printing on (e.g. 3x1 thermal labels)
 - What label layout you want (e.g., a Code 128 barcode with package description and tag number)
@@ -77,9 +79,9 @@ Need a different format? Reach out! [matt@trackandtrace.tools](mailto:matt@track
 
 | Type | Example |
 |------------|-------|
-| Labels with scannable barcodes prefilled with Metrc data     | <img src="./images/labels/thermal-barcode-text.png" alt="Labels with scannable barcodes prefilled with Metrc data" width="300px"> *Code 128 barcode w/ Metrc package information* |
-| State-specific warning labels prefilled with Metrc data     | <img src="./images/labels/mi-package-compliance.png" alt="State-specific warning labels prefilled with Metrc data" width="300px"> *Michigan package compliance label* |
-| Generic state warning labels    | <img src="./images/labels/ca-prop-64-warning-label.png" alt="Generic state warning labels" width="300px"> *CA Proposition 64 warning label* |
+| Labels with scannable barcodes prefilled with Metrc data     | <img src="./images/labels/thermal-barcode-text.png" alt="Labels with scannable barcodes prefilled with Metrc data" width="300px"> <br>*Code 128 barcode w/ Metrc package information* |
+| State-specific warning labels prefilled with Metrc data     | <img src="./images/labels/mi-package-compliance.png" alt="State-specific warning labels prefilled with Metrc data" width="300px"> <br>*Michigan package compliance label* |
+| Generic state warning labels    | <img src="./images/labels/ca-prop-64-warning-label.png" alt="Generic state warning labels" width="300px"> <br>*CA Proposition 64 warning label* |
 
 
 ## Next Steps
