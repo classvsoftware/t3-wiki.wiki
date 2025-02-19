@@ -48,13 +48,13 @@ The T3 API can perform any task that is available to you on the metrc.com web in
 
 Many T3 users wish to export entire Metrc datasets in a single request. This is possible with T3 API Reports.
 
-[Read more about T3 API Reports](./T3-API-:-Reports-and-Google-Sheet-Sync)
+[Read more about T3 API Reports](./T3-API-:-Reports-and-Spreadsheet-Sync)
 
 ## Spreadsheet Sync
 
 T3 can sync an entire Metrc dataset to a spreadsheet (Excel or Google Sheets) with a simple URL. 
 
-[Full documentation for Spreadsheet Sync](./T3-API-:-Reports-and-Google-Sheet-Sync#spreadsheet-sync)
+[Full documentation for Spreadsheet Sync](./T3-API-:-Reports-and-Spreadsheet-Sync#spreadsheet-sync)
 
 ## Next Steps
 
