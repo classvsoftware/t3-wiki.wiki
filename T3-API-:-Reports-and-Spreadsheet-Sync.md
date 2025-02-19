@@ -10,6 +10,9 @@
     - [1. Generate your secret key](#1-generate-your-secret-key)
     - [2. Create your Spreadsheet Sync Link](#2-create-your-spreadsheet-sync-link)
     - [3. Import Data into your Spreadsheet](#3-import-data-into-your-spreadsheet)
+      - [For Google Sheets:](#for-google-sheets)
+      - [For Microsoft Excel:](#for-microsoft-excel)
+    - [4. Allow Spreadsheet to Load Data](#4-allow-spreadsheet-to-load-data)
   - [Demo of Advanced Spreadsheet Sync Usage](#demo-of-advanced-spreadsheet-sync-usage)
 - [Next Steps](#next-steps)
 
@@ -126,9 +129,18 @@ Your Sync Link would be: `https://api.trackandtrace.tools/v2/packages/active/rep
 
 #### 3. Import Data into your Spreadsheet
 
+##### For Google Sheets:
+
 Pass your Sync Link to the `IMPORTDATA()` function. This function is identical for either Excel or Google Sheets. Every hour, this function will load the report data using your Sync Link and insert it into the sheet.
 
 In your spreadsheet, in Cell A1, you would paste `=IMPORTDATA("https://api.trackandtrace.tools/v2/packages/active/report?secretKey=1234-1234-1234-1234-1234-1234&licenseNumber=EX-00001&contentType=csv")`
+
+
+##### For Microsoft Excel:
+
+Excel requires the use of Power Query to import data from the web. Follow the instructions [here](https://support.microsoft.com/en-us/office/import-data-from-the-web-b13eed81-33fe-410d-9247-1747269c28e4), using your sync link as the data source URL.
+
+#### 4. Allow Spreadsheet to Load Data
 
 Loading your data usually takes 15-20 seconds. The `IMPORTDATA` function automatically refreshes the information about once per hour.
 
