@@ -4,13 +4,13 @@
   - [Advanced Usage](#advanced-usage)
     - [Filtering and Sorting](#filtering-and-sorting)
     - [Specifying Field Names](#specifying-field-names)
-- [Google Sheet Sync](#google-sheet-sync)
+- [Spreadsheet Sync](#spreadsheet-sync)
   - [How does it work?](#how-does-it-work)
-  - [How to get started with Google Sheet Sync?](#how-to-get-started-with-google-sheet-sync)
+  - [How to get started with Spreadsheet Sync?](#how-to-get-started-with-spreadsheet-sync)
     - [1. Generate your secret key](#1-generate-your-secret-key)
-    - [2. Create your Google Sheet Sync Link](#2-create-your-google-sheet-sync-link)
-    - [3. Import Data into Google Sheets](#3-import-data-into-google-sheets)
-  - [Demo of Advanced Google Sheet Sync Usage](#demo-of-advanced-google-sheet-sync-usage)
+    - [2. Create your Spreadsheet Sync Link](#2-create-your-spreadsheet-sync-link)
+    - [3. Import Data into your Spreadsheet](#3-import-data-into-your-spreadsheet)
+  - [Demo of Advanced Spreadsheet Sync Usage](#demo-of-advanced-spreadsheet-sync-usage)
 - [Next Steps](#next-steps)
 
 ## T3 API Reports
@@ -41,7 +41,7 @@ Details here: https://api.trackandtrace.tools/v2/docs/#/Reports/get_v2_packages_
 #### Specifying Field Names
 
 
-<img src="./images/api/example-google-sheet-sync-output.png" alt="Example Google Sheet output" width="600px">
+<img src="./images/api/example-google-sheet-sync-output.png" alt="Example spreadsheet output" width="600px">
 
 *Example T3 API output in CSV format*
 
@@ -80,19 +80,19 @@ Example URL:
 `https://api.trackandtrace.tools/v2/packages/active/report?licenseNumber=...`**`&fieldnames=licenseNumber,facilityName,label,productionBatchNumber,item.productCategoryName`**
 
 
-## Google Sheet Sync
+## Spreadsheet Sync
 
-**Google Sheet Sync** uses [T3 API Reports](#t3-api-reports) import entire Metrc datasets into a Google sheet with a single cell formula. The sheet will stay up-to-date with Metrc (updating at least once per hour).
+**Spreadsheet Sync** uses [T3 API Reports](#t3-api-reports) import entire Metrc datasets into a spreadsheet with a single cell formula. The spreadsheet will stay up-to-date with Metrc (updating at least once per hour).
 
-[<img alt="Google Sheet Sync" src="https://img.youtube.com/vi/L9K7KaBpr80/0.jpg" width="600px">](https://www.youtube.com/watch?v=L9K7KaBpr80)
+[<img alt="Spreadsheet Sync" src="https://img.youtube.com/vi/L9K7KaBpr80/0.jpg" width="600px">](https://www.youtube.com/watch?v=L9K7KaBpr80)
 
-[*Demo of Google Sheet Sync*](https://www.youtube.com/watch?v=L9K7KaBpr80)
+[*Demo of Spreadsheet Sync*](https://www.youtube.com/watch?v=L9K7KaBpr80)
 
 ### How does it work?
 
-T3 API Reports capture snapshots of your Metrc data all in a single request. Google Sheet Sync allows you to form a single **Sync Link** that loads your report data. This Sync Link can then be passed to the `IMPORTDATA()` formula in Google Sheets.
+T3 API Reports capture snapshots of your Metrc data all in a single request. Spreadsheet Sync allows you to form a single **Sync Link** that loads your report data. This Sync Link can then be passed to the `IMPORTDATA()` formula in either Microsoft Excel or Google Sheets.
 
-### How to get started with Google Sheet Sync?
+### How to get started with Spreadsheet Sync?
 
 #### 1. Generate your secret key
 
@@ -104,7 +104,7 @@ T3 API Reports capture snapshots of your Metrc data all in a single request. Goo
 
 *Secret key generation interface*
 
-#### 2. Create your Google Sheet Sync Link
+#### 2. Create your Spreadsheet Sync Link
 
 All the information needed to generate the report is included in the Sync Link. At minimum, you will need:
 
@@ -120,36 +120,36 @@ For example, let's say you want to create an [Active Packages report](https://ap
 
 Your Sync Link would be: `https://api.trackandtrace.tools/v2/packages/active/report?`**`secretKey=1234-1234-1234-1234-1234-1234&licenseNumber=EX-00001&contentType=csv`**
 
-**Note: `contentType=csv` is required by Google Sheets**
+**Note: `contentType=csv` is required**
 
 **Note: Do not share this Sync Link! Anyone who has it can load all your Metrc Data**
 
-#### 3. Import Data into Google Sheets
+#### 3. Import Data into your Spreadsheet
 
-Pass your Sync Link to the Google Sheets `IMPORTDATA()` function. Every hour, this function will load the report data using your Sync Link and insert it into the sheet.
+Pass your Sync Link to the `IMPORTDATA()` function. This function is identical for either Excel or Google Sheets. Every hour, this function will load the report data using your Sync Link and insert it into the sheet.
 
-In Google Sheets, in Cell A1, you would paste `=IMPORTDATA("https://api.trackandtrace.tools/v2/packages/active/report?secretKey=1234-1234-1234-1234-1234-1234&licenseNumber=EX-00001&contentType=csv")`
+In your spreadsheet, in Cell A1, you would paste `=IMPORTDATA("https://api.trackandtrace.tools/v2/packages/active/report?secretKey=1234-1234-1234-1234-1234-1234&licenseNumber=EX-00001&contentType=csv")`
 
 Loading your data usually takes 15-20 seconds. The `IMPORTDATA` function automatically refreshes the information about once per hour.
 
 Example output (redacted):
 
-<img src="./images/api/example-google-sheet-sync-output.png" alt="Example Google Sheet output" width="600px">
+<img src="./images/api/example-google-sheet-sync-output.png" alt="Example spreadsheet output" width="600px">
 
-*Example Google Sheet output*
+*Example output*
 
-### Demo of Advanced Google Sheet Sync Usage
+### Demo of Advanced Spreadsheet Sync Usage
 
-Google Sheet Sync allows for advanced filtering options:
+Spreadsheet Sync allows for advanced filtering options:
 
-[<img alt="Advanced Google Sheet Sync" src="https://img.youtube.com/vi/alt5w72ZwKs/0.jpg" width="600px">](https://www.youtube.com/watch?v=alt5w72ZwKs)
+[<img alt="Advanced Spreadsheet Sync" src="https://img.youtube.com/vi/alt5w72ZwKs/0.jpg" width="600px">](https://www.youtube.com/watch?v=alt5w72ZwKs)
 
-[*Demo of Advanced Google Sheet Sync*](https://www.youtube.com/watch?v=alt5w72ZwKs)
+[*Demo of Advanced Spreadsheet Sync*](https://www.youtube.com/watch?v=alt5w72ZwKs)
 
 
 ## Next Steps
 
-- Get started with Google Sheet Sync and generate your secret key [here](https://api.trackandtrace.tools/v2/pages/secret-key)
+- Get started with Spreadsheet Sync and generate your secret key [here](https://api.trackandtrace.tools/v2/pages/secret-key)
 - If you're not subscribed to T3+, [start your 30-day free trial here](https://dash.trackandtrace.tools)
 
 
@@ -158,4 +158,4 @@ Google Sheet Sync allows for advanced filtering options:
 
 
 
-<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 API : Google Sheet Sync">
+<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 API : Spreadsheet Sync">
