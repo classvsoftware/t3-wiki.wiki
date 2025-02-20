@@ -93,7 +93,7 @@ Example URL:
 
 ### How does it work?
 
-T3 API Reports capture snapshots of your Metrc data all in a single request. Spreadsheet Sync allows you to form a single **Sync Link** that loads your report data. This Sync Link can then be passed to the `IMPORTDATA()` formula in either Microsoft Excel or Google Sheets.
+T3 API Reports capture snapshots of your Metrc data all in a single request. Spreadsheet Sync allows you to form a single **Sync Link** that loads your report data. This Sync Link can then be passed to either Power Query in Microsoft Excel or the `IMPORTDATA()` formula in  Google Sheets.
 
 ### How to get started with Spreadsheet Sync?
 
@@ -142,7 +142,10 @@ Excel requires the use of Power Query to import data from the web. Follow the in
 
 #### 4. Allow Spreadsheet to Load Data
 
-Loading your data usually takes 15-20 seconds. The `IMPORTDATA` function automatically refreshes the information about once per hour.
+Loading your data usually takes 15-20 seconds. 
+
+- The `IMPORTDATA` function automatically refreshes the information about once per hour.
+- Power Query will refresh the data based on how you configure your data source.
 
 Example output (redacted):
 
