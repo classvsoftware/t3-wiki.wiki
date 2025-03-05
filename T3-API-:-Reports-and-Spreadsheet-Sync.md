@@ -109,6 +109,8 @@ T3 API Reports capture snapshots of your Metrc data all in a single request. Spr
 
 #### 2. Create your Spreadsheet Sync Link
 
+[Use this tool to help you build your sync link](https://api.trackandtrace.tools/v2/pages/sync-link)
+
 All the information needed to generate the report is included in the Sync Link. At minimum, you will need:
 
 - The path of the report you wish to generate (available in the [API docs](https://api.trackandtrace.tools/v2/docs))
