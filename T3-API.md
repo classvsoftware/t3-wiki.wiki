@@ -3,6 +3,7 @@
   - [Metrc API vs T3 API](#metrc-api-vs-t3-api)
 - [Getting Started](#getting-started)
 - [T3 API Reports](#t3-api-reports)
+- [T3 API Label Generation](#t3-api-label-generation)
 - [Spreadsheet Sync](#spreadsheet-sync)
 - [Next Steps](#next-steps)
 
@@ -49,6 +50,13 @@ The T3 API can perform any task that is available to you on the metrc.com web in
 Many T3 users wish to export entire Metrc datasets in a single request. This is possible with T3 API Reports.
 
 [Read more about T3 API Reports](./T3-API-:-Reports-and-Spreadsheet-Sync)
+
+## T3 API Label Generation
+
+T3 enables you to easily generate printable PDF labels. Create custom label templates, automatically generate printable package labels, and print directly to inkjet and thermal printers.
+
+[Read more about T3 API Label Generation](./T3-API-:-Label-Generation)
+
 
 ## Spreadsheet Sync
 

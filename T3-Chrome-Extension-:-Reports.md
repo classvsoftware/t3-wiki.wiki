@@ -116,6 +116,7 @@ Advanced reports are sophisticated reports that extract important compliance inf
   - Package type 
   - Package dates
   - Test types
+- **Invoices** creates a printable Excel invoice from transfer information already present in Metrc. Address, phone number, manifest packages, and wholesale price are all formatted cleanly in a ready-to-print format.
 
 ## Next Steps
 
