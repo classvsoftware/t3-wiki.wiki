@@ -36,3 +36,6 @@ Users need to browse existing label templates and create their own. The [T3 Labe
 - **Print with PDFs**. Thermal, inkjet, and laser printers support PDF printing. T3 does all the hard work of generating these PDFs, all you need to do is click "print".
 - **Excellent documentation**. The T3 wiki includes extensive documentation on how to generate the exact labels you need.
 - **Flexibility and customization**. Businesses need very specific information on their labels, including images, logos, and warning labels. T3 labels can be easily adjusted to exactly match your needs.
+
+
+<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 API : Label Generation">
