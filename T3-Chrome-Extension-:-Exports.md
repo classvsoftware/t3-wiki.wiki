@@ -1,38 +1,38 @@
-- [T3 Chrome Extension - Reports](#t3-chrome-extension---reports)
-  - [Quickview Reports](#quickview-reports)
-  - [Catalog Reports](#catalog-reports)
-  - [Advanced Reports](#advanced-reports)
+- [T3 Chrome Extension - Exports](#t3-chrome-extension---exports)
+  - [Quickview Exports](#quickview-exports)
+  - [Catalog Exports](#catalog-exports)
+  - [Advanced Exports](#advanced-exports)
 - [Next Steps](#next-steps)
 
 
-## T3 Chrome Extension - Reports
+## T3 Chrome Extension - Exports
 
 T3+ includes access to the T3 Chrome Extension report generation tool. This tool allows you to instantly generate advanced reports or complete dumps of your Metrc data and export them in a convenient format like CSV, Excel, or Google Sheets.
 
-Reports give you a very high level of customization:
+Exports give you a very high level of customization:
 - Select which columns to export
 - Smart filters such as planted/packaged date, wholesale transfers, active/inactive objects, transfer ETA, etc
 - Export multiple licenses together
 - Export multiple reports at once, merged into a single sheet when possible
 
-Once your report is generated, the following outputs are available:
+Once your export is generated, the following outputs are available:
 - CSV direct download
 - XSLX
   - Direct download
   - Emailed directly to you
 - Export to Google Sheets (requires Google Sign-In)
 
-<img alt="T3 report tool" src="./images/t3-chrome-extension/reports.png" width="600px">
+<img alt="T3 export tool" src="./images/t3-chrome-extension/reports.png" width="600px">
 
 *T3 report tool*
 
-### Quickview Reports 
+### Quickview Exports 
 
 Quickview reports give high-level counts of items across a license. Select multiple dimensions to analyze (packages/locations, plants/strains, etc)
 
-<img alt="T3 quickview report" src="./images/t3-chrome-extension/quickview-report.png" width="600px">
+<img alt="T3 quickview export" src="./images/t3-chrome-extension/quickview-report.png" width="600px">
 
-*T3 quickview report of items/packages*
+*T3 quickview export of items/packages*
 
 - **Packages quickview**, with the following slices:
   - License
@@ -53,13 +53,13 @@ Quickview reports give high-level counts of items across a license. Select multi
   - Location
   - Planted Date
 
-### Catalog Reports
+### Catalog Exports
 
-Catalog reports allow you to fully dump entire sets of data, including only the fields you actually need. All catalog reports allow you to load data from *multiple licenses*, all into the same report.
+Catalog exports allow you to fully dump entire sets of data, including only the fields you actually need. All catalog exports allow you to load data from *multiple licenses*, all into the same export.
 
-<img alt="T3 catalog report" src="./images/t3-chrome-extension/catalog-report.png" width="600px">
+<img alt="T3 catalog export" src="./images/t3-chrome-extension/catalog-report.png" width="600px">
 
-*T3 catalog report of harvests*
+*T3 catalog export of harvests*
 
 - **Packages**, with the following filters:
   - Active/inactive/intransit
@@ -86,15 +86,15 @@ Catalog reports allow you to fully dump entire sets of data, including only the 
   - Active/inactive
   - Harvest date
 
-### Advanced Reports
+### Advanced Exports
 
-Advanced reports are sophisticated reports that extract important compliance information and business activity at a glance.
+Advanced exports extract and organize important compliance information and business activity.
 
-<img alt="T3 incoming manifest report" src="./images/t3-chrome-extension/manifest-report.png" width="600px">
+<img alt="T3 incoming manifest export" src="./images/t3-chrome-extension/manifest-report.png" width="600px">
 
-*T3 incoming manifest report*
+*T3 incoming manifest export*
 
-- **Point-in-time inventory** displays all active packages on a certain date, to account for Metrc's broken PIT report. 
+- **Point-in-time Inventory** displays all active packages on a certain date, to account for Metrc's broken PIT export. 
 - **Incoming Transfer Manifests** displays full transfer and package data for all incoming transfers. Filters include:
   - Active/inactive
   - Is wholesale?
@@ -124,4 +124,4 @@ Advanced reports are sophisticated reports that extract important compliance inf
 - Install the [T3 Chrome Extension](https://trackandtrace.tools/extension)
 - [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
 
-<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Chrome Extension : Reports">
+<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Chrome Extension : Exports">
