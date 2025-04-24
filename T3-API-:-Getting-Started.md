@@ -1,4 +1,6 @@
 - [Getting Started with the T3 API](#getting-started-with-the-t3-api)
+- [Postman](#postman)
+- [API Scripts](#api-scripts)
   - [Learning to use the Command Line](#learning-to-use-the-command-line)
     - [Navigating Directories](#navigating-directories)
     - [Platform-Specific Tips](#platform-specific-tips)
@@ -17,9 +19,23 @@
 
 ## Getting Started with the T3 API
 
-To take advantage of the T3 API, one only needs a basic knowledge of using the command line and running scripts. This knowledge can be picked up very quickly.
+There are two common methods of using the T3 API: 
+1. [Postman](#postman): an API platform used for designing, building, testing, and documenting APIs
+2. [API Scripts](#api-scripts): talking to the API using short pieces of code running on your computer
 
 **Note:** The T3 API offers some free endpoints, but most will require a [T3+ subscription](https://dash.trackandtrace.tools).
+
+## Postman
+
+T3 has a public workspace set up on Postman: [https://www.postman.com/track-trace-tools/t3-api/overview](https://www.postman.com/track-trace-tools/t3-api/overview)
+
+This Postman workspace was generated from the T3 OpenAPI spec, found here: [https://api.trackandtrace.tools/v2/spec/openapi.json](https://api.trackandtrace.tools/v2/spec/openapi.json)
+
+There is an example Postman Flow which demonstrates how you can go about authenticating and reading data from the API via Postman: [https://www.postman.com/track-trace-tools/t3-api/flow/680a542024c4ab0040f2bb99](https://www.postman.com/track-trace-tools/t3-api/flow/680a542024c4ab0040f2bb99)
+
+## API Scripts
+
+You only need a basic knowledge of using the command line to run T3 API scripts. This knowledge can be picked up very quickly.
 
 ### Learning to use the Command Line
 

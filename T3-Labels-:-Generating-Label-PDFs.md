@@ -2,9 +2,8 @@
   - [T3 API Label Endpoints](#t3-api-label-endpoints)
   - [T3 Chrome Extension Label Generator](#t3-chrome-extension-label-generator)
   - [T3 Label Catalog](#t3-label-catalog)
+  - [T3 Label Studio](#t3-label-studio)
 - [Motivation](#motivation)
-
-(Page under construction)
 
 ## Introduction
 
@@ -14,6 +13,7 @@ There are three primary pieces to T3 label generation:
 - The [T3 API label endpoints](#t3-api-label-endpoints) can be used to generate PDFs from Metrc data, find label templates, or create new label templates.
 - The [T3 Chrome Extension Label Generator](#t3-chrome-extension-label-generator) is an easy-to-use interface that wraps the API endpoints. Select packages and a template, and the generator will use the API to generate your label PDFs.
 - Th3 [T3 Label Catalog](#t3-label-catalog)
+- Th3 [T3 Label Studio](#t3-label-studio)
 
 
 ### T3 API Label Endpoints
@@ -26,7 +26,11 @@ Most users will generate labels using the T3 Chrome Extension. The extension is 
 
 ### T3 Label Catalog
 
-Users need to browse existing label templates and create their own. The [T3 Label Catalog](https://trackandtrace.tools/label-catalog) is a public library of label templates. Users can view, copy, and modify label templates, and T3+ subscribers can create private labels with custom logos.
+Users need to browse existing label templates and create their own. The [T3 Label Catalog](https://trackandtrace.tools/labels/catalog) is a public library of label templates. 
+
+### T3 Label Studio
+
+Users can view, copy, and modify label templates, and T3+ subscribers can create private labels with custom logos.
 
 ## Motivation
 

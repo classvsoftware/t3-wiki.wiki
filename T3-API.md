@@ -21,6 +21,8 @@ The T3 API is completely separate from the Metrc API.
 
 **Offer the best documentation.** APIs are hard to use, so T3 has extremely [high quality API documentation](https://trackandtrace.tools/api).
 
+**Full OpenAPI support.** The entire T3 API spec can be found here: [https://api.trackandtrace.tools/v2/spec/openapi.json](https://api.trackandtrace.tools/v2/spec/openapi.json)
+
 **Support interoperability.** The T3 API uses an [OpenAPI specification](https://api.trackandtrace.tools/v2/spec/openapi.json), so [tools like Postman can use the APi out of the box](https://learning.postman.com/docs/integrations/available-integrations/working-with-openAPI/).
 
 **Offer beginners an on-ramp.** The T3 API has a [rich collection of examples](https://github.com/classvsoftware/t3-api) showing how to use the API.
@@ -56,7 +58,6 @@ Many T3 users wish to export entire Metrc datasets in a single request. This is 
 T3 enables you to easily generate printable PDF labels. Create custom label templates, automatically generate printable package labels, and print directly to inkjet and thermal printers.
 
 [Read more about T3 API Label Generation](./T3-API-:-Label-Generation)
-
 
 ## Spreadsheet Sync
 
