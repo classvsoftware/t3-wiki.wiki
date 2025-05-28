@@ -6,6 +6,7 @@
   - [Tips for using T3 CSV Form Fill](#tips-for-using-t3-csv-form-fill)
   - [Understanding the .t3csv file format](#understanding-the-t3csv-file-format)
   - [Inserting Files and Photos](#inserting-files-and-photos)
+- [Free CSV Form Fill for External Incoming Transfers](#free-csv-form-fill-for-external-incoming-transfers)
 - [Next Steps](#next-steps)
 ## CSV Form Fill
 
@@ -132,6 +133,24 @@ T3 can automatically insert and upload photos, but it requires an additional ste
 4) **Click AUTOFILL T3 CSV to Upload your `.t3csv`**. T3 will match the filenames to the prefilled photos, and automatically upload and select them in the Metrc form.
 
 Watch a demo [here](https://www.youtube.com/watch?v=kCKC4SFMJH4)
+
+## Free CSV Form Fill for External Incoming Transfers
+
+When a state transitions to Metrc (either from another provider like Biotrack or when a state newly legalizes), Metrc uses **external transfers** to allow licenses to add existing inventory into Metrc. 
+
+In v1.91.0, **T3 does not require a T3+ subscription for the New Incoming Transfer form** (Transfer Dropdown > External > Incoming Tab > New Transfer). This means any T3 user, free or paid, can onboard their entire inventory onto Metrc easily using T3 CSV Form Fill - there is **no row limit** for this form.
+
+Below shows an example .t3.csv template filled out, and the resulting form once it's imported.
+
+
+   <img src="./images/t3-chrome-extension/filled-csv-template.png" alt="CSV Form Fill template, completed with values for a New Incoming Transfer" width="600px">
+   
+   *CSV Form Fill template, completed with values for a New Incoming Transfer*
+
+
+   <img src="./images/t3-chrome-extension/filled-incoming-transfer-form.png" alt="New Incoming Transfer form filled with values after AUTOFILL T3 CSV was used" width="600px">
+   
+   *New Incoming Transfer form filled with values after AUTOFILL T3 CSV was used*
 
 ## Next Steps
 

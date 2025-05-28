@@ -108,6 +108,7 @@
       * [Tips for using T3 CSV Form Fill](https://github.com/classvsoftware/t3-wiki/wiki/T3-Chrome-Extension-:-CSV-Form-Fill#tips-for-using-t3-csv-form-fill)
       * [Understanding the .t3csv file format](https://github.com/classvsoftware/t3-wiki/wiki/T3-Chrome-Extension-:-CSV-Form-Fill#understanding-the-.t3csv-file-format)
       * [Inserting Files and Photos ](https://github.com/classvsoftware/t3-wiki/wiki/T3-Chrome-Extension-:-CSV-Form-Fill#inserting-files-and-photos-)
+    * [Free CSV Form Fill for External Incoming Transfers](https://github.com/classvsoftware/t3-wiki/wiki/T3-Chrome-Extension-:-CSV-Form-Fill#free-csv-form-fill-for-external-incoming-transfers)
     * [Next Steps](https://github.com/classvsoftware/t3-wiki/wiki/T3-Chrome-Extension-:-CSV-Form-Fill#next-steps)
 * [T3+](https://github.com/classvsoftware/t3-wiki/wiki/T3+)
     * [Introduction](https://github.com/classvsoftware/t3-wiki/wiki/T3+#introduction)
