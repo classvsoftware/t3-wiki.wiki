@@ -138,7 +138,7 @@ Watch a demo [here](https://www.youtube.com/watch?v=kCKC4SFMJH4)
 
 When a state transitions to Metrc (either from another provider like Biotrack or when a state newly legalizes), Metrc uses **external transfers** to allow licenses to add existing inventory into Metrc. 
 
-In v1.91.0, **T3 does not require a T3+ subscription for the New Incoming Transfer form** (Transfer Dropdown > External > Incoming Tab > New Transfer). This means any T3 user, free or paid, can onboard their entire inventory onto Metrc easily using T3 CSV Form Fill - there is **no row limit** for this form.
+As of T3 v1.91.0, **T3 removes the CSV Form Fill limits on New Incoming Transfer form for *all* users** (Transfer Dropdown → External → Incoming Tab → New Transfer). Any T3 user, free or paid, can now onboard their entire inventory into Metrc using the powerful T3 CSV Form Fill tool.
 
 Below shows an example .t3.csv template filled out, and the resulting form once it's imported.
 
