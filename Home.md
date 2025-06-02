@@ -1,11 +1,11 @@
+# T3 Wiki | Track & Trace Tools
+
 <img src="./images/logo/logo_rev01_1280x800.png" alt="T3 | Track & Trace Tools" width="480">
 
 - [T3 Wiki | Track \& Trace Tools](#t3-wiki--track--trace-tools)
   - [What is this Wiki?](#what-is-this-wiki)
   - [What is T3?](#what-is-t3)
   - [Next Steps](#next-steps)
-
-# T3 Wiki | Track & Trace Tools
 
 ## What is this Wiki?
 This T3 Wiki is the combined documentation for the [Track & Trace Tools (T3) platform](https://trackandtrace.tools). 
