@@ -16,6 +16,6 @@ T3 is a group of software tools for cannabis operators who use [Metrc](./Metrc).
 T3 is not affiliated with Metrc.
 
 ## Next Steps
-To learn more about T3, head over to the [FAQ](./FAQ) or choose a topic in the sidebar. To learn about the T3 Chrome Extension, [start here](./T3-Chrome-Extension.md)
+To learn more about T3, head over to the [FAQ](./FAQ) or choose a topic in the sidebar. To learn about the T3 Chrome Extension, [start here](./T3-Chrome-Extension)
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=Home">
