@@ -17,11 +17,14 @@
   - [Running the check script](#running-the-check-script)
 - [Next Steps](#next-steps)
 
+**NOTE:** Scripting for the T3 API has a *huge* update in the works, stay tuned!
+
 ## Getting Started with the T3 API
 
-There are two common methods of using the T3 API: 
+There are three common methods of using the T3 API: 
 1. [Postman](#postman): an API platform used for designing, building, testing, and documenting APIs
-2. [API Scripts](#api-scripts): talking to the API using short pieces of code running on your computer
+2. [API Scripts](#api-scripts): talking to the API using a programming language like Python
+3. [API Reports](./T3-API-:-Reports-and-Spreadsheet-Sync.md): configuring a spreadsheet to load and refresh API reports automatically
 
 **Note:** The T3 API offers some free endpoints, but most will require a [T3+ subscription](https://dash.trackandtrace.tools).
 
