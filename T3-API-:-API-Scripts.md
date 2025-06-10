@@ -19,20 +19,20 @@
 [Declaring script dependencies](https://docs.astral.sh/uv/guides/scripts/#declaring-script-dependencies)
 
 ```python
-\# /// script
-\# dependencies = [
-\#   "t3api-utils",
-\# ]
-\# ///
+  # /// script
+  # dependencies = [
+  #   "t3api-utils",
+  # ]
+  # ///
 
-from t3api_utils.main.utils import (get_authenticated_client_or_error,
-                                    pick_license)
+  from t3api_utils.main.utils import (get_authenticated_client_or_error,
+                                      pick_license)
 
-api_client = get_authenticated_client_or_error()
+  api_client = get_authenticated_client_or_error()
 
-license = pick_license(api_client=api_client)
+  license = pick_license(api_client=api_client)
 
-print(license)
+  print(license)
 ```
 
 #### Virtual Environments
