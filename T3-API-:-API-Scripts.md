@@ -61,7 +61,7 @@ T3 supports various Python packages to make using the API easier:
 
 [t3api GitHub repository](https://github.com/classvsoftware/t3api-python)
 
-``t3api` is a wrapper around the entire T3 API. It allows you to authenticate and send requests in a structured way without needing to manually build HTTP requests. 
+`t3api` is a wrapper around the entire T3 API. It allows you to authenticate and send requests in a structured way without needing to manually build HTTP requests. 
 
 #### t3api-utils
 
