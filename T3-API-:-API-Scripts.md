@@ -12,11 +12,11 @@
 
 ### Running Python Scripts with UV
 
-
-
 #### Inline Packages
 
 [Declaring script dependencies](https://docs.astral.sh/uv/guides/scripts/#declaring-script-dependencies)
+
+This lets you declare your dependencies at the top of the script using special comments. When run with `uv run example.py`, uv automatically resolves and installs those dependencies in an isolated environment.
 
 ```python
   # /// script
@@ -29,15 +29,29 @@
                                       pick_license)
 
   api_client = get_authenticated_client_or_error()
-
   license = pick_license(api_client=api_client)
-
   print(license)
 ```
 
 #### Virtual Environments
 
+You can install dependencies into a standard Python virtual environment managed by `uv venv`:
 
+```bash
+uv venv
+source .venv/bin/activate
+uv pip install t3api-utils
+python example.py
+```
+
+```python
+  from t3api_utils.main.utils import (get_authenticated_client_or_error,
+                                      pick_license)
+
+  api_client = get_authenticated_client_or_error()
+  license = pick_license(api_client=api_client)
+  print(license)
+```
 
 ### T3 Python Libraries
 
