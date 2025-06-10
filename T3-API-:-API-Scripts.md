@@ -66,3 +66,6 @@ T3 supports various Python packages to make using the API easier:
 - Refer to the [T3 API documentation](https://trackandtrace.tools/api) to explore all the available endpoints.
 - Most API endpoints require a [T3+ subscription](./T3+). If you don't have a T3+ subscription, you can [sign up here](https://dash.trackandtrace.tools).
 
+
+
+<img src="https://api.trackandtrace.tools/log/ga?page_title=T3 API : API Scripts">
