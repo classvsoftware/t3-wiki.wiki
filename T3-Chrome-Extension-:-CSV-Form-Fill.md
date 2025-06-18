@@ -49,6 +49,10 @@ The menu has the following options
 - **EXPORT FORM DATA**: T3 will read any values you have filled out in the form and download a prefilled `.t3csv` file. This is useful for figuring out how to fill out a `.t3csv` template to accomplish autofilling values in a particular way.
 - **PRELOAD IMAGES**: This is used only when you need to upload images. [Read on to learn how to autofill images and other files.](#inserting-files-and-photos)
 - **AUTOFILL T3 CSV**: Prompts you to select a filled `.t3csv` file, which is autofilled into the form. This should only be done once each time a Metrc modal form is opened.
+- **RESET FORM**: Removes all added rows from the Metrc form, and clears any inputs.
+- **FORM FILL STRATEGY**: Forms can be filled one of two ways: 
+  - ADD INPUTS BEFORE FILLING: Used to fill out a new form
+  - OVERWRITE INPUTS: Used to only set specific values ina form
 
 ### Supported field types
 
@@ -71,7 +75,6 @@ Watch a demo [here](https://www.youtube.com/watch?v=kCKC4SFMJH4)
 - **CSV Form Fill uses a special `.t3csv` file format**.
   - You will fill out data into a `.t3csv` and upload it to automatically fill out any Metrc form. [Watch the Demo to see how it works.](https://www.youtube.com/watch?v=PyM30jB-G8I)
 - **Every Metrc form can be filled with CSV Form Fill**. You are able to completely fill out a Create Transfer form with multiple transporters, packages, layovers, and destinations with a `.t3csv`.
-- **Always start with a blank Metrc form**. CSV Form Fill can only be used on a fresh Metrc form. If you've already started typing in values, or have alredy attempted a CSV form fill, close and re-open the Metrc modal window to reset the form.
 - **A `.t3csv` will be mostly empty**. T3 will skip empty cells, so you can use a `.t3csv` template to autofill as much or as little as you want.
 - **Each Metrc form has its own `.t3csv` template**. For example, the "Create Packages" Metrc form will uses a different template than "Adjust Packages".
 - **If you're not sure how to fill out a `.t3csv`, fill out the Metrc form and export it**. When you export a filled out Metrc form, T3 will generate a pre-filled `.t3csv` template. Using this pre-filled file to autofill a fresh Metrc form will identically re-create what you had previously entered.
