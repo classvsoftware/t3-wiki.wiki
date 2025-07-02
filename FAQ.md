@@ -13,8 +13,9 @@
   - [How to sign up for T3+?](#how-to-sign-up-for-t3)
 - [T3 Chrome Extension](#t3-chrome-extension)
   - [What features does the T3 Chrome extension have?](#what-features-does-the-t3-chrome-extension-have)
-  - [How to get updates for the T3 Chrome Extension?](#how-to-get-updates-for-the-t3-chrome-extension)
   - [How do I find out my current T3 Chrome Extension version?](#how-do-i-find-out-my-current-t3-chrome-extension-version)
+  - [How can I tell if my extension is out of date?](#how-can-i-tell-if-my-extension-is-out-of-date)
+  - [How to get updates for the T3 Chrome Extension?](#how-to-get-updates-for-the-t3-chrome-extension)
   - [I was provided a license key, how do I enter it?](#i-was-provided-a-license-key-how-do-i-enter-it)
 - [Privacy](#privacy)
   - [What are T3's privacy and data policies?](#what-are-t3s-privacy-and-data-policies)
@@ -101,11 +102,6 @@ Head over to the [T3+ Wiki Page](./T3+) to learn more, or head over to [https://
 - [List of basic features](./T3-Chrome-Extension-:-Primary-Features)
 - [List of T3+ features](./T3-Chrome-Extension-:-T3+-Features)
 
-### How to get updates for the T3 Chrome Extension?
-
-The [T3 Chrome Extension](./T3-Chrome-Extension) will update automatically. Once an update is pushed to the [Chrome Web Store](https://trackandtrace.tools/extension), most users will receive it within 24 hours, and usually faster than that.
-
-If for some reason you need to force your installed version to update immediately, the fastest and easiest method is to uninstall T3, and then immediately re-install from the Chrome Web Store.
 
 ### How do I find out my current T3 Chrome Extension version?
 
@@ -118,6 +114,46 @@ You can find the version of the currently installed T3 Chrome Extension in the e
 <img alt="Finding your installed T3 Chrome Extension version" src="./images/t3-chrome-extension/version.png"  width="600px">
 
 *Finding your installed T3 Chrome Extension version*
+
+### How can I tell if my extension is out of date?
+
+The latest version of T3 is visible on the [Chrome Web Store page](https://trackandtrace.tools/extension). 
+
+<img alt="Finding the latest published T3 Chrome Extension version" src="./images/t3-chrome-extension/update/check-cws-version.png"  width="600px">
+
+*Finding the latest T3 Chrome Extension version*
+
+If it doesn't match the version installed in your browser, your extension is out of date.
+
+### How to get updates for the T3 Chrome Extension?
+
+The [T3 Chrome Extension](./T3-Chrome-Extension) will update automatically. Once an update is pushed to the [Chrome Web Store](https://trackandtrace.tools/extension), most users will receive it within 24 hours, and usually faster than that.
+
+**NOTE: uninstalling/reinstalling is no longer the recommended way to force an update**. Doing so will work, but it will reset your T3 install.
+
+If you need to force your installed version to update, follow the following steps:
+
+1) Access the **Manage Extensions** page via **⋮ > Extensions > Manage Extensions**
+
+  <img alt="Accessing the Extension Management page" src="./images/t3-chrome-extension/update/chrome-access-extension-manager.png"  width="600px">
+
+  *Accessing the Extension Management page*
+
+2) If you haven't already, turn on the **Developer Mode** toggle in the top right.
+
+  <img alt="Enabling extension developer mode" src="./images/t3-chrome-extension/update/chrome-developer-mode-toggle.png"  width="600px">
+
+  *Enabling extension developer mode*
+
+3) With Developer Mode enabled, you will see additional buttons at the top left. Click **Update** to update your extensions. 
+
+  <img alt="Triggering an extension update" src="./images/t3-chrome-extension/update/chrome-update-button.png"  width="600px">
+
+  *Triggering an extension update*
+
+  Chrome will check _all_ your extensions for updates, so this may take a moment.
+
+4) Chrome will show "Extension Updated" in the lower left corner of the screen once the update process completes. If a T3 update is available, you will see the version number increase. Refresh your Metrc page to reload T3 and start using the latest version.
 
 ### I was provided a license key, how do I enter it?
 
