@@ -153,7 +153,9 @@ If you need to force your installed version to update, follow the following step
 
   Chrome will check _all_ your extensions for updates, so this may take a moment.
 
-4) Chrome will show "Extension Updated" in the lower left corner of the screen once the update process completes. If a T3 update is available, you will see the version number increase. Refresh your Metrc page to reload T3 and start using the latest version.
+4) Chrome will show "Extension Updated" in the lower left corner of the screen once the update process completes. If a T3 update is available, you will see the version number increase. 
+
+5) Refresh Metrc to reload T3 and start using the latest version.
 
 ### I was provided a license key, how do I enter it?
 
