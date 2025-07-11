@@ -1,4 +1,3 @@
-
 - [T3 Chrome Extension Primary Features](#t3-chrome-extension-primary-features)
   - [Metrc Search Engine](#metrc-search-engine)
   - [License Dashboard](#license-dashboard)
@@ -16,6 +15,8 @@
   - [Metrc Snowflakes](#metrc-snowflakes)
   - [Quick Scripts](#quick-scripts)
 - [Next Steps](#next-steps)
+
+---
 
 ## T3 Chrome Extension Primary Features
 
@@ -180,12 +181,14 @@ T3 "quick scripts" are one-click tools that can save you a lot of clicking or ta
 - Bulk add package content fields in the New Package window
 - Toggle visibilty of Metrc table columns
 
+---
+
 ## Next Steps
 
 - Learn more about [T3+ Chrome Extension features](./T3-Chrome-Extension-:-T3+-Features)
 - Install the [T3 Chrome Extension](https://trackandtrace.tools/extension)
 - [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
 
-  
+
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Chrome Extension : Primary Features">

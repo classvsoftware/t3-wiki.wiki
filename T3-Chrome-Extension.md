@@ -5,6 +5,8 @@
 - [T3+ Features](#t3-features)
 - [Next Steps](#next-steps)
 
+---
+
 ## Introduction
 
 The [T3 Chrome Extension](https://trackandtrace.tools/extension) integrates directly with [metrc.com](https://metrc.com). When you're logged into Metrc, T3 will add tools directly into the page.
@@ -19,17 +21,25 @@ T3 is fully supported on Google Chrome. The following browsers also allow you to
 
 T3 is not supported on Firefox or Safari
 
+---
+
 ## Getting Started
 
 [Getting Started with the T3 Chrome Extension](./T3-Chrome-Extension-:-Getting-Started)
+
+---
 
 ## Primary Features
 
 Learn about the [T3 Chrome Extension Primary Features](./T3-Chrome-Extension-:-Primary-Features)
 
+---
+
 ## T3+ Features
 
 Learn about the [T3 Chrome Extension T3+ Features](./T3-Chrome-Extension-:-T3+-Features)
+
+---
 
 ## Next Steps
 

@@ -16,6 +16,8 @@
   - [Demo of Advanced Spreadsheet Sync Usage](#demo-of-advanced-spreadsheet-sync-usage)
 - [Next Steps](#next-steps)
 
+---
+
 ## T3 API Reports
 
 **T3 API Reports** allow you to export entire Metrc datasets in a single request. Report endpoints can be filtered and sorted just like collection endpoints.
@@ -48,7 +50,7 @@ Details here: https://api.trackandtrace.tools/v2/docs/#/Reports/get_v2_packages_
 
 *Example T3 API output in CSV format*
 
-Each report header shows **dataModel**. The dataModel describes what objects are being returned for the current report, and what columns are available. 
+Each report header shows **dataModel**. The dataModel describes what objects are being returned for the current report, and what columns are available.
 
 In the API response, the data model is listed as **MetrcPackage**. To see a list of columns for MetrcPackage, refer to the [API docs](https://api.trackandtrace.tools/v2/docs/): at the bottom of the page, there is a Schemas section:
 
@@ -70,7 +72,7 @@ These will be returned as the column headers.
 
 ---
 
-MetrcPackage has a special scenario, where `item` is nested inside it. 
+MetrcPackage has a special scenario, where `item` is nested inside it.
 
 <img src="./images/api/metrc-package-item-nested-schema.jpg" alt="T3 API nested item schema" width="600px">
 
@@ -82,6 +84,7 @@ Example URL:
 
 `https://api.trackandtrace.tools/v2/packages/active/report?licenseNumber=...`**`&fieldnames=licenseNumber,facilityName,label,productionBatchNumber,item.productCategoryName`**
 
+---
 
 ## Spreadsheet Sync
 
@@ -99,7 +102,7 @@ T3 API Reports capture snapshots of your Metrc data all in a single request. Spr
 
 #### 1. Generate your secret key
 
-- Generate your secret key [here](https://api.trackandtrace.tools/v2/pages/secret-key). 
+- Generate your secret key [here](https://api.trackandtrace.tools/v2/pages/secret-key).
 - Store this secret key in a secure place, there is no way to access it again.
 - ***Do not share this secret key!** It allows access to your Metrc data*
 
@@ -144,7 +147,7 @@ Excel requires the use of Power Query to import data from the web. Follow the in
 
 #### 4. Allow Spreadsheet to Load Data
 
-Loading your data usually takes 15-20 seconds. 
+Loading your data usually takes 15-20 seconds.
 
 - The `IMPORTDATA` function automatically refreshes the information about once per hour.
 - Power Query will refresh the data based on how you configure your data source.
@@ -163,6 +166,7 @@ Spreadsheet Sync allows for advanced filtering options:
 
 [*Demo of Advanced Spreadsheet Sync*](https://www.youtube.com/watch?v=alt5w72ZwKs)
 
+---
 
 ## Next Steps
 

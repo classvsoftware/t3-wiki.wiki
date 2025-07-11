@@ -8,7 +8,9 @@
   - [Package Tools](#package-tools)
 - [Next Steps](#next-steps)
 
-## T3 Chrome Extension T3+ Features 
+---
+
+## T3 Chrome Extension T3+ Features
 
 ### Unrestricted Tools
 
@@ -19,7 +21,7 @@ The following primary tools have their limits removed with T3+:
 
 ### Report Generation
 
-T3+ includes access to the T3 Chrome Extension report generation tool. This tool allows you to instantly generate advanced reports or complete dumps of your Metrc data and export them in a convenient format like CSV, Excel, or Google Sheets. 
+T3+ includes access to the T3 Chrome Extension report generation tool. This tool allows you to instantly generate advanced reports or complete dumps of your Metrc data and export them in a convenient format like CSV, Excel, or Google Sheets.
 
 [Full documentation for T3 Reports](./T3-Chrome-Extension-:-Reports)
 
@@ -50,7 +52,7 @@ This tool maps all of a license's packages onto a graph. Easily follow source pa
 
 ### Cultivation Tools
 
-- **Bulk Harvest/Manicure**: This tool is T3's most popular feature, and has been used to harvest billions of dollars of flower. 
+- **Bulk Harvest/Manicure**: This tool is T3's most popular feature, and has been used to harvest billions of dollars of flower.
 - **Bulk Destroy**: Rapidly destroy entire sets of plants or plant batches with a single click.
 - **Bulk Move Plants/Plant Batches**
 
@@ -66,6 +68,8 @@ This tool maps all of a license's packages onto a graph. Easily follow source pa
   <img alt="T3 bulk add COAs" src="./images/t3-chrome-extension/bulk-add-coas.png" width="600px">
 
   *Bulk add COAs tool*
+
+---
 
 ## Next Steps
 

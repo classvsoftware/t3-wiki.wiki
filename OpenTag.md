@@ -11,9 +11,11 @@
 
 **NOTE: This Wiki page is still under construction**
 
+---
+
 ## Overview
 
-[Metrc](./Metrc) sells RFID tags to licensees, but does not provide those licensees with a working mobile app or RFID scanning of any kind. 
+[Metrc](./Metrc) sells RFID tags to licensees, but does not provide those licensees with a working mobile app or RFID scanning of any kind.
 
 Third-party operators sell devices for RFID scanning, but they are expensive and require a high degree of vendor lock-in.
 
@@ -21,7 +23,7 @@ OpenTag steps in to solve this problem. Cannabis operators should be able to sca
 
 ### Supported Devices
 
-OpenTag supports all major iOS devices (min iOS version 16) and Android devices (min version Android 12). 
+OpenTag supports all major iOS devices (min iOS version 16) and Android devices (min version Android 12).
 
 OpenTag also supports RFID scanning on the [Chainway C72 RFID scanner](https://www.barcode-arena.com/chainway-c72-rfid.html?).
 
@@ -29,17 +31,23 @@ OpenTag also supports RFID scanning on the [Chainway C72 RFID scanner](https://w
 
 *Chainway C72 RFID Scanner*
 
+---
+
 ## Basic Features
 
 ### Search
 
 ### Tag Lists
 
+---
+
 ## T3+ Features
 
 ### Tag Export
 
 ### Manifest scanning
+
+---
 
 ## RFID Scanning
 

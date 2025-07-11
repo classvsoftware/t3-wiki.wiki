@@ -8,6 +8,8 @@
     - [t3py](#t3py)
 - [Next Steps](#next-steps)
 
+---
+
 ## API Scripts
 
 ### Running Python Scripts with UV
@@ -61,7 +63,7 @@ T3 supports various Python packages to make using the API easier:
 
 [t3api GitHub repository](https://github.com/classvsoftware/t3api-python)
 
-`t3api` is a wrapper around the entire T3 API. It allows you to authenticate and send requests in a structured way without needing to manually build HTTP requests. 
+`t3api` is a wrapper around the entire T3 API. It allows you to authenticate and send requests in a structured way without needing to manually build HTTP requests.
 
 #### t3api-utils
 
@@ -74,6 +76,8 @@ T3 supports various Python packages to make using the API easier:
 [t3py GitHub repository](https://github.com/classvsoftware/t3py)
 
 `t3py` is a command line program with prebuilt commands. It can be run with `t3py [<command_name>]`.
+
+---
 
 ## Next Steps
 

@@ -7,6 +7,8 @@
 - [Spreadsheet Sync](#spreadsheet-sync)
 - [Next Steps](#next-steps)
 
+---
+
 ## Introduction
 
 The T3 API allows you to talk to metrc.com with HTTP requests. Using just a metrc.com login, you can load all your Metrc data or perform compliance tasks like creating harvests, transfers, or packages.
@@ -31,10 +33,10 @@ The T3 API is completely separate from the Metrc API.
 
 To use the Metrc API, you need the following:
 - A metrc.com login
-- A generated Metrc API key 
+- A generated Metrc API key
 - A third party integrator API key
 - A Metrc Connect subscription
-  
+
 The Metrc API cannot perform all needed tasks for compliance purposes, and it cannot return all data that is available via the metrc.com web interface.
 
 To use the T3 API, you need the following:
@@ -43,9 +45,13 @@ To use the T3 API, you need the following:
 
 The T3 API can perform any task that is available to you on the metrc.com web interface
 
+---
+
 ## Getting Started
 
 [Getting started with the T3 API](./T3-API-:-Getting-Started)
+
+---
 
 ## T3 API Reports
 
@@ -53,17 +59,23 @@ Many T3 users wish to export entire Metrc datasets in a single request. This is 
 
 [Read more about T3 API Reports](./T3-API-:-Reports-and-Spreadsheet-Sync)
 
+---
+
 ## T3 API Label Generation
 
 T3 enables you to easily generate printable PDF labels. Create custom label templates, automatically generate printable package labels, and print directly to inkjet and thermal printers.
 
 [Read more about T3 API Label Generation](./T3-API-:-Label-Generation)
 
+---
+
 ## Spreadsheet Sync
 
-T3 can sync an entire Metrc dataset to a spreadsheet (Excel or Google Sheets) with a simple URL. 
+T3 can sync an entire Metrc dataset to a spreadsheet (Excel or Google Sheets) with a simple URL.
 
 [Full documentation for Spreadsheet Sync](./T3-API-:-Reports-and-Spreadsheet-Sync#spreadsheet-sync)
+
+---
 
 ## Next Steps
 

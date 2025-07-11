@@ -3,6 +3,8 @@
   - [Label Generation via the T3 API](#label-generation-via-the-t3-api)
 - [Next Steps](#next-steps)
 
+---
+
 ## Label PDF Generator
 
 T3 can easily generate printable label PDFs prefilled with data taken from Metrc. It supports common label sizes for thermal printers and laser/inkjet printers.
@@ -31,7 +33,7 @@ Packages can be selected in the following ways:
 
 All labels can also be [generated via the T3 API](https://api.trackandtrace.tools/v2/docs/#/Labels)
 
-
+---
 
 ## Next Steps
 

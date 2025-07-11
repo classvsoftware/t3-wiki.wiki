@@ -105,3 +105,43 @@ for file_name in os.listdir(WIKI_DIR):
 
 
 print(f"Sidebar, footer, and tracking pixels updated in {WIKI_DIR}.")
+
+HR = "---"
+
+
+def add_hr_above_h2(lines):
+    i = 0
+    result = []
+    while i < len(lines):
+        if re.match(r"^##\s", lines[i]):
+            # Insert two lines above: a blank line and a ---
+            result.append("")
+            result.append(HR)
+        result.append(lines[i].rstrip())
+        i += 1
+    return result
+
+
+def collapse_duplicate_hrs(text):
+    # Collapse multiple horizontal rules into one, accounting for optional blank lines
+    pattern = re.compile(r"(?:\s*---\s*\n\s*){2,}", re.MULTILINE)
+    return pattern.sub(f"\n\n{HR}\n\n", text)
+
+
+def process_markdown_file(filepath):
+    with open(filepath, "r", encoding="utf-8") as f:
+        lines = f.readlines()
+
+    updated_lines = add_hr_above_h2(lines)
+    joined = "\n".join(updated_lines).strip() + "\n"
+    cleaned = collapse_duplicate_hrs(joined)
+
+    with open(filepath, "w", encoding="utf-8") as f:
+        f.write(cleaned)
+
+
+for filename in os.listdir(WIKI_DIR):
+    if filename.endswith(".md") and not filename.startswith("_"):
+        process_markdown_file(os.path.join(WIKI_DIR, filename))
+
+print("Horizontal rules inserted above all H2s and cleaned across all .md files.")

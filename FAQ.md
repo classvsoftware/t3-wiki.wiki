@@ -25,10 +25,12 @@
   - [How to contact support?](#how-to-contact-support)
 - [How to sign up for T3+?](#how-to-sign-up-for-t3-1)
 
+---
+
 ## Track & Trace Tools (T3)
 
 ### What is T3?
-T3 is a group of software tools for cannabis operators who use [Metrc](./Metrc). T3 tools speed up Metrc workflows and transform your compliance data into business insights. 
+T3 is a group of software tools for cannabis operators who use [Metrc](./Metrc). T3 tools speed up Metrc workflows and transform your compliance data into business insights.
 
 T3 is not affiliated with Metrc.
 
@@ -57,6 +59,8 @@ T3 is operated by [Matt Frisbie](https://mattfriz.com)
 ### T3 uses lots of CSV files, where can I get CSV editing software?
 
 [Modern CSV](https://www.moderncsv.com/) is the recommended software for editing CSVs. The basic version is free to use.
+
+---
 
 ## T3+
 
@@ -95,6 +99,9 @@ Head over to [T3+ Features](./T3+) to learn more about what is included with a T
 ### How to sign up for T3+?
 
 Head over to the [T3+ Wiki Page](./T3+) to learn more, or head over to [https://dash.trackandtrace.tools](https://dash.trackandtrace.tools) to start your free trial.
+
+---
+
 ## T3 Chrome Extension
 
 ### What features does the T3 Chrome extension have?
@@ -117,7 +124,7 @@ You can find the version of the currently installed T3 Chrome Extension in the e
 
 ### How can I tell if my extension is out of date?
 
-The latest version of T3 is visible on the [Chrome Web Store page](https://trackandtrace.tools/extension). 
+The latest version of T3 is visible on the [Chrome Web Store page](https://trackandtrace.tools/extension).
 
 <img alt="Finding the latest published T3 Chrome Extension version" src="./images/t3-chrome-extension/update/check-cws-version.png"  width="600px">
 
@@ -145,7 +152,7 @@ If you need to force your installed version to update, follow the following step
 
   *Enabling extension developer mode*
 
-3) With Developer Mode enabled, you will see additional buttons at the top left. Click **Update** to update your extensions. 
+3) With Developer Mode enabled, you will see additional buttons at the top left. Click **Update** to update your extensions.
 
   <img alt="Triggering an extension update" src="./images/t3-chrome-extension/update/chrome-update-button.png"  width="600px">
 
@@ -153,13 +160,15 @@ If you need to force your installed version to update, follow the following step
 
   Chrome will check _all_ your extensions for updates, so this may take a moment.
 
-4) Chrome will show "Extension Updated" in the lower left corner of the screen once the update process completes. If a T3 update is available, you will see the version number increase. 
+4) Chrome will show "Extension Updated" in the lower left corner of the screen once the update process completes. If a T3 update is available, you will see the version number increase.
 
 5) Refresh Metrc to reload T3 and start using the latest version.
 
 ### I was provided a license key, how do I enter it?
 
 Instructions for entering license keys can be found [here](./T3-Chrome-Extension-:-Getting-Started#registering-a-license-key).
+
+---
 
 ## Privacy
 
@@ -173,11 +182,13 @@ Instructions for entering license keys can be found [here](./T3-Chrome-Extension
 
 T3 does not save any of your Metrc data. T3 does collect a modest quantity of usage analytics to detect bugs and other problems, but these are scrubbed of any Metrc data.
 
+---
+
 ## Support
 
 ### How to report problems with T3?
 
-I do my best to keep T3 running smoothly, but problems are inevitable. Once I know about them, they can be fixed quickly. 
+I do my best to keep T3 running smoothly, but problems are inevitable. Once I know about them, they can be fixed quickly.
 
 If you find an issue with any T3 product, there are three ways to get in touch so I can fix it:
 
@@ -194,6 +205,8 @@ The T3 Chrome Extension includes a link to the [problem report form](https://doc
 ### How to contact support?
 
 Reach out to [matt@trackandtrace.tools](mailto:matt@trackandtrace.tools) with questions or concerns.
+
+---
 
 ## How to sign up for T3+?
 

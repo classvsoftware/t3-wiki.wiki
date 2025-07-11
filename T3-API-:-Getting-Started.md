@@ -4,9 +4,11 @@
   - [Postman](#postman)
 - [Next Steps](#next-steps)
 
+---
+
 ## Getting Started with the T3 API
 
-There are three common methods of using the T3 API: 
+There are three common methods of using the T3 API:
 1. [API Reports](./T3-API-:-Reports-and-Spreadsheet-Sync): configuring a spreadsheet to load and refresh API reports automatically. This does not require any code.
 2. [API Scripts](./T3-API-:-API-Scripts): talking to the API using a programming language like Python
 3. [Postman](#postman): an API platform used for designing, building, testing, and documenting APIs
@@ -28,6 +30,8 @@ T3 has a public workspace set up on Postman: [https://www.postman.com/track-trac
 This Postman workspace was generated from the T3 OpenAPI spec, found here: [https://api.trackandtrace.tools/v2/spec/openapi.json](https://api.trackandtrace.tools/v2/spec/openapi.json)
 
 There is an example Postman Flow which demonstrates how you can go about authenticating and reading data from the API via Postman: [https://www.postman.com/track-trace-tools/t3-api/flow/680a542024c4ab0040f2bb99](https://www.postman.com/track-trace-tools/t3-api/flow/680a542024c4ab0040f2bb99)
+
+---
 
 ## Next Steps
 

@@ -13,6 +13,8 @@
   - [Scan Sheet Demo](#scan-sheet-demo)
 - [Next Steps](#next-steps)
 
+---
+
 ## Scan Sheets
 
 T3 can generate an Excel file or Google Sheet populated with all packages from any transfer. Using a bluetooth scanner, scan in the packages in the transfer in any order and get visual feedback on the scanned tag.
@@ -45,8 +47,8 @@ A scan sheet has three options for output:
 
 1) **Open your scan sheet in any spreadsheet software.** Click to select the first empty cell in the "Scanned Tags" column.
 2) **Scan each Metrc package tag.** The cells will update with color to indicate if that tag is expected or not. Refer to the [Scan Sheet color codes section below](#scan-sheet-color-codes) to learn what different cell colors mean.
-3) **Once finished scanning, review your scan sheet**. 
-   - If all colored cells are green, you have successfully scanned in the entire order with no extra or missing packages. 
+3) **Once finished scanning, review your scan sheet**.
+   - If all colored cells are green, you have successfully scanned in the entire order with no extra or missing packages.
    - If any colored cells are red, yellow, or orange, there is a problem. Inspect the list of scanned tags to determine which tags are missing, duplicated, or extra.
 
 ### Scan Sheet color codes
@@ -100,7 +102,7 @@ The following screenshot shows a scan sheet with two orders after all scanning i
 
 ### Obtaining a scanner for scan sheets
 
-Scan sheets are designed to use HID barcode scanners (such as [this one](https://www.amazon.com/NETUM-Bluetooth-Wireless-Handheld-NT-1228BC/dp/B07CBRTWS5)) to scan in Metrc package tags in transfers. 
+Scan sheets are designed to use HID barcode scanners (such as [this one](https://www.amazon.com/NETUM-Bluetooth-Wireless-Handheld-NT-1228BC/dp/B07CBRTWS5)) to scan in Metrc package tags in transfers.
 
 When you connect the HID scanner to your computer or phone, it will register as a keyboard. When scanning a Metrc tag, the scanner will type out the tag contents and move to the cell below it.
 
@@ -109,6 +111,8 @@ When you connect the HID scanner to your computer or phone, it will register as 
 [<img alt="T3 Scan Sheet" src="https://img.youtube.com/vi/wUo7-ok5ZLA/0.jpg" width="600px">](https://www.youtube.com/watch?v=wUo7-ok5ZLA)
 
 [*Demo of T3 Scan Sheet*](https://www.youtube.com/watch?v=wUo7-ok5ZLA)
+
+---
 
 ## Next Steps
 

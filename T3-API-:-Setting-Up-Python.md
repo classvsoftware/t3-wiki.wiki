@@ -123,6 +123,7 @@ Before running scripts, make sure your terminal is "in" the folder where the scr
 * **Package not found**:
   Make sure you ran `uv pip install -r requirements.txt` from the correct folder.
 
+---
 
 ## Next Steps
 

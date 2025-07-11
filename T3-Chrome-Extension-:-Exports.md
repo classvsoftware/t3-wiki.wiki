@@ -4,6 +4,7 @@
   - [Advanced Exports](#advanced-exports)
 - [Next Steps](#next-steps)
 
+---
 
 ## T3 Chrome Extension - Exports
 
@@ -26,7 +27,7 @@ Once your export is generated, the following outputs are available:
 
 *T3 report tool*
 
-### Quickview Exports 
+### Quickview Exports
 
 Quickview reports give high-level counts of items across a license. Select multiple dimensions to analyze (packages/locations, plants/strains, etc)
 
@@ -39,7 +40,7 @@ Quickview reports give high-level counts of items across a license. Select multi
   - Item
   - Location
   - Packaged Date
-- **Plants quickview**, with the following slices: 
+- **Plants quickview**, with the following slices:
   - License
   - Strain
   - Growth Phase
@@ -94,7 +95,7 @@ Advanced exports extract and organize important compliance information and busin
 
 *T3 incoming manifest export*
 
-- **Point-in-time Inventory** displays all active packages on a certain date, to account for Metrc's broken PIT export. 
+- **Point-in-time Inventory** displays all active packages on a certain date, to account for Metrc's broken PIT export.
 - **Incoming Transfer Manifests** displays full transfer and package data for all incoming transfers. Filters include:
   - Active/inactive
   - Is wholesale?
@@ -113,10 +114,12 @@ Advanced exports extract and organize important compliance information and busin
   - Activity date filtering
 - **Scan Sheets** are scannable, color-coded spreadsheets to rapidly check transfer manifest packages. [Learn more](./T3-Chrome-Extension-:-Scan-Sheets)
 - **Lab Results** gather all lab results for tested packages in Metrc. Filters include:
-  - Package type 
+  - Package type
   - Package dates
   - Test types
 - **Invoices** creates a printable Excel invoice from transfer information already present in Metrc. Address, phone number, manifest packages, and wholesale price are all formatted cleanly in a ready-to-print format.
+
+---
 
 ## Next Steps
 

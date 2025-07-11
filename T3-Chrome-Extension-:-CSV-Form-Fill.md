@@ -8,6 +8,9 @@
   - [Inserting Files and Photos](#inserting-files-and-photos)
 - [Free CSV Form Fill for External Incoming Transfers](#free-csv-form-fill-for-external-incoming-transfers)
 - [Next Steps](#next-steps)
+
+---
+
 ## CSV Form Fill
 
 T3 allows you to automatically fill out *any* Metrc form using just a CSV. It is one of the most powerful T3 tools available.
@@ -50,7 +53,7 @@ The menu has the following options
 - **PRELOAD IMAGES**: This is used only when you need to upload images. [Read on to learn how to autofill images and other files.](#inserting-files-and-photos)
 - **AUTOFILL T3 CSV**: Prompts you to select a filled `.t3csv` file, which is autofilled into the form. This should only be done once each time a Metrc modal form is opened.
 - **RESET FORM**: Removes all added rows from the Metrc form, and clears any inputs.
-- **FORM FILL STRATEGY**: Forms can be filled one of two ways: 
+- **FORM FILL STRATEGY**: Forms can be filled one of two ways:
   - ADD INPUTS BEFORE FILLING: Used to fill out a new form
   - OVERWRITE INPUTS: Used to only set specific values ina form
 
@@ -79,7 +82,7 @@ Watch a demo [here](https://www.youtube.com/watch?v=kCKC4SFMJH4)
 - **Each Metrc form has its own `.t3csv` template**. For example, the "Create Packages" Metrc form will uses a different template than "Adjust Packages".
 - **If you're not sure how to fill out a `.t3csv`, fill out the Metrc form and export it**. When you export a filled out Metrc form, T3 will generate a pre-filled `.t3csv` template. Using this pre-filled file to autofill a fresh Metrc form will identically re-create what you had previously entered.
 - **CSV Form Fill supports filling out nested Metrc inputs**. For example, to create an item with multiple ingredients, stack the ingredient names before starting the next item. T3 will automatically create the additional rows.
-  
+
   An example is shown below:
 
 |||
@@ -126,20 +129,22 @@ Here's that same data in a `.t3csv` file:
 
 Note that from row 3 and below, it's exactly the same as the `.csv`. The top two rows should never be modified.
 
-### Inserting Files and Photos 
+### Inserting Files and Photos
 
 T3 can automatically insert and upload photos, but it requires an additional step. The process is as follows:
 
 1) **Prepare your photo files**. Any photos you wish to upload should be placed inside a single folder.
-2) **Fill out your `.t3csv`.**. In a photo field (for example, ProductPhoto), enter the filename of the photo you wish to autofll. For example, `blue_dream_01.png` 
+2) **Fill out your `.t3csv`.**. In a photo field (for example, ProductPhoto), enter the filename of the photo you wish to autofll. For example, `blue_dream_01.png`
 3) **Preload your photos**. In the T3 Form Fill menu, select **PRELOAD IMAGES**, and select the **folder** that contains all the images.
 4) **Click AUTOFILL T3 CSV to Upload your `.t3csv`**. T3 will match the filenames to the prefilled photos, and automatically upload and select them in the Metrc form.
 
 Watch a demo [here](https://www.youtube.com/watch?v=kCKC4SFMJH4)
 
+---
+
 ## Free CSV Form Fill for External Incoming Transfers
 
-When a state transitions to Metrc (either from another provider like Biotrack or when a state newly legalizes), Metrc uses **external transfers** to allow licenses to add existing inventory into Metrc. 
+When a state transitions to Metrc (either from another provider like Biotrack or when a state newly legalizes), Metrc uses **external transfers** to allow licenses to add existing inventory into Metrc.
 
 As of T3 v1.91.0, **T3 removes the CSV Form Fill limits on New Incoming Transfer form for *all* users** (Transfer Dropdown → External → Incoming Tab → New Transfer). Any T3 user, free or paid, can now onboard their entire inventory into Metrc using the powerful T3 CSV Form Fill tool.
 
@@ -147,13 +152,15 @@ Below shows an example .t3.csv template filled out, and the resulting form once 
 
 
    <img src="./images/t3-chrome-extension/filled-csv-template.png" alt="CSV Form Fill template, completed with values for a New Incoming Transfer" width="600px">
-   
+
    *CSV Form Fill template, completed with values for a New Incoming Transfer*
 
 
    <img src="./images/t3-chrome-extension/filled-incoming-transfer-form.png" alt="New Incoming Transfer form filled with values after AUTOFILL T3 CSV was used" width="600px">
-   
+
    *New Incoming Transfer form filled with values after AUTOFILL T3 CSV was used*
+
+---
 
 ## Next Steps
 
