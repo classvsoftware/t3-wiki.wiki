@@ -21,13 +21,14 @@ The T3 Label Generator produces high-quality PDF labels that can be printed on *
 
 ## Generating Label PDFs
 
-Before printing, generate your label PDF from within the T3 Label Generator. Each label is formatted to standard dimensions based on your template, with attention to margins, DPI, and barcode clarity. You can generate PDFs for:
+Before printing, generate your label PDF from within the [T3 Label Generator](./T3-Labels-:-Getting-Started.md). Each label is formatted to standard dimensions based on your template, with attention to margins, DPI, and barcode clarity. You can generate PDFs for:
 
 - Standard thermal label sizes (e.g. 4"x6", 2.25"x1.25")
 - Custom label layouts (e.g. 3x1 inch, landscape)
 - Multi-label pages (for inkjet or laser full-sheet labels)
+- Printing directly onto Metrc tags
 
-Once the PDF is generated, it can be opened in any PDF viewer (e.g. Adobe Acrobat, Preview, or browser-based viewers) for printing.
+Once a label PDF is generated, it can be sent directly to your printer for printing.
 
 ---
 
@@ -53,7 +54,7 @@ For accurate label output, configure the following settings in your print dialog
 - **Margins**: Use **no margins** or “borderless” settings if available
 - **Print Quality / DPI**: For barcode clarity, use **300 DPI** or higher
 
-You can save presets for commonly used label formats to speed up printing.
+
 
 ---
 
