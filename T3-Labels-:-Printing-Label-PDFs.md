@@ -7,7 +7,12 @@
   - [Rollo](#rollo)
 - [Troubleshooting](#troubleshooting)
   - [DYMO](#dymo-1)
-  - [DPI](#dpi)
+    - [Printer Drivers](#printer-drivers)
+    - [Selecting](#selecting)
+    - [DPI](#dpi)
+    - [Barcode Formatting](#barcode-formatting)
+    - [Accessing Print Settings](#accessing-print-settings)
+  - [DPI](#dpi-1)
   - [Margins](#margins)
   - [Barcode Sizing](#barcode-sizing)
 - [Additional Tips](#additional-tips)
@@ -43,19 +48,16 @@ To ensure compatibility and proper sizing, **always install the latest drivers**
 - **macOS**: Most printers are supported via AirPrint or native drivers, but you may still need official software for advanced features.
 - **Linux**: Use CUPS-supported drivers or community packages, depending on your printer model.
 
-> 🔧 **Tip**: After installing drivers, restart your machine to ensure the printer is fully recognized.
-
 ---
 
 ## Configuring Printer Settings
 
 For accurate label output, configure the following settings in your print dialog or printer preferences:
 
-- **Paper Size**: Match your label template size (e.g. 4"x6", 2.25"x1.25")
-- **Orientation**: Most thermal labels should be printed in **landscape**
-- **Scaling**: Set scaling to **100%** or **Actual Size**. Avoid “Fit to Page.”
+- **Paper Size**: Match your label template size exactly (e.g. 4"x6", 2.25"x1.25")
+- **Scaling**: Set scaling to **100%** or **Actual Size**. 
 - **Margins**: Use **no margins** or “borderless” settings if available
-- **Print Quality / DPI**: For barcode clarity, use **300 DPI** or higher
+- **Print Quality / DPI**: For barcode clarity, use **300 DPI** or higher when available. See [Troubleshooting](#troubleshooting) for additional details.
 
 
 
@@ -75,9 +77,39 @@ For accurate label output, configure the following settings in your print dialog
 
 ### DYMO
 
-- **Driver Required**: Ensure the DYMO Connect software is installed; DYMO Label v.8 may not be compatible.
-- **Browser Limitation**: Some web browsers struggle with direct DYMO printing—download the PDF and print from Acrobat or DYMO software.
-- **Scaling Issues**: Always double-check that "Fit to Page" is disabled.
+#### Printer Drivers
+
+Dymo Printers use DYMO connect
+
+#### Selecting 
+
+#### DPI
+
+Dymo printers have two printing modes: 
+- Text (300DPI)
+- Barcode+Graphics (300x600 DPI). 
+
+Dymo printers need to print in **barcode+graphics/300x600 DPI** mode to properly print barcodes. 
+
+**NOTE:**: The graphics/300x600DPI mode prints slower, but the barcodes are printed much more cleanly. The text/300 DPI mode prints fast, but the barcodes that come out aren't formatted correctly and will have bars that are too fat to scan.
+
+#### Barcode Formatting
+
+The printed barcode width (as it actually appears on the label) needs to be about 3" wide, anything less than that and the scannability goes way down. 
+
+#### Accessing Print Settings
+
+On mac, these are separate dropdowns, but they need to both be changed together (for some weird reason).
+
+
+
+
+
+On Mac, when printing from Chrome, this menu can be accessed as follows:
+Click the "Print" icon from the PDF preview
+Click "Print using system dialog" to open up the OS X Menu
+Click open "Printer Options", and then click "Printer Features" (which does not look like a button)
+The Dymo options menu will open, set the dropdowns as described above.
 
 ### DPI
 
