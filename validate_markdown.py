@@ -16,7 +16,6 @@ def file_exists(base_dir, link_target):
     normalized_path = os.path.normpath(os.path.join(base_dir, link_target))
     return os.path.isfile(normalized_path)
 
-
 def check_file(md_path, root_dir):
     print(f"🔍 Checking: {os.path.relpath(md_path, root_dir)}")
     errors = []
@@ -38,7 +37,11 @@ def check_file(md_path, root_dir):
         if not target:
             continue  # In-page anchor like [text](#heading)
 
-        if not file_exists(base_dir, target):
+        if target.endswith('.md'):
+            kind = "Image" if is_image else "Link"
+            errors.append(f"{kind} must not point to a .md file: {target}")
+
+        elif not file_exists(base_dir, target):
             kind = "Image" if is_image else "Link"
             errors.append(f"{kind} target does not exist: {target}")
 
