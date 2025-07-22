@@ -23,8 +23,7 @@ The following primary tools have their limits removed with T3+:
 
 T3+ includes access to the T3 Chrome Extension report generation tool. This tool allows you to instantly generate advanced reports or complete dumps of your Metrc data and export them in a convenient format like CSV, Excel, or Google Sheets.
 
-[Full documentation for T3 Reports](./T3-Chrome-Extension-:-Reports)
-
+[Full documentation for T3 Exports](./T3-Chrome-Extension-:-Exports)
 ### Scan Sheets
 
 Generate scannable, color-coded spreadsheets to rapidly check transfer manifest packages.

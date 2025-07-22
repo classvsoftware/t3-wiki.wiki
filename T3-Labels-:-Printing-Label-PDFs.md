@@ -2,8 +2,11 @@
 - [Generating Label PDFs](#generating-label-pdfs)
 - [Installing Printer Drivers](#installing-printer-drivers)
 - [Configuring Printer Settings](#configuring-printer-settings)
+  - [Zebra](#zebra)
+  - [Dymo](#dymo)
+  - [Rollo](#rollo)
 - [Troubleshooting](#troubleshooting)
-  - [DYMO](#dymo)
+  - [DYMO](#dymo-1)
   - [DPI](#dpi)
   - [Margins](#margins)
   - [Barcode Sizing](#barcode-sizing)
@@ -58,6 +61,16 @@ For accurate label output, configure the following settings in your print dialog
 
 ---
 
+### Zebra
+
+### Dymo
+
+### Rollo
+
+
+
+
+---
 ## Troubleshooting
 
 ### DYMO
