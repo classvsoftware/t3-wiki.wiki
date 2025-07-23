@@ -118,7 +118,7 @@ You can find the version of the currently installed T3 Chrome Extension in the e
 2) The T3 popup will open. Look to the bottom of the popup to find your version number.
 
 
-<img alt="Finding your installed T3 Chrome Extension version" src="./images/t3-chrome-extension/version.png"  width="600px">
+<img alt="Finding your installed T3 Chrome Extension version" src="./files/images/t3-chrome-extension/version.png"  width="600px">
 
 *Finding your installed T3 Chrome Extension version*
 
@@ -126,7 +126,7 @@ You can find the version of the currently installed T3 Chrome Extension in the e
 
 The latest version of T3 is visible on the [Chrome Web Store page](https://trackandtrace.tools/extension).
 
-<img alt="Finding the latest published T3 Chrome Extension version" src="./images/t3-chrome-extension/update/check-cws-version.png"  width="600px">
+<img alt="Finding the latest published T3 Chrome Extension version" src="./files/images/t3-chrome-extension/update/check-cws-version.png"  width="600px">
 
 *Finding the latest T3 Chrome Extension version*
 
@@ -142,19 +142,19 @@ If you need to force your installed version to update, follow the following step
 
 1) Access the **Manage Extensions** page via **⋮ > Extensions > Manage Extensions**
 
-  <img alt="Accessing the Extension Management page" src="./images/t3-chrome-extension/update/chrome-access-extension-manager.png"  width="600px">
+  <img alt="Accessing the Extension Management page" src="./files/images/t3-chrome-extension/update/chrome-access-extension-manager.png"  width="600px">
 
   *Accessing the Extension Management page*
 
 2) If you haven't already, turn on the **Developer Mode** toggle in the top right.
 
-  <img alt="Enabling extension developer mode" src="./images/t3-chrome-extension/update/chrome-developer-mode-toggle.png"  width="600px">
+  <img alt="Enabling extension developer mode" src="./files/images/t3-chrome-extension/update/chrome-developer-mode-toggle.png"  width="600px">
 
   *Enabling extension developer mode*
 
 3) With Developer Mode enabled, you will see additional buttons at the top left. Click **Update** to update your extensions.
 
-  <img alt="Triggering an extension update" src="./images/t3-chrome-extension/update/chrome-update-button.png"  width="600px">
+  <img alt="Triggering an extension update" src="./files/images/t3-chrome-extension/update/chrome-update-button.png"  width="600px">
 
   *Triggering an extension update*
 
@@ -198,7 +198,7 @@ If you find an issue with any T3 product, there are three ways to get in touch s
 
 The T3 Chrome Extension includes a link to the [problem report form](https://docs.google.com/forms/d/e/1FAIpQLSd2hQFwtXyv1Bco9nHN9d4tEqkgbhe3w-WdbZAemBCTD_19VQ/viewform) in the toolbar menu:
 
-<img alt="Bug report button" src="./images/t3-chrome-extension/report-bug-button.png"  width="600px">
+<img alt="Bug report button" src="./files/images/t3-chrome-extension/report-bug-button.png"  width="600px">
 
 *Bug report button*
 

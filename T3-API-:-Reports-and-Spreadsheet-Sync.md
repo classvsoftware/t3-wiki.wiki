@@ -46,7 +46,7 @@ Details here: https://api.trackandtrace.tools/v2/docs/#/Reports/get_v2_packages_
 #### Specifying Field Names
 
 
-<img src="./images/api/example-google-sheet-sync-output.png" alt="Example spreadsheet output" width="600px">
+<img src="./files/images/api/example-google-sheet-sync-output.png" alt="Example spreadsheet output" width="600px">
 
 *Example T3 API output in CSV format*
 
@@ -54,13 +54,13 @@ Each report header shows **dataModel**. The dataModel describes what objects are
 
 In the API response, the data model is listed as **MetrcPackage**. To see a list of columns for MetrcPackage, refer to the [API docs](https://api.trackandtrace.tools/v2/docs/): at the bottom of the page, there is a Schemas section:
 
-<img src="./images/api/api-schemas-zoom.png" alt="T3 API schemas" width="600px">
+<img src="./files/images/api/api-schemas-zoom.png" alt="T3 API schemas" width="600px">
 
 *T3 API schemas*
 
 In Schemas, find **MetrcPackage** and expand it to see all the possible columns:
 
-<img src="./images/api/metrc-package-schema.jpg" alt="T3 API MetrcPackage schema" width="600px">
+<img src="./files/images/api/metrc-package-schema.jpg" alt="T3 API MetrcPackage schema" width="600px">
 
 *T3 API MetrcPackage schema*
 
@@ -74,7 +74,7 @@ These will be returned as the column headers.
 
 MetrcPackage has a special scenario, where `item` is nested inside it.
 
-<img src="./images/api/metrc-package-item-nested-schema.jpg" alt="T3 API nested item schema" width="600px">
+<img src="./files/images/api/metrc-package-item-nested-schema.jpg" alt="T3 API nested item schema" width="600px">
 
 *T3 API nested item schema*
 
@@ -106,7 +106,7 @@ T3 API Reports capture snapshots of your Metrc data all in a single request. Spr
 - Store this secret key in a secure place, there is no way to access it again.
 - ***Do not share this secret key!** It allows access to your Metrc data*
 
-<img src="./images/api/generate-api-secret-key.png" alt="Secret key generation interface" width="600px">
+<img src="./files/images/api/generate-api-secret-key.png" alt="Secret key generation interface" width="600px">
 
 *Secret key generation interface*
 
@@ -154,7 +154,7 @@ Loading your data usually takes 15-20 seconds.
 
 Example output (redacted):
 
-<img src="./images/api/example-google-sheet-sync-output.png" alt="Example spreadsheet output" width="600px">
+<img src="./files/images/api/example-google-sheet-sync-output.png" alt="Example spreadsheet output" width="600px">
 
 *Example output*
 

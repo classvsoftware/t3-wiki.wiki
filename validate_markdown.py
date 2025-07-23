@@ -29,12 +29,14 @@ def check_file(md_path, root_dir):
         target = match.group(2).strip()
 
         if not is_relative_path(target):
+            print(f"    Skipping {target}")
             continue  # Skip external URLs and anchors
 
         # Strip hash fragment if present
         target = target.split('#', 1)[0]
 
         if not target:
+            print(f"    Skipping {target}")
             continue  # In-page anchor like [text](#heading)
 
         if target.endswith('.md'):
@@ -45,6 +47,7 @@ def check_file(md_path, root_dir):
             kind = "Image" if is_image else "Link"
             errors.append(f"{kind} target does not exist: {target}")
 
+        print(f"    Validated {target}")
     return errors
 
 def walk_and_check(root):

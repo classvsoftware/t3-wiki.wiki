@@ -22,7 +22,7 @@ T3 can instantly generate high-quality, printable label PDFs prefilled with data
 
 The T3 Chrome Extension offers a smooth interface to quickly generate and download label PDFs.
 
-<img src="./images/labels/v2-label-generation-interface.png" alt="T3 Chrome Extension label generation interface" width="600px">
+<img src="./files/images/labels/v2-label-generation-interface.png" alt="T3 Chrome Extension label generation interface" width="600px">
 
 *T3 Chrome Extension label generation interface*
 
@@ -30,8 +30,8 @@ The T3 Chrome Extension offers a smooth interface to quickly generate and downlo
 
 Labels can also be [generated via the T3 API](https://api.trackandtrace.tools/v2/docs/#/Labels)
 
-
 ---
+
 ## Supported Printers
 
 The T3 label generator uses PDF files as its output format.
@@ -40,9 +40,9 @@ Printing PDF labels has been successfully tested on major printer brands and mod
 - Zebra thermal printers
 - Rollo thermal printers
 - Dymo thermal printers
--
+- Sato CL4NX Plus
 
-Printing label PDFs may require some setup and configuration. See the page on [printer configuration]() to learn more.
+Printing label PDFs may require some setup and configuration. See the page on [printer configuration](./T3-Labels-:-Printing-Label-PDFs) to learn more.
 
 ### Customized Labels
 
@@ -58,8 +58,8 @@ tables
 
 ### Metrc Data
 
-
 ---
+
 ## Next Steps
 
 - Learn about other [T3+ features](./T3-Chrome-Extension-:-T3+-Features)

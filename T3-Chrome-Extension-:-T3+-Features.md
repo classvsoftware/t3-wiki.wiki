@@ -36,7 +36,7 @@ Metrc users frequently need to follow the history of a package or plant backward
 
 The T3 explorer allows you to traverse an object's history quickly and easily, without needing to perform license changes or repetitive searches.
 
-<img alt="T3 history explorer" src="./images/t3-chrome-extension/metrc-explorer.png" width="600px">
+<img alt="T3 history explorer" src="./files/images/t3-chrome-extension/metrc-explorer.png" width="600px">
 
 *Metrc history explorer tool*
 
@@ -45,7 +45,7 @@ The T3 explorer allows you to traverse an object's history quickly and easily, w
 
 This tool maps all of a license's packages onto a graph. Easily follow source packages back in time across an entire license.
 
-<img alt="T3 package graph" src="./images/t3-chrome-extension/package-graph.png" width="600px">
+<img alt="T3 package graph" src="./files/images/t3-chrome-extension/package-graph.png" width="600px">
 
 *Metrc history explorer tool*
 
@@ -64,7 +64,7 @@ This tool maps all of a license's packages onto a graph. Easily follow source pa
 - **Split Packages Tool**: From a single source package, rapidly generate large sets of child packages. This tool is heavily used by manufacturing licenses.
 - **Bulk Attach Package COAs**: Add large numbers of COAs to packages with a simple CSV format.
 
-  <img alt="T3 bulk add COAs" src="./images/t3-chrome-extension/bulk-add-coas.png" width="600px">
+  <img alt="T3 bulk add COAs" src="./files/images/t3-chrome-extension/bulk-add-coas.png" width="600px">
 
   *Bulk add COAs tool*
 

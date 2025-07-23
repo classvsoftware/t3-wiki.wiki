@@ -42,7 +42,7 @@ T3 free version limits the number of rows. T3+ has unlimited form fills.
 
 ### Understanding the T3 CSV Form Fill tool
 
-<img alt="T3 CSV Form Fill menu" src="./images/t3-chrome-extension/t3-csv-form-fill-menu.png" width="600px">
+<img alt="T3 CSV Form Fill menu" src="./files/images/t3-chrome-extension/t3-csv-form-fill-menu.png" width="600px">
 
 *The T3 CSV Form Fill menu at the top of every Metrc form*
 
@@ -151,12 +151,12 @@ As of T3 v1.91.0, **T3 removes the CSV Form Fill limits on New Incoming Transfer
 Below shows an example .t3.csv template filled out, and the resulting form once it's imported.
 
 
-   <img src="./images/t3-chrome-extension/filled-csv-template.png" alt="CSV Form Fill template, completed with values for a New Incoming Transfer" width="600px">
+   <img src="./files/images/t3-chrome-extension/filled-csv-template.png" alt="CSV Form Fill template, completed with values for a New Incoming Transfer" width="600px">
 
    *CSV Form Fill template, completed with values for a New Incoming Transfer*
 
 
-   <img src="./images/t3-chrome-extension/filled-incoming-transfer-form.png" alt="New Incoming Transfer form filled with values after AUTOFILL T3 CSV was used" width="600px">
+   <img src="./files/images/t3-chrome-extension/filled-incoming-transfer-form.png" alt="New Incoming Transfer form filled with values after AUTOFILL T3 CSV was used" width="600px">
 
    *New Incoming Transfer form filled with values after AUTOFILL T3 CSV was used*
 

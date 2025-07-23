@@ -1,6 +1,6 @@
 # T3 Wiki | Track & Trace Tools
 
-<img src="./images/logo/logo_rev01_1280x800.png" alt="T3 | Track & Trace Tools" width="480">
+<img src="./files/images/logo/logo_rev01_1280x800.png" alt="T3 | Track & Trace Tools" width="480">
 
 - [T3 Wiki | Track \& Trace Tools](#t3-wiki--track--trace-tools)
   - [What is this Wiki?](#what-is-this-wiki)

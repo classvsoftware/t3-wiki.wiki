@@ -10,7 +10,7 @@
 
 ## Image
 
-<img alt="T3 search results" src="./images/t3-chrome-extension/t3-search-results.png" width="600px">
+<img alt="T3 search results" src="./files/images/t3-chrome-extension/t3-search-results.png" width="600px">
 
 *T3 search results*
 

@@ -1,0 +1,64 @@
+{
+  "labelTemplateLayoutConfig": {
+    "description": "8.5\"x11\" sheet of Avery 8160 labels (2.625\"x1\")",
+    "labelHeightIn": 1,
+    "labelPaddingXIn": 0.0625,
+    "labelPaddingYIn": 0.0625,
+    "labelWidthIn": 2.625,
+    "name": "AVERY_8160__2_625Wx1_0H",
+    "numColumns": 3,
+    "numRows": 10,
+    "pageMarginLeftIn": 0.1875,
+    "pageMarginTopIn": 0.5,
+    "pagesizeXIn": 8.5,
+    "pagesizeYIn": 11,
+    "printerTypes": [
+      "LASER",
+      "INKJET"
+    ],
+    "xGapIn": 0.125,
+    "yGapIn": 0
+  },
+  "labelContentLayoutConfig": {
+    "aspectRatio": 3,
+    "description": "California cannabis warning label",
+    "labelContentLayoutElements": [
+      {
+        "description": "Warning text",
+        "elementType": "TEXT",
+        "horizontalParagraphAlignment": "LEFT",
+        "paragraphFontName": "Helvetica",
+        "paragraphTextResizeStrategy": "SHRINK_TEXT",
+        "valueTemplate": "{{ t3.text.ca_cannabis_warning_disclosure }}",
+        "verticalParagraphAlignment": "TOP",
+        "xEndFraction": 0.66
+      },
+      {
+        "description": "California marijuana product warning image",
+        "elementType": "IMAGE",
+        "valueTemplate": "{{ t3.images['ca_cannabis_warning.png'] }}",
+        "xStartFraction": 0.67
+      }
+    ],
+    "maxAspectRatio": 6,
+    "minAspectRatio": 0.5,
+    "name": "CA_WARNING_LABEL"
+  },
+  "commonContentData": {
+    "disclaimer": "This text is set in the default data."
+  },
+  "labelContentDataList": [
+    {}
+  ],
+  "images": {},
+  "renderingOptions": {
+    "barcodeBarThickness": 1,
+    "labelMarginThickness": 1,
+    "debug": false,
+    "enableWatermark": false,
+    "reversePrintOrder": false,
+    "rotationDegrees": 0,
+    "labelCopies": 30,
+    "renderingVersion": 2
+  }
+}

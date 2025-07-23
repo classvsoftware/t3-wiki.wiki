@@ -27,7 +27,7 @@ OpenTag supports all major iOS devices (min iOS version 16) and Android devices 
 
 OpenTag also supports RFID scanning on the [Chainway C72 RFID scanner](https://www.barcode-arena.com/chainway-c72-rfid.html?).
 
-<img alt="Chainway C72 RFID Scanner" src="./images/rfid/c72.webp"  width="600px">
+<img alt="Chainway C72 RFID Scanner" src="./files/images/rfid/c72.webp"  width="600px">
 
 *Chainway C72 RFID Scanner*
 

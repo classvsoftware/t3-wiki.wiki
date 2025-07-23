@@ -23,11 +23,11 @@ T3 can generate an Excel file or Google Sheet populated with all packages from a
 
 Scan sheets can be generated either from the transfer table button, or from the T3 Reports page:
 
-<img alt="Generating a scan sheet from the transfer table" src="./images/t3-chrome-extension/scan-sheet-table-entry.png" width="600px">
+<img alt="Generating a scan sheet from the transfer table" src="./files/images/t3-chrome-extension/scan-sheet-table-entry.png" width="600px">
 
 *Generating a scan sheet from the transfer table*
 
-<img alt="Generating a scan sheet from T3 Reports" src="./images/t3-chrome-extension/scan-sheet-report-view.png" width="600px">
+<img alt="Generating a scan sheet from T3 Reports" src="./files/images/t3-chrome-extension/scan-sheet-report-view.png" width="600px">
 
 *Generating a scan sheet from T3 Reports*
 
@@ -64,7 +64,7 @@ Scan sheets use colored cells to visually indicate how the scanned tags match th
 
 When you open a scan sheet for the first time, all Package Tag cells will be red, indicating they have not been scanned.
 
-<img alt="Initial state of a Scan Sheet" src="./images/t3-chrome-extension/scan-sheet-initial.png" width="600px">
+<img alt="Initial state of a Scan Sheet" src="./files/images/t3-chrome-extension/scan-sheet-initial.png" width="600px">
 
 *Initial state of a Scan Sheet*
 
@@ -72,7 +72,7 @@ When you open a scan sheet for the first time, all Package Tag cells will be red
 
 As you scan in matching tags, the corresponding cells will begin to turn green if they match. You can scan in tags in any order.
 
-<img alt="Scanning in tags" src="./images/t3-chrome-extension/scan-sheet-success-scans.png" width="600px">
+<img alt="Scanning in tags" src="./files/images/t3-chrome-extension/scan-sheet-success-scans.png" width="600px">
 
 *Scanning in tags*
 
@@ -80,7 +80,7 @@ As you scan in matching tags, the corresponding cells will begin to turn green i
 
 If you scan a tag more than once, all the matching cells will turn yellow. Delete the duplicate scan and continue on to the next package.
 
-<img alt="Duplicate scanned tags" src="./images/t3-chrome-extension/scan-sheet-duplicate-scans.png" width="600px">
+<img alt="Duplicate scanned tags" src="./files/images/t3-chrome-extension/scan-sheet-duplicate-scans.png" width="600px">
 
 *Duplicate scanned tags*
 
@@ -88,7 +88,7 @@ If you scan a tag more than once, all the matching cells will turn yellow. Delet
 
 If you scan a tag that does not appear anywhere in the scan sheet, the cell will turn orange.
 
-<img alt="Duplicate scanned tags" src="./images/t3-chrome-extension/scan-sheet-nonmatching-scan.png" width="600px">
+<img alt="Duplicate scanned tags" src="./files/images/t3-chrome-extension/scan-sheet-nonmatching-scan.png" width="600px">
 
 *Unexpected scanned tags*
 
@@ -96,7 +96,7 @@ If you scan a tag that does not appear anywhere in the scan sheet, the cell will
 
 The following screenshot shows a scan sheet with two orders after all scanning is completed. There is a single missing package, and the scan sheet immediately identifies which package is missing.
 
-<img alt="Scan sheet missing package" src="./images/t3-chrome-extension/scan-sheet-completed.png" width="600px">
+<img alt="Scan sheet missing package" src="./files/images/t3-chrome-extension/scan-sheet-completed.png" width="600px">
 
 *Scan sheet missing package*
 

@@ -23,7 +23,7 @@ Once your export is generated, the following outputs are available:
   - Emailed directly to you
 - Export to Google Sheets (requires Google Sign-In)
 
-<img alt="T3 export tool" src="./images/t3-chrome-extension/reports.png" width="600px">
+<img alt="T3 export tool" src="./files/images/t3-chrome-extension/reports.png" width="600px">
 
 *T3 report tool*
 
@@ -31,7 +31,7 @@ Once your export is generated, the following outputs are available:
 
 Quickview reports give high-level counts of items across a license. Select multiple dimensions to analyze (packages/locations, plants/strains, etc)
 
-<img alt="T3 quickview export" src="./images/t3-chrome-extension/quickview-report.png" width="600px">
+<img alt="T3 quickview export" src="./files/images/t3-chrome-extension/quickview-report.png" width="600px">
 
 *T3 quickview export of items/packages*
 
@@ -58,7 +58,7 @@ Quickview reports give high-level counts of items across a license. Select multi
 
 Catalog exports allow you to fully dump entire sets of data, including only the fields you actually need. All catalog exports allow you to load data from *multiple licenses*, all into the same export.
 
-<img alt="T3 catalog export" src="./images/t3-chrome-extension/catalog-report.png" width="600px">
+<img alt="T3 catalog export" src="./files/images/t3-chrome-extension/catalog-report.png" width="600px">
 
 *T3 catalog export of harvests*
 
@@ -91,7 +91,7 @@ Catalog exports allow you to fully dump entire sets of data, including only the 
 
 Advanced exports extract and organize important compliance information and business activity.
 
-<img alt="T3 incoming manifest export" src="./images/t3-chrome-extension/manifest-report.png" width="600px">
+<img alt="T3 incoming manifest export" src="./files/images/t3-chrome-extension/manifest-report.png" width="600px">
 
 *T3 incoming manifest export*
 

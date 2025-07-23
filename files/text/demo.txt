@@ -1,0 +1,125 @@
+{
+  "labelTemplateLayoutConfig": {
+    "description": "3x2 Thermal Demo",
+    "labelHeightIn": 2,
+    "labelPaddingXIn": 0.125,
+    "labelPaddingYIn": 0.125,
+    "labelWidthIn": 3,
+    "name": "3x2 DEMO",
+    "numColumns": 1,
+    "numRows": 1,
+    "pageMarginLeftIn": 0,
+    "pageMarginTopIn": 0,
+    "pagesizeXIn": 3,
+    "pagesizeYIn": 2,
+    "xGapIn": 0,
+    "yGapIn": 0
+  },
+  "labelContentLayoutConfig": {
+    "description": "Label with barcode, image, table, and paragraph text",
+    "labelContentLayoutElements": [
+      {
+        "description": "Product Image",
+        "elementType": "IMAGE",
+        "valueTemplate": "{{ t3.images['t3_logo.png'] }}",
+        "xEndFraction": 1,
+        "xStartFraction": 0.7,
+        "yEndFraction": 1,
+        "yStartFraction": 0
+      },
+      {
+        "description": "Barcode",
+        "elementType": "CODE128_BARCODE",
+        "valueTemplate": "{{ package.label }}",
+        "xEndFraction": 0.66,
+        "xStartFraction": 0,
+        "yEndFraction": 1,
+        "yStartFraction": 0.8
+      },
+      {
+        "description": "Paragraph Text",
+        "elementType": "TEXT",
+        "horizontalParagraphAlignment": "CENTER",
+        "paragraphFontName": "Helvetica",
+        "paragraphFontSize": 9,
+        "paragraphSpacing": 9,
+        "paragraphTextResizeStrategy": "SHRINK_TEXT",
+        "valueTemplate": "{{ disclaimer }} You can also add <b>styling</b> to your <i>text</i>.",
+        "verticalParagraphAlignment": "TOP",
+        "xEndFraction": 0.66,
+        "xStartFraction": 0,
+        "yEndFraction": 0.74,
+        "yStartFraction": 0.55
+      },
+      {
+        "description": "Info Table",
+        "elementType": "TABLE",
+        "paragraphFontName": "Helvetica",
+        "paragraphFontSize": 8,
+        "paragraphSpacing": 8,
+        "valueTemplate": "<table><tbody><tr><td><b>Table Header 1</b></td><td><b>Table Header 2</b></td></tr><tr><td>One</td><td>Two</td></tr><tr><td>One</td><td>Two</td></tr><tr><td>One</td><td>Two</td></tr></tbody></table>",
+        "xEndFraction": 0.33,
+        "xStartFraction": 0,
+        "yEndFraction": 0.5,
+        "yStartFraction": 0
+      },
+      {
+        "description": "Paragraph Background Box",
+        "elementType": "BOX",
+        "xEndFraction": 0.66,
+        "xStartFraction": 0.33,
+        "yEndFraction": 0.5,
+        "yStartFraction": 0
+      },
+      {
+        "description": "Paragraph Text",
+        "elementType": "TEXT",
+        "horizontalParagraphAlignment": "LEFT",
+        "paragraphFontName": "Helvetica",
+        "paragraphFontSize": 9,
+        "paragraphSpacing": 9,
+        "paragraphTextResizeStrategy": "SHRINK_TEXT",
+        "valueTemplate": "The image to the right is provided by the label generator, but you can provide your own images as well.",
+        "verticalParagraphAlignment": "TOP",
+        "xEndFraction": 0.65,
+        "xStartFraction": 0.34,
+        "yEndFraction": 0.49,
+        "yStartFraction": 0.01
+      }
+    ],
+    "maxAspectRatio": 1.5,
+    "minAspectRatio": 0.5,
+    "name": "Image + Barcode + Table + Text"
+  },
+  "commonContentData": {
+    "disclaimer": "This text is set in the default data."
+  },
+  "labelContentDataList": [
+    {
+      "package": {
+        "label": "1A4400005678000000000001"
+      }
+    },
+    {
+      "package": {
+        "label": "1A4400005678000000000002"
+      }
+    },
+    {
+      "package": {
+        "label": "1A4400005678000000000003"
+      }
+    }
+  ],
+  "images": {},
+  "renderingOptions": {
+    "barcodeBarThickness": 1,
+    "debug": false,
+    "enableWatermark": true,
+    "labelCopies": 1,
+    "labelMarginThickness": 1,
+    "renderingVersion": 2,
+    "reversePrintOrder": false,
+    "rotationDegrees": 0
+  }
+}

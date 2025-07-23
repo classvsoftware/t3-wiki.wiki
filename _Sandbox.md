@@ -8,5 +8,5 @@
 ## Bar
 
 <center>
-    <img src="./images/logo_only_800.png" alt="Alt text" width="300" style="display: block; margin: 0 auto; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); border-radius: 8px; padding: 10px;">
+    <img src="./files/images/logo_only_800.png" alt="Alt text" width="300" style="display: block; margin: 0 auto; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); border-radius: 8px; padding: 10px;">
 </center>

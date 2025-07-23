@@ -29,13 +29,13 @@ Once you've installed the extension, you will see the T3 interface added to Metr
   - Autoscroll back to top of page
 
 
-  <img alt="T3 toolbox button" src="./images/t3-chrome-extension/toolbox-button.png" width="600px">
+  <img alt="T3 toolbox button" src="./files/images/t3-chrome-extension/toolbox-button.png" width="600px">
 
   *T3 toolbox button*
 
 - The **Search bar** is the primary entrypoint to the [T3 search engine](./T3-Chrome-Extension-:-Primary-Features#metrc-search-engine).
 
-  <img alt="T3 search bar" src="./images/t3-chrome-extension/t3-search-bar.png" width="600px">
+  <img alt="T3 search bar" src="./files/images/t3-chrome-extension/t3-search-bar.png" width="600px">
 
   *T3 search bar*
 
@@ -43,7 +43,7 @@ Once you've installed the extension, you will see the T3 interface added to Metr
 
 - T3 adds **Context buttons** into the packages and transfers table for quick access of relevant tools.
 
-  <img alt="T3 context menu" src="./images/t3-chrome-extension/t3-package-context-menu.png" width="600px">
+  <img alt="T3 context menu" src="./files/images/t3-chrome-extension/t3-package-context-menu.png" width="600px">
 
   *T3 package context menu*
 
@@ -59,7 +59,7 @@ To access the Settings page:
   - If you do not see the T3 dashboard, click the Home icon in the top left of the window to return to the dashboard.
 - In the T3 dashboard menu on the left, click SETTINGS.
 
-<img alt="T3 settings" src="./images/t3-chrome-extension/settings.png" width="600px">
+<img alt="T3 settings" src="./files/images/t3-chrome-extension/settings.png" width="600px">
 
 *The T3 settings screen*
 
@@ -71,11 +71,11 @@ After entering your license key and clicking SAVE, T3 will check the key. If it 
 
 **NOTE: most T3 users do not need a user license key**
 
-<img alt="T3 settings" src="./images/t3-chrome-extension/license-key-input.png" width="600px">
+<img alt="T3 settings" src="./files/images/t3-chrome-extension/license-key-input.png" width="600px">
 
 *T3 license key input*
 
-<img alt="T3 settings" src="./images/t3-chrome-extension/license-key-success.png" width="600px">
+<img alt="T3 settings" src="./files/images/t3-chrome-extension/license-key-success.png" width="600px">
 
 *Successfully registered license key*
 
@@ -83,7 +83,7 @@ After entering your license key and clicking SAVE, T3 will check the key. If it 
 
 T3+ reports can be automatically emailed to you. Specify which email address should receive the reports in Settings.
 
-<img alt="T3 settings" src="./images/t3-chrome-extension/email-input.png" width="600px">
+<img alt="T3 settings" src="./files/images/t3-chrome-extension/email-input.png" width="600px">
 
 *T3 settings*
 
@@ -91,7 +91,7 @@ T3+ reports can be automatically emailed to you. Specify which email address sho
 
 If you need to find out what Metrc permissions the current account has, visit T3 settings and click *CHECK MY PERMISSIONS* to access the permissions check tool.
 
-<img alt="T3 permissions check tool" src="./images/t3-chrome-extension/permissions.png" width="600px">
+<img alt="T3 permissions check tool" src="./files/images/t3-chrome-extension/permissions.png" width="600px">
 
 *T3 permissions check tool*
 
@@ -101,7 +101,7 @@ If you need to find out what Metrc permissions the current account has, visit T3
 
 If you want to connect T3 to your Google account, click the T3 icon in the browser navbar (next to the URL bar) and click Sign In with Google.
 
-<img alt="Google Sign In" src="./images/t3-chrome-extension/google-oauth.png" width="600px">
+<img alt="Google Sign In" src="./files/images/t3-chrome-extension/google-oauth.png" width="600px">
 
 *Google Sign In*
 
