@@ -3,25 +3,18 @@
 - [Selecting a Label Printer](#selecting-a-label-printer)
   - [Types of Printers](#types-of-printers)
   - [Cost](#cost)
-- [Installing Printer Drivers](#installing-printer-drivers)
+- [Setting Up Your Printer](#setting-up-your-printer)
+  - [Installing Dedicated Drivers](#installing-dedicated-drivers)
   - [Inkjet/Laser Printers](#inkjetlaser-printers)
-- [Configuring Printer Settings](#configuring-printer-settings)
-  - [Zebra](#zebra)
-  - [Dymo](#dymo)
-  - [Rollo](#rollo)
+- [Printing Labels](#printing-labels)
+  - [Configuring Printer Settings](#configuring-printer-settings)
+- [How Label Printers Handle PDFs](#how-label-printers-handle-pdfs)
+  - [Host-side Rendering](#host-side-rendering)
+- [Printing your PDF](#printing-your-pdf)
+  - [Print Dialog](#print-dialog)
+  - [Driver Print Settings](#driver-print-settings)
 - [Troubleshooting](#troubleshooting)
-  - [DYMO](#dymo-1)
-    - [Printer Drivers](#printer-drivers)
-    - [Selecting](#selecting)
-    - [DPI](#dpi)
-    - [Barcode Formatting](#barcode-formatting)
-    - [Accessing Print Settings](#accessing-print-settings)
-  - [DPI](#dpi-1)
-  - [Margins](#margins)
-  - [Barcode Sizing](#barcode-sizing)
-- [Additional Tips](#additional-tips)
-  - [Printing to Networked or Shared Printers](#printing-to-networked-or-shared-printers)
-  - [Recommended Software](#recommended-software)
+- [Next Steps](#next-steps)
 
 ---
 
@@ -42,8 +35,6 @@ Once a label PDF is generated, it can be sent directly to your printer for print
 ## Selecting a Label Printer
 
 Choosing a label printer involves balancing a number of factors:
-
-Choosing a label printer involves balancing several key factors:
 
 - **Label Size**: Smaller labels require more precise printing, especially if they contain small text or barcodes. This typically means a higher DPI printer. Larger labels may require a printer with a bigger form factor to accommodate the media.
 
@@ -79,109 +70,149 @@ Factor in ribbon, label rolls, and maintenance when estimating total cost of own
 
 ---
 
-## Installing Printer Drivers
+## Setting Up Your Printer
+
+This section assumes you have purchased a printer, have powered it on, and connected it to your computer via network or USB.
+
+To ensure compatibility and proper sizing, **always install the latest drivers** for your specific printer model.
+
+**Note**: When adding your printer, your operating system may offer a default driver for printing. It's strongly recommended that you install any available drivers from the manufacturer and use that instead.
+
+<img alt="Adding a Zebra printer on Mac OS X" src="./files/images/labels/installation/zebra-printer-selection.png" width="600px">
+
+*Adding a Zebra printer on Mac OS X*
+
+
+<img alt="Selecting the driver for a Zebra printer on Mac OS X" src="./files/images/labels/installation/zebra-driver-selection.png" width="600px">
+
+*Selecting the driver for a Zebra printer on Mac OS X*
+
+### Installing Dedicated Drivers
+
+Here are links to driver download pages from major manufacturers:
+
+- [Zebra](https://www.zebra.com/us/en/support-downloads.html)
+- [Rollo](https://www.rolloprinter.com/pages/setup)
+- [Dymo](https://www.dymo.com/support)
+- [Brother](https://www.brother-usa.com/support)
+- [Sato](https://www.satoamerica.com/support)
+- [TSC](https://www.tscprinters.com/en-us/support)
+- [Honeywell](https://sps.honeywell.com/us/en/support/productivity/printers)
+- [Citizen](https://www.citizen-systems.com/en/printer/support/)
+- [Godex](https://www.godexintl.com/en/download)
 
 ### Inkjet/Laser Printers
 
 If you're printing sheets of labels (8.5x11"), you're likely using an inkjet or laser printer.
 
-To ensure compatibility and proper sizing, **always install the latest drivers** for your specific printer model:
+Since these page sizes are standard, there will likely be zero configuration needed for this setup. Place the label sheets into the printer drawer and print the PDFs as you would any other document.
 
-- **Windows**: Download drivers from the manufacturer’s website (e.g., DYMO, Zebra, Brother) and follow the installation wizard.
-- **macOS**: Most printers are supported via AirPrint or native drivers, but you may still need official software for advanced features.
-- **Linux**: Use CUPS-supported drivers or community packages, depending on your printer model.
+
+---
+## Printing Labels
+
+Once you have your label PDF and your printer is ready to print, you will need to configure how your label printer handles PDFs.
+
+**Note:** Some label printers require a bit more "screwing around" than others to get printing to work correctly. I recommend repeatedly printing a single test label and adjusting settings one at a time until the print is correct. Through extensive testing, I've determined that every label printer has a configuration that will print PDF labels correctly.
+
+You'll only need to perform this setup once, and then easily reuse it each time you print PDFs.
 
 ---
 
-## Configuring Printer Settings
+### Configuring Printer Settings
 
 For accurate label output, configure the following settings in your print dialog or printer preferences:
 
-- **Paper Size**: Match your label template size exactly (e.g. 4"x6", 2.25"x1.25")
+- **Paper Size**: Match your label template size exactly (e.g. 4"x6", 2.25"x1.25"). Some label printer drivers will include presets that you can select from, while others will require you to enter the dimensions manually.
 - **Scaling**: Set scaling to **100%** or **Actual Size**.
 - **Margins**: Use **no margins** or “borderless” settings if available
-- **Print Quality / DPI**: For barcode clarity, use **300 DPI** or higher when available. See [Troubleshooting](#troubleshooting) for additional details.
-
+- **Portrait/Landscape**: This typically does not affect the print output, but prefer **portrait** unless your labels are coming out sideways.
+- **Print Quality / DPI**: For text and barcode clarity, use **300 DPI** or higher when available. However, you may not always want to use the highest DPI avaialble. See [Troubleshooting](#troubleshooting) for additional details.
 
 
 ---
+## How Label Printers Handle PDFs
 
-### Zebra
+(Skip this section if you are not interested in the technical details)
 
-### Dymo
+Most label printers cannot interpret PDF files on their own. Instead, the computer takes responsibility for converting the PDF into a printable format. This process is known as host-side rendering.
 
-### Rollo
+### Host-side Rendering
+
+When a PDF is sent to a label printer, the operating system or print driver first converts the PDF into a raster image. A raster image is a pixel-based representation of the content, similar to a photograph or a screenshot. This step ensures that any fonts, vector graphics, or layout elements from the PDF are flattened into a format that the printer can handle.
+
+Once the raster image is generated, it is translated into the printer's native command language. Common languages include ZPL (Zebra Programming Language), EPL (Eltron Programming Language), and DPL (Datamax Programming Language). These are text-based markup formats that describe how the printer should place text, lines, barcodes, and other graphical elements on the label.
+
+This approach means the printer itself does not need to understand PDFs. It simply receives a stream of instructions that describe how to print the rasterized label.
+
+This method is widely used for desktop and industrial label printers that connect via USB or network. It allows for maximum compatibility without requiring the printer to support complex document formats like PDF. However, the quality and accuracy of the final printout depend on the resolution used during rasterization and the capabilities of the printer driver.
+
+
+---
+## Printing your PDF
+
+### Print Dialog
+
+The **print dialog** is the window that shows up after you click a "print" button.
+
+The print dialog controls how the PDF is sent the printer. It includes all the configurable settings for how the print will appear: portrait/landscape, scale, orientation, DPI, etc.
+
+Some PDF viewers will have their own print dialogs, and others will use the system print dialog. Below are three different print dialogs printing the same labels: Adobe Acrobat, Google Chrome, and Mac OS X:
+
+<img alt="Adobe print dialog" src="./files/images/labels/printing/adobe-print-dialog.png" width="600px">
+
+*Adobe print dialog*
+
+
+<img alt="Google Chrome print dialog" src="./files/images/labels/printing/chrome-print-dialog.png" width="600px">
+
+*Google Chrome print dialog*
+
+
+<img alt="Mac OS X system print dialog" src="./files/images/labels/printing/mac-system-print-dialog.png" width="600px">
+
+*Mac OS X system print dialog*
+
+### Driver Print Settings
+
+Most print dialogs will group the label printer settings in a nested window that is hidden by default. See below for examples of Zebra and Dymo label printer settings:
+
+
+<img alt="Accessing printer driver settings" src="./files/images/labels/dymo/dymo-printer-features-access.png" width="600px">
+
+*Accessing printer driver settings*
+
+
+<img alt="Dymo driver settings" src="./files/images/labels/dymo/dymo-600-dpi.png" width="600px">
+
+*Dymo driver settings*
+
+
+<img alt="Zebra driver settings" src="./files/images/labels/printing/zebra-printer-settings-mac-system.png" width="600px">
+
+*Zebra driver settings*
 
 ---
 
 ## Troubleshooting
 
-### DYMO
+**95% of label printing problems are from the PDF label size not matching the print setup size.** Check that these **exacty** match before proceeding.
 
-#### Printer Drivers
+| **Problem** | **Possible Explanations** | **Solution** |
+|----------|----------|----------|
+| I can't find the settings I need to change in the print dialog | Some print dialogs, like the Google Chrome print dialog, don't use the label printer driver. | Use the system print dialog to print the labels |
+| Label text is grainy or unreadable | - Label font size is too small for this printer's DPI <br> - Print head is dirty | - Increase the DPI if possible, or use a larger label size. <br> - Clean the print head |
+| Printing appears normal but overflows the label | PDF label size likely does not match print setup size. | Check that the PDF label size matches the print setup size |
+| Barcodes appear normal but will not scan | If you are trying to fit a barcode on a label that is too small, the barcode will likely be unscannable. | Change to a larger label, or make the barcode larger. <br><br> In testing, Code 128 barcodes for 24-character package tags (1A44...) required a minimum of 2.5" width to be reliably scannable |
+| Printing appears rotated and extends outside label border | Check that your printed dimensions aren't reversed. For example, some thermal printers will offer 3x1 labels, and 1x3 labels - these will print differently. | Ensure your printed dimensions are correct. |
+| Printing appears magnified and extends outside label border | Some printer drivers allow you select a higher DPI than what it can actually print - the printer may handle this by enlarging the printed content. | Lower your DPI settings. |
+| Barcode bars appear too fat or distorted |  - If you are trying to fit a barcode on a label that is too small, the barcode will likely be unscannable. <br> - DPI is too low | - Increase your DPI. <br> - Dymo printers need to print in **barcode+graphics/300x600 DPI** mode to properly print barcodes. <br><br>**NOTE:** The Dymo graphics/300x600DPI mode prints slower, but the barcodes are printed much more cleanly. The text/300 DPI mode prints fast, but the barcodes that come out aren't formatted correctly and will have bars that are too fat to scan. |
 
-Dymo Printers use DYMO connect
-
-#### Selecting
-
-#### DPI
-
-Dymo printers have two printing modes:
-- Text (300DPI)
-- Barcode+Graphics (300x600 DPI).
-
-Dymo printers need to print in **barcode+graphics/300x600 DPI** mode to properly print barcodes.
-
-**NOTE:**: The graphics/300x600DPI mode prints slower, but the barcodes are printed much more cleanly. The text/300 DPI mode prints fast, but the barcodes that come out aren't formatted correctly and will have bars that are too fat to scan.
-
-#### Barcode Formatting
-
-The printed barcode width (as it actually appears on the label) needs to be about 3" wide, anything less than that and the scannability goes way down.
-
-#### Accessing Print Settings
-
-On mac, these are separate dropdowns, but they need to both be changed together (for some weird reason).
-
-
-
-
-
-On Mac, when printing from Chrome, this menu can be accessed as follows:
-Click the "Print" icon from the PDF preview
-Click "Print using system dialog" to open up the OS X Menu
-Click open "Printer Options", and then click "Printer Features" (which does not look like a button)
-The Dymo options menu will open, set the dropdowns as described above.
-
-### DPI
-
-- **Thermal Printers**: Most require 203 or 300 DPI. Low DPI may render barcodes unreadable.
-- **Inkjet/Laser Printers**: Default DPI is usually sufficient, but avoid draft mode.
-
-> ✅ **Recommended**: Print a test label and scan the barcode with a reader to confirm readability.
-
-### Margins
-
-- **Thermal Printers**: Should use no margins or 0" margins. Margins added by the print dialog can offset content or cut it off.
-- **Inkjet/Laser**: Use templates with built-in margins or full-bleed layouts.
-
-### Barcode Sizing
-
-- **Barcode Too Small**: Increase scaling in the template rather than zooming during printing.
-- **Unreadable Barcodes**: Confirm you're printing at 300 DPI and using high-contrast black-on-white designs.
-- **Test Regularly**: Always verify barcodes with a scanner before production runs.
 
 ---
+## Next Steps
 
-## Additional Tips
-
-### Printing to Networked or Shared Printers
-
-Ensure the printer is shared and accessible from the device generating labels. PDF files can be copied to any computer on the network and printed using its installed drivers.
-
-### Recommended Software
-
-- **Adobe Acrobat Reader**: Provides the most consistent print scaling
-- **DYMO Connect**: For DYMO printers only
-- **Preview (macOS)**: Good default, but may introduce scaling without warning
+- Learn more about [how T3 labels are generated]
+- [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Labels : Printing Label PDFs">
