@@ -71,7 +71,7 @@ There are a handful of core principles involved in the T3 label generator:
 2) **Labels are compatible with all printers**: All types of printers, including inkjet, laser, direct thermal, and thermal transfer, support the PDF format. Once you've generated a label PDF, you can send that PDF directly to your printer, no extra software required.
 3) **Inserting Metrc data into labels is easy**. T3 label layouts use [Jinja](https://jinja.palletsprojects.com/en/stable/) templates for inserting dynamic content. This means that showing item names for a list of different packages is as easy as using `{{ package.item.name }}`.
 4) **T3 labels automatically resize**: T3 label layouts automatically adjust based on the size of the label, and the text inside that label.
-5) **Label generation is API-driven**: T3 label PDFs are generated via the [T3 API](https://api.trackandtrace.tools/v2/docs/#/Labels). You don't need to know anything about APIs to generate labels, but this also means you don't need to use the [T3 extension's label studio](./T3-Chrome-Extension-:-Label-PDF-Generator) to create labels - you can use the API endpoint directly.
+5) **Label generation is API-driven**: T3 label PDFs are generated via the [T3 API](https://api.trackandtrace.tools/v2/docs/#/Labels). You don't need to know anything about APIs to generate labels, but this also means you don't need to use the [T3 extension's label studio](./T3-Chrome-Extension-:-Label-Studio) to create labels - you can use the API endpoint directly.
 6) **Anyone should be able to make and change labels**: T3 resources for label generation are intended to allow users of any ability to create and modify labels. Label generation should be quick and painless.
 
 ---

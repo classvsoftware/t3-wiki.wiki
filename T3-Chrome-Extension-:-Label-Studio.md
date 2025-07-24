@@ -1,4 +1,4 @@
-- [Label PDF Generator](#label-pdf-generator)
+- [Label Studio](#label-studio)
   - [Label Generation via the Chrome Extension](#label-generation-via-the-chrome-extension)
   - [Label Generation via the T3 API](#label-generation-via-the-t3-api)
 - [Supported Printers](#supported-printers)
@@ -9,9 +9,9 @@
 
 ---
 
-## Label PDF Generator
+## Label Studio
 
-T3 can instantly generate high-quality, printable label PDFs prefilled with data from Metrc.
+The T3 Label Studio can instantly generate high-quality, printable label PDFs prefilled with data from Metrc.
 
 - Fully customizable layouts with support for images, tables, barcodes, and QR codes
 - Compatible with all label sizes and printer types, including thermal, laser, inkjet, and direct-to-tag
