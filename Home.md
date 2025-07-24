@@ -22,6 +22,10 @@ T3 is not affiliated with Metrc.
 ---
 
 ## Next Steps
-To learn more about T3, head over to the [FAQ](./FAQ) or choose a topic in the sidebar. To learn about the T3 Chrome Extension, [start here](./T3-Chrome-Extension)
+- To learn more about T3, head over to the [FAQ](./FAQ) or choose a topic in the sidebar.
+- To learn about the T3 Chrome Extension, [start here](./T3-Chrome-Extension)
+- [Getting Started with the T3 Chrome Extension](./T3-Chrome-Extension-:-Getting-Started)
+- [Getting Started with the T3 API](./T3-API-:-Getting-Started)
+- [Getting Started with T3 Labels](./T3-Labels-:-Getting-Started)
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=Home">
