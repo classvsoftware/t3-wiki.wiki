@@ -107,8 +107,8 @@ If you're printing sheets of labels (8.5x11"), you're likely using an inkjet or 
 
 Since these page sizes are standard, there will likely be zero configuration needed for this setup. Place the label sheets into the printer drawer and print the PDFs as you would any other document.
 
-
 ---
+
 ## Printing Labels
 
 Once you have your label PDF and your printer is ready to print, you will need to configure how your label printer handles PDFs.
@@ -129,8 +129,8 @@ For accurate label output, configure the following settings in your print dialog
 - **Portrait/Landscape**: This typically does not affect the print output, but prefer **portrait** unless your labels are coming out sideways.
 - **Print Quality / DPI**: For text and barcode clarity, use **300 DPI** or higher when available. However, you may not always want to use the highest DPI avaialble. See [Troubleshooting](#troubleshooting) for additional details.
 
-
 ---
+
 ## How Label Printers Handle PDFs
 
 (Skip this section if you are not interested in the technical details)
@@ -147,8 +147,8 @@ This approach means the printer itself does not need to understand PDFs. It simp
 
 This method is widely used for desktop and industrial label printers that connect via USB or network. It allows for maximum compatibility without requiring the printer to support complex document formats like PDF. However, the quality and accuracy of the final printout depend on the resolution used during rasterization and the capabilities of the printer driver.
 
-
 ---
+
 ## Printing your PDF
 
 ### Print Dialog
@@ -208,8 +208,8 @@ Most print dialogs will group the label printer settings in a nested window that
 | Printing appears magnified and extends outside label border | Some printer drivers allow you select a higher DPI than what it can actually print - the printer may handle this by enlarging the printed content. | Lower your DPI settings. |
 | Barcode bars appear too fat or distorted |  - If you are trying to fit a barcode on a label that is too small, the barcode will likely be unscannable. <br> - DPI is too low | - Increase your DPI. <br> - Dymo printers need to print in **barcode+graphics/300x600 DPI** mode to properly print barcodes. <br><br>**NOTE:** The Dymo graphics/300x600DPI mode prints slower, but the barcodes are printed much more cleanly. The text/300 DPI mode prints fast, but the barcodes that come out aren't formatted correctly and will have bars that are too fat to scan. |
 
-
 ---
+
 ## Next Steps
 
 - Learn more about [how T3 labels are generated]
