@@ -50,13 +50,13 @@ Step-by-step guide to [Printing Label PDFs](./T3-Labels-:-Printing-Label-PDFs)
 
 ## Building Label Layouts
 
-Learn how to [Build Custom Label Layouts](./T3-Labels-:-Building-Label-Layouts)
+Learn how to [Build Custom Label Layouts](./T3-Labels-:-Label-Layouts)
 
 ---
 
 ## Next Steps
 
-- [Start building your first label layout](./T3-Labels-:-Building-Label-Layouts)
+- [Start building your first label layout](./T3-Labels-:-Label-Layouts)
 - [Print a sample PDF](./T3-Labels-:-Generating-Label-PDFs)
 
 

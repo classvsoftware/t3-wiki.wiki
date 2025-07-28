@@ -212,7 +212,7 @@ Most print dialogs will group the label printer settings in a nested window that
 
 ## Next Steps
 
-- Learn more about [how T3 labels are generated]
+- Learn how to [create label templates](./T3-Labels-:-Label-Templates)
 - [Start your free 30-day T3+ trial](https://dash.trackandtrace.tools)
 
 <img src="https://api.trackandtrace.tools/log/ga?page_title=T3 Labels : Printing Label PDFs">
