@@ -55,11 +55,11 @@ Each layout element has a specific "type" that describes how it will appear. Ava
 
 #### Text
 
-A `TEXT` layout element adds a paragraph of text. 
+A `TEXT` layout element adds a paragraph of text.
 
 #### Tables
 
-A `TABLE` element adds multiple pieces of text formatted in rows and columns. 
+A `TABLE` element adds multiple pieces of text formatted in rows and columns.
 
 - All text in a table has a consistent font size and spacing.
 - Table borders are not displayed by default.
@@ -108,7 +108,7 @@ Layout elements use the following values to define size and position:
 
 ### Aspect Ratio Limits
 
-By default, layouts will fill the available template width and height. You can define ma minimum and maximum aspect ratio for the layout, which will limit how much it will "stretch". 
+By default, layouts will fill the available template width and height. You can define ma minimum and maximum aspect ratio for the layout, which will limit how much it will "stretch".
 
 Layout elements use the following four values to define size and position:
 - `minAspectRatio`
@@ -168,25 +168,23 @@ A *value* is just the data that appears inside a layout element: paragraph text,
 
 The *value template* is used to specify text, html, or images that will appear inside the element. Different element types use the value template differently, and some do not use the value template at all.
 
-Each value template is *processed* to determine what will appear on each label. 
+Each value template is *processed* to determine what will appear on each label.
 
 #### Template Processing
 
-All value templates are *processed* before being added to the label. 
+All value templates are *processed* before being added to the label.
 
 Supports [Jinja](https://jinja.palletsprojects.com/en/stable/) templates.
 
-- `TEXT` uses the value template as the source of the text displayed inside the element. 
+- `TEXT` uses the value template as the source of the text displayed inside the element.
   - Example: `Hello, my name is {{ user.name }}`
 - `TABLE` uses the value template as the source of the HTML table displayed inside the element. Supports Jinja templates.
   - Example: `<table><tr><td>First Name</td><td>{{ Last Name }}</td></tr><tr><td>{{ user.firstName }}</td><td>{{ user.lastName }}</td></tr><table>`
-- `IMAGE` uses the processed value 
+- `IMAGE` uses the processed value
 - `CODE128_BARCODE` uses the entire processed value as the barcode scan value.
 - `QR_CODE` uses the entire processed value as the qr code scan value.
 
 #### Jinja Templating
-
-
 
 ---
 
