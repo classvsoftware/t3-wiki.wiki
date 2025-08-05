@@ -200,6 +200,7 @@ Most print dialogs will group the label printer settings in a nested window that
 
 | **Problem** | **Possible Explanations** | **Solution** |
 |----------|----------|----------|
+| Printed barcodes are unscannable | Barcode print accuracy goes down when the printer output speed is too fast. | Adjust the print speed down in print settings. |
 | I can't find the settings I need to change in the print dialog | Some print dialogs, like the Google Chrome print dialog, don't use the label printer driver. | Use the system print dialog to print the labels |
 | Label text is grainy or unreadable | - Label font size is too small for this printer's DPI <br> - Print head is dirty | - Increase the DPI if possible, or use a larger label size. <br> - Clean the print head |
 | Printing appears normal but overflows the label | PDF label size likely does not match print setup size. | Check that the PDF label size matches the print setup size |

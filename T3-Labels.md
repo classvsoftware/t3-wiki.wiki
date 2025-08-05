@@ -3,6 +3,7 @@
 - [Generating PDFs](#generating-pdfs)
 - [Printing PDFs](#printing-pdfs)
 - [Building Label Layouts](#building-label-layouts)
+- [Tutorial](#tutorial)
 - [Next Steps](#next-steps)
 
 ---
@@ -51,6 +52,12 @@ Step-by-step guide to [Printing Label PDFs](./T3-Labels-:-Printing-Label-PDFs)
 ## Building Label Layouts
 
 Learn how to [Build Custom Label Layouts](./T3-Labels-:-Label-Layouts)
+
+---
+
+## Tutorial
+
+Follow along with step-by-step instructions in the [T3 Label Tutorial](./T3-Labels-:-Tutorial)
 
 ---
 
