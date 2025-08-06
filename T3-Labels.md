@@ -29,6 +29,12 @@ There are three core ideas surrounding T3 Labels:
   - All label printers support the PDF format and require no special software for printing.
   - Just open the PDF with any PDF reader and send the labels to your connected printer.
 
+
+[<img alt="Introducing T3 Label Studio" src="https://img.youtube.com/vi/OsEQr3h92mU/0.jpg" width="600px">](https://www.youtube.com/watch?v=OsEQr3h92mU)
+
+[*Introducing T3 Label Studio*](https://www.youtube.com/watch?v=OsEQr3h92mU)
+
+
 ---
 
 ## Getting Started
