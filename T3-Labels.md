@@ -34,7 +34,6 @@ There are three core ideas surrounding T3 Labels:
 
 [*Introducing T3 Label Studio*](https://www.youtube.com/watch?v=OsEQr3h92mU)
 
-
 ---
 
 ## Getting Started
