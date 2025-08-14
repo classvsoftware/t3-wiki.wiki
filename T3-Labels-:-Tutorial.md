@@ -10,6 +10,13 @@
     - [Named Tempaltes](#named-tempaltes)
     - [Changing the Template Config with AI](#changing-the-template-config-with-ai)
     - [Saved Templates and Layouts - T3+ Only](#saved-templates-and-layouts---t3-only)
+  - [Adding Label Data](#adding-label-data)
+    - [Data Entry Lists](#data-entry-lists)
+    - [Data Sources](#data-sources)
+  - [Building a Layout](#building-a-layout)
+    - [Layouts](#layouts)
+    - [Layout Elements](#layout-elements)
+    - [Resizing a Layout Element](#resizing-a-layout-element)
   - [Next Steps](#next-steps)
 
 ---
@@ -32,8 +39,8 @@ Here's the label we're creating:
 
 3x1
 
-
 ---
+
 ## Checklist
 
 You'll need the following:
@@ -48,8 +55,8 @@ The following aren't strictly necessary, but if you don't have them you'll have 
 
 **NOTE**: if you don't have a T3+ subscription, your labels will render with a T3 watermark applied.
 
-
 ---
+
 ## Accessing the T3 Label Studio
 
 The [T3 Label Studio](./T3-Chrome-Extension-:-Label-Studio) can be accessed via the T3 toolbar menu in the bottom right, shown below.
@@ -77,8 +84,8 @@ The left pane has multiple tabs, each of which controls a different part of your
 
 In general, you will be primarily using the **Template**, **Layout**, and **Label Data** tabs.
 
-
 ---
+
 ## Generating a Blank Label
 
 Under the **Home** tab, click the **START FRESH** button. This does three things:
@@ -93,8 +100,8 @@ You'll see a blank label automatically render:
 
   *Starter blank label*
 
-
 ---
+
 ## Understanding Label Templates
 
 Click into the **TEMPLATE** tab to inspect the template config for our 3x1 label:
@@ -112,8 +119,8 @@ This config controls the *label* dimensions, the *page* dimensions, and the arra
 
 For this tutorial, we're using a thermal label, so we're essentially treating the page and the label as the same thing. There are no margins, no gaps, one column, and one row.
 
-
 ---
+
 ## Enabling Debug Borders
 
 While you're building your labels, T3 can draw the borders of everything in your label to help you visualize how everything is being laid out. Next to the GENERATE PDF button, check the **Draw borders** box, and the blank label will re-render with the borders of the printable area drawn with a box.
@@ -124,8 +131,8 @@ While you're building your labels, T3 can draw the borders of everything in your
 
 Once your label is ready, you can uncheck the box to remove
 
-
 ---
+
 ## Changing Padding
 
 Currently, we can see that the preselected label padding is 0.125 inch (or 1/8 inch). We'd like to use a bit more space, so let's change it to .0625 inch (1/16 inch).
@@ -133,7 +140,6 @@ Currently, we can see that the preselected label padding is 0.125 inch (or 1/8 i
 ### Named Tempaltes
 
 With the new padding, we're creating a new template, so let's give it a new name: **3x1 thermal labels - thin padding**. Names are optional, but they will help you distingish any templates you create
-
 
 ### Changing the Template Config with AI
 
@@ -149,14 +155,132 @@ When using the T3 AI integration, be as specific as possible. The AI is given co
 
 ### Saved Templates and Layouts - T3+ Only
 
-T3+ will automatically save any **named** templates and layouts. The name is used as a unique identifier for that template or layout.
+T3+ will automatically save any **named** templates and layouts.
 
-- If you have set a name for a template or layout, T3 will save your config each time a PDF is successfully generated. Saving is automatic and will overwrite previous config settings.
+- If you have set a name for a template or layout, T3 will save your config each time a PDF is successfully generated.
+  - The name is used as a unique identifier for that template or layout.
+  - Saving is automatic and will overwrite previous config settings.
 - Layouts and templates are saved **separately**, with separate names.
-- Saved templates and layouts will be available in the **starter template** or **starter layout** autocomplete dropdowns.
-- Saved templates and layouts will only be accessible by Metrc users who also have access to that license.
+  - Saved templates and layouts will be available in the **starter template** or **starter layout** autocomplete dropdowns.
+  - Saved templates and layouts will only be accessible by Metrc users who also have access to that license.
 - If you don't want to save your templates or layouts, just don't provide a name.
 - If you want to copy or fork a layout or template, just change or add to the name: add "copy" or "v2" for example. The layouts and templates will start saving to that new name, and the configs saved under the old name will remain unchanged.
+
+
+---
+## Adding Label Data
+
+Click the **LABEL DATA** tab to reveal the label data source tab.
+
+### Data Entry Lists
+
+In T3, printing labels involves printing a list of data entries. It could be a list of package data, or a list of empty objects containing nothing at all.
+
+- Sometimes the data list is a list with only one data entry. You might use this if you only want to print a single label.
+- Sometimes the data list entries are empty. You might use this if all the labels are exactly the same.
+
+These are all valid in T3, as long it is a list of data entries.
+
+When you clicked **START FRESH**, it set the label data to the following:
+
+```json
+[
+  {}
+]
+```
+
+This is an example of a single empty data entry. T3 understands that this single empty data entry corresponds to one empty label.
+
+If you wanted five empty labels, you'd use five empty data entries:
+
+```json
+[
+  {},
+  {},
+  {},
+  {},
+  {}
+]
+```
+
+Make this change. You will now see five empty labels:
+
+  <img alt="Five empty labels" src="./files/images/labels/tutorial/five-empty-labels.png"  width="600px">
+
+  *Five empty labels*
+
+### Data Sources
+
+In the **LABEL DATA** tab, there's a dropdown for data sources:
+
+  <img alt="Label data source selector" src="./files/images/labels/tutorial/label-data-sources.png"  width="600px">
+
+  *Label data source selector*
+
+Data sources are all the different places you can source data list entries from. You can type it in manually, load it from a CSV, or use demo data. T3+ subscribers can load data collections directly from Metrc.
+
+For this tutorial, we'll use the demo packages. Select **Load demo packages** from the data source dropdown, and then click LOAD DEMO DATA. The demo package data will populate below it after a moment.
+
+  <img alt="Populated demo package data" src="./files/images/labels/tutorial/select-demo-packages.png"  width="600px">
+
+  *Populated demo package data*
+
+You'll notice that there are now 10 blank labels, but still nothing inside them. This is because we've loaded a list of 10 data entries, but we're not using that data anywhere inside the label. This is where the **layout** comes into play.
+
+
+---
+## Building a Layout
+
+Click the **LAYOUT** tab to reveal the layout builder.
+
+  <img alt="Layout builder with empty layout" src="./files/images/labels/tutorial/initial-layout-builder.png"  width="600px">
+
+  *Layout builder with empty layout*
+
+The layout builder will look very similar to the template builder.
+
+- Templates and layouts both can use a starter value
+- Templates and layouts both can be built with AI prompts
+- Templates and layouts both have names, and are auto-saved (independently)
+
+### Layouts
+
+A **layout** config controls what appears on the label and how it is laid out. Each layout config is made up of a list of **layout elements**.
+
+### Layout Elements
+
+**Layout elements** are a list of elements that are all stacked on top of each other. **Images, barcodes, text, tables, and boxes** are all examples of layout elements.
+
+Let's start by adding a box to get a feel for how layout elements work. Click **ADD NEW ELEMENT** to add a box to our layout element list.
+
+  <img alt="Layout with BOX element added" src="./files/images/labels/tutorial/layout-box.png"  width="600px">
+
+  *Layout with BOX element added*
+
+Some things to notice:
+
+1. A **BOX** card appears in the left pane, with some controls.
+2. Each label now has a box drawn around its border, with the same dimensions as the debug border.
+3. The layout config at the bottom shows the new layout element data
+
+### Resizing a Layout Element
+
+Layout elements are sized not by a fixed distance like "1 inch", but by percentage of total printable width and height. This may seem strange, but this allows the layout to shrink and grow to fix the template.
+
+*Why is this important?*
+
+**If you have a 3x1 template and decide it's too small, you can just switch over to a 4x2 template, and the layout will automatically grow to fill that space.**
+
+The width percentates are best understood by manually playing with the sliders yourself. Change **X Range** to 50%-100%, and change **Y Range** to 0%-66%
+
+  <img alt="Box with range adjustments applied" src="./files/images/labels/tutorial/resized-box.png"  width="600px">
+
+  *Box with range adjustments applied*
+
+- An X Range of 50%-100% means that only the right 50% of the printable area is used.
+- A Y Range of 0%-66% means that only the top 2/3 of the printable area is used.
+
+With these sliders, you can make a layout element cover any rectangle.
 
 ---
 
