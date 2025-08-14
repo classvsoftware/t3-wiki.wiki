@@ -1,23 +1,21 @@
-- [TODO](#todo)
-- [Screenshot](#screenshot)
-- [PDF link](#pdf-link)
-  - [Checklist](#checklist)
-  - [Accessing the T3 Label Studio](#accessing-the-t3-label-studio)
-  - [Generating a Blank Label](#generating-a-blank-label)
-  - [Understanding Label Templates](#understanding-label-templates)
-  - [Enabling Debug Borders](#enabling-debug-borders)
-  - [Changing Padding](#changing-padding)
-    - [Named Tempaltes](#named-tempaltes)
-    - [Changing the Template Config with AI](#changing-the-template-config-with-ai)
-    - [Saved Templates and Layouts - T3+ Only](#saved-templates-and-layouts---t3-only)
-  - [Adding Label Data](#adding-label-data)
-    - [Data Entry Lists](#data-entry-lists)
-    - [Data Sources](#data-sources)
-  - [Building a Layout](#building-a-layout)
-    - [Layouts](#layouts)
-    - [Layout Elements](#layout-elements)
-    - [Resizing a Layout Element](#resizing-a-layout-element)
-  - [Next Steps](#next-steps)
+- [Introduction](#introduction)
+- [Checklist](#checklist)
+- [Accessing the T3 Label Studio](#accessing-the-t3-label-studio)
+- [Generating a Blank Label](#generating-a-blank-label)
+- [Understanding Label Templates](#understanding-label-templates)
+- [Enabling Debug Borders](#enabling-debug-borders)
+- [Changing Padding](#changing-padding)
+  - [Named Tempaltes](#named-tempaltes)
+  - [Changing the Template Config with AI](#changing-the-template-config-with-ai)
+  - [Saved Templates and Layouts - T3+ Only](#saved-templates-and-layouts---t3-only)
+- [Adding Label Data](#adding-label-data)
+  - [Data Entry Lists](#data-entry-lists)
+  - [Data Sources](#data-sources)
+- [Building a Layout](#building-a-layout)
+  - [Layouts](#layouts)
+  - [Layout Elements](#layout-elements)
+  - [Resizing a Layout Element](#resizing-a-layout-element)
+- [Next Steps](#next-steps)
 
 ---
 
@@ -31,13 +29,13 @@ In this tutorial, we'll cover all the steps needed to create a custom label usin
 - Adding a logo in a label layout
 - Using Metrc package data in a label
 
-Here's the label we're creating:
+<!-- Here's the label we're creating:
 
 # TODO
 # Screenshot
 # PDF link
 
-3x1
+3x1 -->
 
 ---
 
