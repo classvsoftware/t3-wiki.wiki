@@ -43,9 +43,9 @@ Throughout the tutorial, there will be instructions on what to do, and explanati
 
 <!-- Here's the label we're creating:
 
-# TODO
-# Screenshot
-# PDF link
+TODO
+Screenshot
+PDF link
 
 3x1 -->
 
