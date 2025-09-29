@@ -493,9 +493,8 @@ extract_collection_metadata(data=[
 * For large collections, `load_collection` parallelizes pagination automatically; adjust `max_workers` for your environment.
 * Use `load_db` → `duckdb` for quick local analytics and `export_duckdb_schema` (via the interactive handler) to understand the generated schema.
 
-
-
 ---
+
 ## Next Steps
 
 - Refer to the [T3 API documentation](https://trackandtrace.tools/api) to explore all the available endpoints.
