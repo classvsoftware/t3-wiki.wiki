@@ -19,11 +19,11 @@ With Metrc data, users frequently encounter these sorts of problems:
 
 The best way to understand supercollections is to compare them to T3 collections:
 
-- T3 collection endpoints all are designed to **send exactly one request to Metrc per request to T3**. 
-  - Examples: Active Packages, Incoming Transfers, Active Harvests. 
+- T3 collection endpoints all are designed to **send exactly one request to Metrc per request to T3**.
+  - Examples: Active Packages, Incoming Transfers, Active Harvests.
   - This ensures the endpoints are fast, have generous rate limits, and are flexible to use.
   - If you want to load metadata for a collection, you need to explicitly request it per row.
-- T3 supercollection endpoints are designed to **eagerly load all metadata for each collection object**. 
+- T3 supercollection endpoints are designed to **eagerly load all metadata for each collection object**.
   - Examples: Active Superpackages, Incoming Supertransfers, Active Superharvests
   - They extend existing collection endpoint behavior.
   - This allows the endpoint to efficiently load, organize, and analyze the metadata for you.
@@ -34,6 +34,8 @@ The best way to understand supercollections is to compare them to T3 collections
 
 TODO
 
+
+---
 ## Next Steps
 
 - Refer to the [T3 API documentation](https://trackandtrace.tools/api) to explore all the available endpoints.
