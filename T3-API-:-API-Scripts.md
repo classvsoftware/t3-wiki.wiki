@@ -76,7 +76,7 @@ T3 supports various Python packages to make using the API easier:
 
 `t3api-utils` is a collection of pre-built utilities for solving common patterns. Utilities include automatic authentication, license selection, and loading entire collections in parallel.
 
-The documentation for this library is located [here](./T3-API-:-Python-Utils)
+The documentation for this library is located [here](https://classvsoftware.github.io/t3api-python-utils/)
 
 #### t3py
 
