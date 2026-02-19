@@ -34,8 +34,8 @@ The best way to understand supercollections is to compare them to T3 collections
 
 TODO
 
-
 ---
+
 ## Next Steps
 
 - Refer to the [T3 API documentation](https://trackandtrace.tools/api) to explore all the available endpoints.
