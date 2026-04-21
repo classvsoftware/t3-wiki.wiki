@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [CSV Form Fill](#csv-form-fill)
   - [T3 uses lots of CSV files, where can I get CSV editing software?](#t3-uses-lots-of-csv-files-where-can-i-get-csv-editing-software)
   - [Overview](#overview)

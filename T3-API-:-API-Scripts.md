@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [API Scripts](#api-scripts)
   - [Running Python Scripts with UV](#running-python-scripts-with-uv)
     - [Inline Packages](#inline-packages)

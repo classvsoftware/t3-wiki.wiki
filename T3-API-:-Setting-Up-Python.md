@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [Setting Up Python](#setting-up-python)
     - [TL;DR](#tldr)
     - [Learning to use the Command Line](#learning-to-use-the-command-line)

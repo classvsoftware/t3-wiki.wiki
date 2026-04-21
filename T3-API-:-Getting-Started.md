@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [Getting Started with the T3 API](#getting-started-with-the-t3-api)
   - [Setting Up Python](#setting-up-python)
   - [T3 Python Libraries](#t3-python-libraries)

@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [T3 Chrome Extension T3+ Features](#t3-chrome-extension-t3-features)
   - [Unrestricted Tools](#unrestricted-tools)
   - [Report Generation](#report-generation)

@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [Overview](#overview)
 - [Which states use METRC?](#which-states-use-metrc)
 - [Metrc Key Components](#metrc-key-components)

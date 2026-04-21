@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [Scan Sheets](#scan-sheets)
   - [Generating a Scan Sheet](#generating-a-scan-sheet)
     - [Selecting transfers](#selecting-transfers)

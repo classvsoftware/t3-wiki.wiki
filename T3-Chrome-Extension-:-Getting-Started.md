@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [Getting Started with the T3 Chrome Extension](#getting-started-with-the-t3-chrome-extension)
 - [T3 Chrome Extension Components](#t3-chrome-extension-components)
 - [T3 Settings](#t3-settings)

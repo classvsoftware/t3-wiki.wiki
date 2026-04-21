@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [T3 API Reports](#t3-api-reports)
   - [How to get started with T3 API Reports?](#how-to-get-started-with-t3-api-reports)
     - [Become a T3+ subscriber.](#become-a-t3-subscriber)

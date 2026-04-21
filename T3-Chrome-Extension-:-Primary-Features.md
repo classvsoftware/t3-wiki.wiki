@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [T3 Chrome Extension Primary Features](#t3-chrome-extension-primary-features)
   - [Metrc Search Engine](#metrc-search-engine)
   - [License Dashboard](#license-dashboard)

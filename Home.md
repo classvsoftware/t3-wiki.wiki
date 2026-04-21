@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 # T3 Wiki | Track & Trace Tools
 
 <img src="./files/images/logo/logo_rev01_1280x800.png" alt="T3 | Track & Trace Tools" width="480">

@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [Label Studio](#label-studio)
   - [Label Generation via the Chrome Extension](#label-generation-via-the-chrome-extension)
   - [Label Generation via the T3 API](#label-generation-via-the-t3-api)

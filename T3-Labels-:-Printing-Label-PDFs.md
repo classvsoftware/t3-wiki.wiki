@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [Introduction](#introduction)
 - [Generating Label PDFs](#generating-label-pdfs)
 - [Selecting a Label Printer](#selecting-a-label-printer)

@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 # Retail ID QR Code Labels from CSV
 
 This tutorial covers how to generate printable QR code labels from a downloaded CSV file using the T3 Label Studio.

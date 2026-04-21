@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [T3 API Supercollections](#t3-api-supercollections)
   - [What is a Supercollection?](#what-is-a-supercollection)
   - [Available Supercollection Endpoints](#available-supercollection-endpoints)

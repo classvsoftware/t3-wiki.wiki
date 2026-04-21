@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This wiki is migrating to **[wiki.trackandtrace.tools](https://wiki.trackandtrace.tools)**.
+> Please visit the new site for the latest documentation.
+
 - [What is RFID?](#what-is-rfid)
 - [How Does RFID Work?](#how-does-rfid-work)
 - [RFID Frequencies and Tag Technology](#rfid-frequencies-and-tag-technology)
